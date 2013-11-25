@@ -131,7 +131,7 @@ Uses 'openFile' from above example
     if ( type === 'itemDrop' && item ) {
       var data = item.data;
       if ( data && data.type === 'file' && data.mime ) {
-        openFile(data.path, data.mime);
+        this.openFile(data.path, data.mime);
       }
     }
   };
