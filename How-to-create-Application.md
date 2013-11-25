@@ -77,3 +77,36 @@ To retrieve the GUIElement later you can simply use:
 var gel = this._getGUIElement('MyListView');
 
 ```
+
+## Handling Launch/Restore arguments
+
+```javascript
+
+  ApplicationProjectName.prototype.init = function(core, session) {
+    Application.prototype.init.apply(this, arguments);
+    var self = this;
+
+    // Get an argument, ex. the filename and mime
+    var openFile = function(fname, fmime) {
+      self.currentFilename = fname;
+      self.currentFileMime = fmime;
+
+      // Setting values
+      self._setArgument('path', fname);
+      self._setArgument('mime', fmime);
+    };
+
+    var fname = this._getArgument('path');
+    var fmime = this._getArgument('mime');
+    if ( fname ) {
+      if ( fmime && !fmime.match(/^image/) ) {
+        throw "Unsupported MIME";
+      }
+      openFile(fname, fmime);
+    }
+  };
+
+
+```
+
+## 
