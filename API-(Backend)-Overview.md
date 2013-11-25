@@ -1,6 +1,5 @@
 OS.js uses JSON to communicate with a backend.
 
-# HTTP POST
 A normal response looks like this:
 ```
 {"method": "SomeFunctionName", "arguments": []}
@@ -10,6 +9,7 @@ A normal response looks like this:
 ```
 {"error": "Unknown Error - end reached", "result": null}
 ```
+# HTTP POST
 
 ## Uploads
 File-uploads are handled with a direct POST.
