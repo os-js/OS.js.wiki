@@ -2,6 +2,8 @@ First you need to enter the OS.js directory using a shell. Then run `./bin/creat
 
 Now you have an application template ready for use in `apps/ProjectName/`.
 
+Below are some snipplets to show you how to do the most common tasks.
+
 ## Adding a Window
 First you need to create a Window implementation.
 
@@ -82,30 +84,28 @@ var gel = this._getGUIElement('MyListView');
 
 ```javascript
 
-  ApplicationProjectName.prototype.init = function(core, session) {
-    Application.prototype.init.apply(this, arguments);
-    var self = this;
+    ApplicationProjectName.prototype.init = function(core, session) {
+      Application.prototype.init.apply(this, arguments);
 
-    // Get an argument, ex. the filename and mime
-    var openFile = function(fname, fmime) {
-      self.currentFilename = fname;
-      self.currentFileMime = fmime;
-
-      // Setting values
-      self._setArgument('path', fname);
-      self._setArgument('mime', fmime);
+      // Get an argument, ex. the filename and mime
+      var fname = this._getArgument('path');
+      var fmime = this._getArgument('mime');
+      if ( fname ) {
+        this.openFile(fname, fmime);
+      }
     };
 
-    var fname = this._getArgument('path');
-    var fmime = this._getArgument('mime');
-    if ( fname ) {
+    ApplicationProjectName.prototype.openFile = function(fname, fmime) {
       if ( fmime && !fmime.match(/^image/) ) {
         throw "Unsupported MIME";
       }
-      openFile(fname, fmime);
-    }
-  };
+      this.currentFilename = fname;
+      this.currentFileMime = fmime;
 
+      // Setting values
+      this._setArgument('path', fname);
+      this._setArgument('mime', fmime);
+    };
 
 ```
 
