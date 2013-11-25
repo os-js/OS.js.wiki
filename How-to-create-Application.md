@@ -1,0 +1,78 @@
+First you need to enter the OS.js directory using a shell. Then run `./bin/create-application ProjectName`.
+
+Now you have an application template ready for use in `apps/ProjectName/`.
+
+## Adding a Window
+First you need to create a Window implementation.
+
+```javascript
+  var ApplicationProjectNameWindow = function(app) {
+    Window.apply(this, ['ApplicationProjectNameWindow', {width: 400, height: 200}, app]);
+    // Set window properties here
+  };
+
+  ApplicationProjectNameWindow.prototype = Object.create(Window.prototype);
+
+  ApplicationProjectNameWindow.prototype.init = function(wmRef, app) {
+    var root = Window.prototype.init.apply(this, arguments);
+    var self = this;
+    // Create window contents here
+    return root;
+  };
+
+  ApplicationProjectNameWindow.prototype.destroy = function() {
+    // Destroy custom objects etc. here
+    Window.prototype.destroy.apply(this, arguments);
+  };
+
+```
+
+Then add your Window in *Application::init()*
+```javascript
+  ApplicationProjectName.prototype.init = function(core, session) {
+    Application.prototype.init.apply(this, arguments);
+    var self = this;
+
+    var win = this._addWindow(new ApplicationProjectNameWindow(this));
+  };
+```
+
+To retrieve the Window later you can simply use:
+```javascript
+
+var win = this._getWindow('ApplicationTesterWindow');
+
+```
+
+## Showing a Dialog
+
+A basic example.
+```javascript
+    var app = this; // or 'this._appRef' inside a window
+    var par = null; // or refer to a parent window
+    app._createDialog('File', [{type: 'open', path: '/'}, function(btn, fname, fmime) {
+      if ( btn != 'ok' ) return;
+      alert("You selected the file: " + fname + ", " + fmime);
+    }], par);
+
+```
+
+## Adding a GUI Element
+
+Inside *Window::init()* example
+```javascript
+    var listView = this._addGUIElement(new OSjs.GUI.ListView('MyListView'), root);
+    listView.setColumns([
+      {key: 'col1',    title: 'Foo', domProperties: {width: "50"}},
+      {key: 'col2',   title: 'Bar'},
+      {key: 'col3',  title: 'Baz', domProperties: {width: "100"}}
+    ]);
+
+```
+
+To retrieve the GUIElement later you can simply use:
+```javascript
+
+var gel = this._getGUIElement('MyListView');
+
+```
