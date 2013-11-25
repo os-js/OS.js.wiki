@@ -61,6 +61,7 @@ A basic example.
 
 Inside *Window::init()* example
 ```javascript
+    var root = null; // Some DOM element to add to
     var listView = this._addGUIElement(new OSjs.GUI.ListView('MyListView'), root);
     listView.setColumns([
       {key: 'col1',    title: 'Foo', domProperties: {width: "50"}},
