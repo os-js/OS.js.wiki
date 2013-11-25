@@ -1,4 +1,5 @@
-# Alpha-1
+This page contains a list of official version releases and ChangeLogs
+# Alpha-1 (to-be announced)
 
 Rewritten from scratch with lots of improvements. Support for legacy browsers has been dropped and uses ECMAScript version 5.
 
