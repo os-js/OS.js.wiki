@@ -7,7 +7,7 @@ I will write something here soon
 
 # Documentation
 
-To view the current documentation see the [Pages](wiki/Pages) section in Wiki
+To view the current documentation see the [Pages](wiki/_pages) section in Wiki
 
 # Links
 
