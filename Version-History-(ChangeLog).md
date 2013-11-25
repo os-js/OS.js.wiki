@@ -12,7 +12,7 @@ Documentation is still not done, and API changes may still occur.
 * Session Handling (Support for resuming previous workspaces)
 * Package Management (User-installable applications)
 * User Management (Custom login and settings storage)
-* GUI Library
+* GUI Library (With Drag-and-drop support)
 * Window and Dialog Abstraction
 * Application and Service Abstraction
 * File System functions
