@@ -13,8 +13,8 @@ Lighter, Faster and simpler. Installation process simplified, requires only a we
 * Package Management (User-installable applications)
 * User Management (Custom login and settings storage)
 * GUI Library (With Drag-and-drop support)
-* Window and Dialog Abstraction
-* Application and Service Abstraction
+* Dialog Library
+* Supports both Applications and Background-services
 * File System functions
 * A basic Theme implementation (icons, sounds and CSS styles)
 
