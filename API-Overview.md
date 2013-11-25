@@ -12,10 +12,10 @@ Return the directory name of given path
 ## Function: filename()
 Return the filename of given path
 
-## Function: hexToRGB()
+## Function: HEXtoRGB()
 Convert a HEX color string to a RGB tuple
 
-## Function: RGBtoHex()
+## Function: RGBtoHEX()
 Convert a RGB (tuple) to HEX color string
 
 ## Function: $()
