@@ -5,7 +5,7 @@ Welcome to the OS.js (v2) Wiki
 I will write something here soon
 
 
-[Version history and ChangeLog](Version History (ChangeLog\)) 
+[Version history and ChangeLog](Version History (ChangeLog\) ) 
 
 # Documentation
 
