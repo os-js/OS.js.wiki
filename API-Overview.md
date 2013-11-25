@@ -112,6 +112,9 @@ A dialog for showing file process (upload, copy, move etc.)
 ## Class: FileUpload
 A dialog for uploading files via HTTP
 
+## Class: FileInfo
+A dialog for showing file information and metadata
+
 ## Class: ErrorMessage
 The default Error Message dialog
 
