@@ -1,11 +1,11 @@
 This page contains a list of official version releases and ChangeLogs
 # Alpha-1 (to-be announced)
 
-Rewritten from scratch with lots of improvements. Support for legacy browsers has been dropped and uses ECMAScript version 5.
+Rewritten from scratch with lots of improvements. Support for legacy browsers has been dropped and uses ECMAScript v5.
 
 Lighter, Faster and simpler. Installation process simplified, requires only a web-server.
 
-Documentation is still not done, and API changes may still occur.
+*Documentation is still not done, and API changes may still occur.*
 
 * Window Manager
 * Desktop Environment
