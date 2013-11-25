@@ -1,0 +1,1 @@
+Welcome to the OS.js-v2 wiki!
