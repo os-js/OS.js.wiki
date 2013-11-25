@@ -109,4 +109,31 @@ var gel = this._getGUIElement('MyListView');
 
 ```
 
-## 
+```javascript
+OSjs.Core.launch('MyApplicationName', {path: '/some/file.png', mime: 'image/png'});
+```
+
+## Adding DnD Support
+
+Uses 'openFile' from above example
+
+```javascript
+  var MyApplicationNameWindow = function(app, opts) {
+    Window.apply(this, ['MyApplicationNameWindow', opts, app]);
+    this._icon = "apps/accessories-text-editor.png";
+    this._title = "DnD Support";
+    this._properties.allow_drop = true;
+  };
+
+
+  MyApplicationNameWindow.prototype._onDndEvent = function(ev, type, item, args) {
+    Window.prototype._onDndEvent.apply(this, arguments);
+    if ( type === 'itemDrop' && item ) {
+      var data = item.data;
+      if ( data && data.type === 'file' && data.mime ) {
+        openFile(data.path, data.mime);
+      }
+    }
+  };
+
+```
