@@ -35,10 +35,9 @@ Upload a file with HTTP XHR (Ajax)
 
 ## Function: Ajax()
 Send a HTTP XHR Request (AJAX)
+
 # Core
 Namespace: **OSjs.Core**
-
-Namespace: **OSjs.API**
 
 ## Class: Process
 The base class for any Application or Service
@@ -57,6 +56,9 @@ The base class for any Dialog Window
 
 ## Class: WindowManager
 The base class for Window Managment. *CoreWM* is the default implementation
+
+# Core Helpers
+Namespace: **OSjs.API**
 
 ## Function: getWMInstance()
 Gets the current running Window Manager instance (Default: *CoreWM*)
