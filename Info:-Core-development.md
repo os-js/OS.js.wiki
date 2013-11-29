@@ -1,0 +1,48 @@
+If you are making changes to the core (backend and frontend code) make sure to follow these simple rules
+
+* No tabs -- use 2 spaces
+* Class names starts with uppercase letter (Ex: *MyClassName*)
+* Method names starts with lowercase letter (Ex: *MyClassName->getSomething()*)
+* Function names also starts with lowercase letter
+
+Example on coding style:
+
+```javascript
+/**
+ * This is a comment
+ */
+(function() {
+
+  // This is a class of some sort
+  var MyClassName = function(name, items) {
+    if ( !name ) throw "MyClassName constructor expects 'name'!";
+
+    items = items || 10;
+
+    this._name = name;
+    this._data = [];
+
+    var i = 0, l = items;
+    for ( i; i < l; i++ ) {
+      this._data.push('Something ' + i);
+    }
+  };
+
+  MyClassName.prototype.getData = function() {
+    return JSON.stringify({
+      name: this._name,
+      data: this._data
+    });
+  };
+
+  // Namespace
+  window.MyNamespace = window.MyNamespace || {};
+  MyNamespace.MyClassName = MyClassName;
+
+  // Run
+  window.onload = function() {
+    console.log((new MyNamespace.MyClassName('Anders')).getData());
+  };
+
+})();
+```
