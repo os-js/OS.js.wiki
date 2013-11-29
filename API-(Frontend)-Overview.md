@@ -38,6 +38,8 @@ Send a HTTP XHR Request (AJAX)
 # Core
 Namespace: **OSjs.Core**
 
+Namespace: **OSjs.API**
+
 ## Class: Process
 The base class for any Application or Service
 
@@ -74,8 +76,11 @@ Gets the default filesystem path
 ## Function: getCallURL()
 Gets the API Calling URL for XHR
 
-## Function: getFilesystemURL()
-Gets the FS API URL for XHR
+## Function: getThemeCSS()
+Gets the URL to a theme css file
+
+## Function: getResourceURL()
+Gets the URL to a resource file
 
 ## Function: getThemeResource()
 Get a resource that belongs to a theme. Images, Sounds etc.
@@ -143,6 +148,9 @@ Makes a DOM element draggable
 # Function: createDroppable()
 Makes a DOM element droppable
 
+# Function: getFileIcon()
+Get path to a file-icon with path+mime
+
 ## Class: GUIElement
 The base class for all GUI Classes
 
@@ -179,3 +187,6 @@ Canvas wrapper Class.
 
 ## Class: ProgressBar
 Display progress in percentage with ProgressBar
+
+## Class: RichText
+A RichText editor style element using iframe
