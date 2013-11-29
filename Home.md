@@ -2,8 +2,7 @@ Welcome to the OS.js (v2) Wiki
 
 # About
 
-I will write something here soon
-
+OS.js is a small, fast and simple Cloud/Web desktop based solution.
 
 # Documentation
 
