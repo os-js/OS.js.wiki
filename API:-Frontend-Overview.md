@@ -1,194 +1,194 @@
 This is a small overview of all the API functions and classes in the public namespace.
 
-# Utils
+## Utils
 Namespace: **OSjs.Utils**
 
-## Function: getCompability()
+### Function: getCompability()
 Get a tuple with supported features in browser.
 
-## Function: dirname()
+### Function: dirname()
 Return the directory name of given path
 
-## Function: filename()
+### Function: filename()
 Return the filename of given path
 
-## Function: HEXtoRGB()
+### Function: HEXtoRGB()
 Convert a HEX color string to a RGB tuple
 
-## Function: RGBtoHEX()
+### Function: RGBtoHEX()
 Convert a RGB (tuple) to HEX color string
 
-## Function: $()
+### Function: $()
 Get DOM element by Id
 
-## Function: $empty()
+### Function: $empty()
 Empty the DOM element
 
-## Function: $position()
+### Function: $position()
 Return the DOM element position in layout
 
-## Function: $index()
+### Function: $index()
 Return the DOM childNode index
 
-## Function: AjaxUpload()
+### Function: AjaxUpload()
 Upload a file with HTTP XHR (Ajax)
 
-## Function: Ajax()
+### Function: Ajax()
 Send a HTTP XHR Request (AJAX)
 
-# Core
+## Core
 Namespace: **OSjs.Core**
 
-## Class: Process
+### Class: Process
 The base class for any Application or Service
 
-## Class: Application
+### Class: Application
 The base class for any Application
 
-## Class: Service
+### Class: Service
 The base class for any Service
 
-## Class: Window
+### Class: Window
 The base class for any Window
 
-## Class: DialogWindow
+### Class: DialogWindow
 The base class for any Dialog Window
 
-## Class: WindowManager
+### Class: WindowManager
 The base class for Window Managment. *CoreWM* is the default implementation
 
-# Core Helpers
+## Core Helpers
 Namespace: **OSjs.API**
 
-## Function: getWMInstance()
+### Function: getWMInstance()
 Gets the current running Window Manager instance (Default: *CoreWM*)
 
-## Function: getCoreInstance()
+### Function: getCoreInstance()
 Gets the current running Main instance
 
-## Function: getCoreService()
+### Function: getCoreService()
 Gets the current running Core Service (Default: *CoreService*)
 
-## Function: getConfig()
+### Function: getConfig()
 Get a configuration value by Key
 
-## Function: getDefaultPath()
+### Function: getDefaultPath()
 Gets the default filesystem path
 
-## Function: getCallURL()
+### Function: getCallURL()
 Gets the API Calling URL for XHR
 
-## Function: getThemeCSS()
+### Function: getThemeCSS()
 Gets the URL to a theme css file
 
-## Function: getResourceURL()
+### Function: getResourceURL()
 Gets the URL to a resource file
 
-## Function: getThemeResource()
+### Function: getThemeResource()
 Get a resource that belongs to a theme. Images, Sounds etc.
 
-## Function: call()
+### Function: call()
 Do API call
 
-## Function: error()
+### Function: error()
 Display the default error dialog
 
-## Function: launch()
+### Function: launch()
 Launch Application by name and arguments
 
-## Function: open()
+### Function: open()
 Open a file and automatically launch in correct Application. Determined by MIME type.
 If more than one application is available a chooser will be displayed.
 
-## Function: playSound()
+### Function: playSound()
 Plays a sound by name.
 
-# Dialogs
+## Dialogs
 
 Namespace: **OSjs.Dialogs**
 
-## Class: _StandardDialog
+### Class: _StandardDialog
 The base class for most of the Dialogs
 
-## Class: File
+### Class: File
 A file Open/Save dialog.
 
-## Class: FileProgress
+### Class: FileProgress
 A dialog for showing file process (upload, copy, move etc.)
 
-## Class: FileUpload
+### Class: FileUpload
 A dialog for uploading files via HTTP
 
-## Class: FileInfo
+### Class: FileInfo
 A dialog for showing file information and metadata
 
-## Class: ErrorMessage
+### Class: ErrorMessage
 The default Error Message dialog
 
-## Class: Alert
+### Class: Alert
 The default Alert Message dialog (Replaces browser alert())
 
-## Class: Confirm
+### Class: Confirm
 The default Confirm dialog (Replaces browser confirm())
 
-## Class: Input
+### Class: Input
 The default Input dialog (Replaces browser prompt())
 
-## Class: Color
+### Class: Color
 Color chooser dialog
 
-## Class: ApplicationChooser
+### Class: ApplicationChooser
 Application launcher dialog
 
-# GUI
+## GUI
 
 Namespace: **OSjs.GUI**
 
-# Function: createDraggable()
+### Function: createDraggable()
 Makes a DOM element draggable
 
-# Function: createDroppable()
+### Function: createDroppable()
 Makes a DOM element droppable
 
-# Function: getFileIcon()
+### Function: getFileIcon()
 Get path to a file-icon with path+mime
 
-## Class: GUIElement
+### Class: GUIElement
 The base class for all GUI Classes
 
-## Class:Menu
+### Class:Menu
 A context menu implementation
 
-## Class: MenuBar
+### Class: MenuBar
 Menu Bar used in Windows. Makes use of *Menu* Class
 
-## Class: ListView
+### Class: ListView
 A list view (tables)
 
-## Class: FileView
+### Class: FileView
 A implementation of *ListView* that displays file listings using the FS API.
 Used in *FileDialog*.
 
-## Class: Textarea
+### Class: Textarea
 Textarea implementation.
 
-## Class: ColorSwatch
+### Class: ColorSwatch
 Color Picker/Swatch implementation.
 
-## Class: StatusBar
+### Class: StatusBar
 A Status Bar for displaying info.
 
-## Class: Slider
+### Class: Slider
 Slider for adjusting a value
 
-## Class: ToolBar
+### Class: ToolBar
 A Tool Bar for adding buttons etc.
 
-## Class: Canvas
+### Class: Canvas
 Canvas wrapper Class.
 
-## Class: ProgressBar
+### Class: ProgressBar
 Display progress in percentage with ProgressBar
 
-## Class: RichText
+### Class: RichText
 A RichText editor style element using iframe
