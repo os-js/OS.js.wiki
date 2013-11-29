@@ -1,11 +1,14 @@
 If you are making changes to the core (backend and frontend code) make sure to follow these simple rules
 
 * No tabs -- use 2 spaces
-* Class names starts with uppercase letter (Ex: *MyClassName*)
-* Method names starts with lowercase letter (Ex: *MyClassName->getSomething()*)
-* Function names also starts with lowercase letter
+* Class names starts with uppercase letter (CamelCase)
+* Method names starts with lowercase letter (camelCase)
+* Function names also starts with lowercase letter (camelCase)
+* Variable names also starts with lowercase letter (camelCase)
+* No global variables!
+* Use exceptions!
 
-Example on coding style:
+Example of accepted coding style:
 
 ```javascript
 /**
