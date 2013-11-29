@@ -6,7 +6,9 @@ OS.js is a small, fast and simple Cloud/Web desktop based solution.
 
 # Documentation
 
-To view the current documentation see the [Pages](wiki/_pages) section in Wiki
+All the documentation is located in the [Pages](wiki/_pages) section.
+
+If you are looking for source-code documentation see the `doc/` directory.
 
 # Links
 
