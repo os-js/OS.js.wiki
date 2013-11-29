@@ -31,11 +31,13 @@ Example of accepted coding style:
     }
   };
 
-  MyClassName.prototype.getData = function() {
-    return JSON.stringify({
+  MyClassName.prototype.getData = function(toString) {
+    var data = {
       name: this._name,
       data: this._data
-    });
+    };
+
+    return toString ? JSON.stringify(data) : data;
   };
 
   // Namespace
@@ -44,7 +46,7 @@ Example of accepted coding style:
 
   // Run
   window.onload = function() {
-    console.log((new MyNamespace.MyClassName('Anders')).getData());
+    console.log((new MyNamespace.MyClassName('Anders')).getData(true));
   };
 
 })();
