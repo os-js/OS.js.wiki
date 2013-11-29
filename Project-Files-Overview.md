@@ -5,6 +5,12 @@ An overview of all the files in the project
 ### api.php
 The default PHP backend
 
+### functions.php
+Default functions and handlers
+
+### config.example.php
+A configuration example file
+
 ## Frontend
 
 ### blank.css
@@ -36,6 +42,9 @@ Preloading library
 
 ### utils.js
 Utils namespace code
+
+### richtext.html
+A template for GUI RichText class
 
 ## Themes
 
