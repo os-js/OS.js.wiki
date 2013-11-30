@@ -137,6 +137,9 @@ The default Input dialog (Replaces browser prompt())
 ### Class: Color
 Color chooser dialog
 
+### Class: Font
+Font type and size chooser
+
 ### Class: ApplicationChooser
 Application launcher dialog
 
