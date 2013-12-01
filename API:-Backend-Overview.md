@@ -1,4 +1,13 @@
-OS.js uses JSON via XHR (Ajax) to communicate with a backend (filesystem or applications using custom API).
+The backend serves static files and gives access to the Filesystem. It also handles Application APIs, file uploads and raw data reading.
+
+## HTTP Methods used
+
+Static resources are always fetched with a GET request.
+
+File uploads are done with a POST request.
+
+## XHR
+By default OS.js uses Ajax
 
 A normal response looks like this:
 ```
@@ -9,19 +18,3 @@ A normal response looks like this:
 ```
 {"error": "Unknown Error - end reached", "result": null}
 ```
-# HTTP POST
-
-## Uploads
-File-uploads are handled with a direct POST.
-
-## Functions
-
-### application
-Call Application API file. Arguments used: *application*, *method*, *arguments*
-
-### fs
-Do a filesystem operation. Arguments used: *method*, *arguments*
-
-# HTTP GET
-Normal resources are fetched via GET (Applications and Themes).
-Applications reading raw data uses the **fs** API call.
