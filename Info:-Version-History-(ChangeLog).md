@@ -17,7 +17,6 @@ Rewritten from scratch with a lot of improvements. Lighter, faster and simpler!
 * Can run without any backend (excluding filesystem operations and application specific APIs)
 
 Comes with application bundle:
-* **CoreService** Core Service providing basic handling of backend API
 * **CoreWM** The default Window Manager/Desktop Environment
 * **Draw** Drawing application
 * **File Manager** File Management application
