@@ -1,12 +1,17 @@
 An overview of all the files in the project
 
+## Misc
+
+### packages.json
+Collection of all package metadata
+
 ## Backend
 
 ### api.php
 The default PHP backend
 
-### functions.php
-Default functions and handlers
+### vfs.php
+Filesystem handling in backend
 
 ### config.example.php
 A configuration example file
@@ -35,7 +40,7 @@ Default styles for Dialogs
 GUI namespace code
 
 ### main.js
-Launcher code
+Launcher and default handling code
 
 ### preloader.js
 Preloading library
@@ -43,8 +48,6 @@ Preloading library
 ### utils.js
 Utils namespace code
 
-### richtext.html
-A template for GUI RichText class
 
 ## Themes
 
