@@ -1,11 +1,7 @@
 This page contains a list of official version releases and ChangeLogs
 # Alpha-1 (to-be announced)
 
-Rewritten from scratch with lots of improvements. Support for legacy browsers has been dropped and uses ECMAScript v5.
-
-Lighter, Faster and simpler. Installation process simplified, requires only a web-server.
-
-*Documentation is still not done, and API changes may still occur.*
+Rewritten from scratch with a lot of improvements. Lighter, faster and simpler!
 
 * Window Manager
 * Desktop Environment
@@ -17,6 +13,8 @@ Lighter, Faster and simpler. Installation process simplified, requires only a we
 * Supports both Applications and Background-services
 * File System functions
 * A basic Theme implementation (icons, sounds and CSS styles)
+* Simplified installation process (just two simple steps)
+* Can run without any backend (excluding filesystem operations and application specific APIs)
 
 Comes with application bundle:
 * **CoreService** Core Service providing basic handling of backend API
