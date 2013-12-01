@@ -39,8 +39,14 @@ Default styles for Dialogs
 ### gui.js
 GUI namespace code
 
+### main.css
+Basic CSS for styles outside the Core processes
+
 ### main.js
 Launcher and default handling code
+
+### handler.js
+Code for default handling of settings, package metadata, sessions, logins etc.
 
 ### preloader.js
 Preloading library
