@@ -23,7 +23,7 @@ SomeName.prototype.myFunction = function() { // Application method
 Filesystem API access
 ```javascript
 // Request: {method: 'fs', arguments: {method: 'fs_function', arguments: [arg1, ...]}}
-
+// Will call FS::fs_function() on 'backend/vfs.php'
 OSjs.API.call('fs', {method: 'fs_function', arguments: [arg1, ...]}, function(result) {
 
 });
