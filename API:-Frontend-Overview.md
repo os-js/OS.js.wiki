@@ -66,17 +66,11 @@ Gets the current running Window Manager instance (Default: *CoreWM*)
 ### Function: getCoreInstance()
 Gets the current running Main instance
 
-### Function: getCoreService()
-Gets the current running Core Service (Default: *CoreService*)
-
 ### Function: getConfig()
 Get a configuration value by Key
 
 ### Function: getDefaultPath()
 Gets the default filesystem path
-
-### Function: getCallURL()
-Gets the API Calling URL for XHR
 
 ### Function: getThemeCSS()
 Gets the URL to a theme css file
