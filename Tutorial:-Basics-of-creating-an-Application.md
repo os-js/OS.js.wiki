@@ -4,6 +4,24 @@ Now you have an application template ready for use in `apps/ProjectName/`.
 
 Below are some snipplets to show you how to do the most common tasks.
 
+## Package metadata file
+This is a JSON-encoded file with some basic info about a package:
+
+```javascript
+{
+  "ApplicationApplicationName":  { // ClassName set in OSjs.Applications
+    "name":       "Application Name", // Application name
+    "mime":       null, // Or an array of regext match MIME strings
+    "icon":       "apps/file-manager.png", // Application icon
+    "preload":    [ // A list of files to preload in order to run app
+      {"src": "main.js", "type": "javascript"},
+      {"src": "main.css", "type": "stylesheet"}
+    ]
+  }
+}
+
+```
+
 ## Adding a Window
 First you need to create a Window implementation.
 
