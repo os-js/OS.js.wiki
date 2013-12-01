@@ -6,6 +6,26 @@ Static resources are always fetched with a GET request.
 
 File uploads are done with a POST request.
 
+### Functions
+
+```javascript
+// Request: {method: 'application', arguments: {application: 'SomeName', method: 'MethodName', arguments: [arg1, arg2,...]}}
+
+
+SomeName.prototype.myFunction = function() { // Application method
+  this._call('MethodName', [arg1, arg2, ...], function(result) {
+  });
+};
+
+```
+
+```javascript
+// Request: {method: 'fs', arguments: {method: 'fs_function', arguments: [arg1, ...]}}
+
+OSjs.API.call('SomeName', [arg1, ...], function(result) {
+
+});
+```
 ## XHR
 By default OS.js uses Ajax
 
