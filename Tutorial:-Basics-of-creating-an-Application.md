@@ -23,6 +23,8 @@ This is a JSON-encoded file with some basic info about a package:
 
 ```
 
+To add the application to the global list you have to run `./bin/create-manifest`
+
 ## Adding a Window
 First you need to create a Window implementation.
 
