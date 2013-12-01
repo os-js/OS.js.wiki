@@ -60,6 +60,9 @@ The base class for Window Managment. *CoreWM* is the default implementation
 ## Core Helpers
 Namespace: **OSjs.API**
 
+### Function: getHandlerInstance()
+Gets the current running Core Handler
+
 ### Function: getWMInstance()
 Gets the current running Window Manager instance (Default: *CoreWM*)
 
@@ -67,7 +70,7 @@ Gets the current running Window Manager instance (Default: *CoreWM*)
 Gets the current running Main instance
 
 ### Function: getConfig()
-Get a configuration value by Key
+Get a configuration value by Key (via Handler)
 
 ### Function: getDefaultPath()
 Gets the default filesystem path
