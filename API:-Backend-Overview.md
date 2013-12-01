@@ -8,6 +8,23 @@ Static resources are always fetched with a GET request.
 
 File uploads are done with a POST request.
 
+Getting raw file data is also done with a POST request.
+
+
+## XHR
+By default OS.js uses Ajax
+
+A normal request looks like this:
+```
+{"method": "SomeFunctionName", "arguments": []}
+```
+
+A normal response looks like this:
+```
+{"error": "Unknown Error - end reached", "result": null}
+```
+
+
 ### Functions
 Application API request
 
@@ -29,16 +46,4 @@ Filesystem API access
 OSjs.API.call('fs', {method: 'fs_function', arguments: [arg1, ...]}, function(result) {
 
 });
-```
-## XHR
-By default OS.js uses Ajax
-
-A normal request looks like this:
-```
-{"method": "SomeFunctionName", "arguments": []}
-```
-
-A normal response looks like this:
-```
-{"error": "Unknown Error - end reached", "result": null}
 ```
