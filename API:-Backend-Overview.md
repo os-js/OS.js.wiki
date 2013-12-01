@@ -1,4 +1,6 @@
-The backend serves static files and gives access to the Filesystem. It also handles Application APIs, file uploads and raw data reading.
+The web-server serves the static files.
+
+Backend gives access to filesystem and custom Application APIs -- also handles uploads.
 
 ## HTTP Methods used
 
