@@ -5,6 +5,12 @@ An overview of all the files in the project
 ### packages.json
 Collection of all package metadata
 
+### bin/create-application
+Takes application name as argument. Will create a basic application codebase for you
+
+### bin/create-manifest
+Checks all packages and creates a manifest for the frontend. (Combined list of metadata)
+
 ## Backend
 
 ### api.php
