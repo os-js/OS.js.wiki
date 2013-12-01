@@ -43,7 +43,7 @@ GUI namespace code
 Basic CSS for styles outside the Core processes
 
 ### main.js
-Launcher and default handling code
+Contains default settings and main launch code
 
 ### handler.js
 Code for default handling of settings, package metadata, sessions, logins etc.
