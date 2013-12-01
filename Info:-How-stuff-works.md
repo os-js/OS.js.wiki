@@ -12,6 +12,15 @@ This is a brief description of how initialization works:
 6. Client: launches the Window Manager
 7. Client: Reloads the user session and settings (if any)
 
+## Applications
+See the Page overview if you want Tutorials on creating an Application.
+
+When the user requests application launch, it's dependencies are loaded into the DOM using a preloader.
+What resources to load is defined in `package.json`. If they all got loaded without errors
+OS.js will try to construct the Class and run the code.
+
+Application is killed upon initialization error.
+
 ## Communication
 
 Communication with the backend occurs when requesting a filesystem or Application API.
