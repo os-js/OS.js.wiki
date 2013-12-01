@@ -4,7 +4,9 @@ By default no logins are handled and all data is stored using *localStorage* (in
 
 ## Adding
 
-Just create a script and extend the `DefaultHandler` class. Then change the handler name in the configuration (There is a Wiki page for this)
+Just create a script and extend the `DefaultHandler` class (see `handler.js`).
+
+Then change the handler name in the configuration (There is a Wiki page for this)
 
 ## Detailed
 
