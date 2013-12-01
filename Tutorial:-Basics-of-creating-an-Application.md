@@ -158,3 +158,9 @@ Uses 'openFile' from above example
   };
 
 ```
+
+## Reserved method names
+
+All base classes have their methods and variables prefixed with an underscore, with exception of these:
+* **init()** Initializer
+* **destroy()** Destructor
