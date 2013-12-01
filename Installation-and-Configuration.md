@@ -1,4 +1,4 @@
-No configuration is required to make OS.js run by default.
+No configuration is required to make OS.js run by default. Installation instructions is found in `INSTALL.md`
 
 ## Frontend
 
