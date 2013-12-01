@@ -1,4 +1,4 @@
-OS.js uses JSON via XHR (Ajax) to communicate with a backend.
+OS.js uses JSON via XHR (Ajax) to communicate with a backend (filesystem or applications using custom API).
 
 A normal response looks like this:
 ```
