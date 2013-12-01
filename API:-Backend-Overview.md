@@ -9,7 +9,7 @@ File uploads are done with a POST request.
 ## XHR
 By default OS.js uses Ajax
 
-A normal response looks like this:
+A normal request looks like this:
 ```
 {"method": "SomeFunctionName", "arguments": []}
 ```
