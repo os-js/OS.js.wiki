@@ -1,5 +1,7 @@
+Basic troubleshooting guide. OS.js runs without much interaction with a backend -- so if you're experiencing errors in the frontend JavaScript code; submit a bug-report and it will be fixed in the next release.
+
 ## HTTP 500 when loading page
-There is something wrong with your web-server.
+There is something wrong with your web-server. See your error logs.
 
 ## HTTP 404 on resources (images, sounds, theme files)
 Did you clone OS.js using the *--recursive* option? You are probably missing the external modules in `themes/default/`.
