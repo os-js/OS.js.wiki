@@ -10,6 +10,7 @@ This is a JSON-encoded file with some basic info about a package:
 ```javascript
 {
   "ApplicationApplicationName":  {               // Class Name set in OSjs.Applications
+    "enabled":    true,                          // If 'false' application will not be loaded or launchable
     "name":       "Application Name",            // Application name
     "mime":       null,                          // Or an array of regext match MIME strings
     "icon":       "apps/file-manager.png",       // Application icon
