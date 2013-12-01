@@ -61,7 +61,7 @@ Then add your Window in *Application::init()*
 To retrieve the Window later you can simply use:
 ```javascript
 
-var win = this._getWindow('ApplicationTesterWindow');
+var win = this._getWindow('ApplicationProjectNameWindow');
 
 ```
 
