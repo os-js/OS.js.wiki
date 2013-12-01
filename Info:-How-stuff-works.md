@@ -6,8 +6,8 @@ This is a brief description of how initialization works:
 
 1. `index.html` is loaded with static resources
 2. `main.js` takes over and starts up the `Handler`
-3. User: Login occurs
-4. Client: starts up `Main` process
+3. Client: starts up `Main` process
+4. User: Login occurs
 5. Client: loads the `packages.json` file via GET
 6. Client: launches the Window Manager
 7. Client: Reloads the user session and settings (if any)
