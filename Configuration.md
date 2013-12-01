@@ -1,3 +1,5 @@
+No configuration is required to make OS.js run by default.
+
 ## Frontend
 
 You have to create your own file called `frontend/settings.js`.
