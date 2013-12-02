@@ -45,6 +45,9 @@ Default styles for Dialogs
 ### gui.js
 GUI namespace code
 
+### helpers.js
+Misc helpers for easier building of applications
+
 ### main.css
 Basic CSS for styles outside the Core processes
 
