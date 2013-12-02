@@ -35,13 +35,14 @@ git clone http://some-repositry.git apps-repository
 ```
 
 ```php
+<?php
 // In config.php -- you can use absolute directories if you want
 $dirs = Array(
   realpath(dirname(__FILE__) . "/../apps"),
   realpath(dirname(__FILE__) . "/../apps-repository")
 );
-if ( !defined("APPDIR") )    define("APPDIR",      implode(":", $dirs));
-
+define("APPDIR", implode(":", $dirs));
+?>
 ```
 
 ```shell
