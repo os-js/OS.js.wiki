@@ -23,3 +23,28 @@ Make it something like this:
 ## Backend
 
 Follow the example in `backend/config.example.php`
+
+## Misc
+
+You can add multiple application repositories by cloning into OS.js base directory and adding it to the application path in backend. Example:
+
+```
+# Add repository
+cd /var/www/OSjs
+git clone http://some-repositry.git apps-repository
+```
+
+```
+// In config.php -- you can use absolute directories if you want
+$dirs = Array(
+  realpath(dirname(__FILE__) . "/../apps"),
+  realpath(dirname(__FILE__) . "/../apps-repository")
+);
+if ( !defined("APPDIR") )    define("APPDIR",      implode(":", $dirs));
+
+```
+
+```
+# Update package manifest
+./bin/create-manifest
+```
