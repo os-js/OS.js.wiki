@@ -1,4 +1,4 @@
-A *Core Handler* does the basic startup, logins, package loading and settings management.
+A *Core Handler* does the basic startup, logins, package loading, resource fetching and settings management.
 
 By default no logins are handled and all data is stored using *localStorage* (in browser).
 
