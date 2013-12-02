@@ -49,3 +49,6 @@ define("APPDIR", implode(":", $dirs));
 # Update package manifest
 ./bin/create-manifest
 ```
+
+### Repositories
+* https://github.com/andersevenrud/OS.js-v2-extras
