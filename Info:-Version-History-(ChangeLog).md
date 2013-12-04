@@ -17,6 +17,7 @@ Rewritten from scratch with a lot of improvements. Lighter, faster and simpler!
 * Can run without any backend (excluding filesystem operations and application specific APIs)
 
 Comes with application bundle:
+* **About** Just an "About" application
 * **CoreWM** The default Window Manager/Desktop Environment
 * **Draw** Drawing application
 * **File Manager** File Management application
