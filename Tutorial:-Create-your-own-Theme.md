@@ -4,7 +4,9 @@ A brief tutorial on how to add your own themes.
 Copy `default.css` to `mythemename.css`
 
 ## Create Icon and Sound paths
-If you want to use the default sounds and icons, just symlink the folder `default` to the name of your theme.
+If you want to use the default sounds and icons, just symlink the folder `default` to `mythemename`.
+
+If you have a set of custom resources, just follow the structure of the directory `default`.
 
 ## Make available in WM
 Now you need to edit or create a settings file (there is a Wiki Page on this) and add this:
