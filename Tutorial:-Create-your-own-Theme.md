@@ -1,4 +1,4 @@
-A brief tutorial on how to add your own themes.
+A brief tutorial on how to add your own themes. This all takes place in the `themes` folder
 
 ## Create CSS file
 Copy `default.css` to `mythemename.css`
