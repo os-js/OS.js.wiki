@@ -12,12 +12,13 @@ If you have a set of custom resources, just follow the structure of the director
 Now you need to edit or create a settings file (there is a Wiki Page on this) and add this:
 ```javascript
 var themes = {'default': {title: 'Default'}, 'mythemename': {title: 'My Theme'}};
-
+var defaults = null;
+//defaults = {theme: 'mythemename'}; // If you want this as default (for new users)
 // In the settings object:
 // ...
           WM : {
             exec: 'CoreWM',
-            args: {themes: themes, defaults: null}
+            args: {themes: themes, defaults: defaults}
           }
 // ...
 
