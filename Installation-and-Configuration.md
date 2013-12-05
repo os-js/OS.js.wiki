@@ -52,3 +52,19 @@ define("APPDIR", implode(":", $dirs));
 
 ### Repositories
 * https://github.com/andersevenrud/OS.js-v2-extras
+
+## Examples
+
+### On ubuntu running Apache
+
+In **/etc/apache2/sites-enabled/100-osjs**
+```
+<VirtualHost *:80>
+        ServerName osj.domain.no
+        DocumentRoot /home/user/OS.js-v2
+        <Directory />
+                Options FollowSymLinks
+                AllowOverride All
+        </Directory>
+</VirtualHost>
+```
