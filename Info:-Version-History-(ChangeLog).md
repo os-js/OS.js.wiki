@@ -25,3 +25,4 @@ Comes with application bundle:
 * **Process Viewer** See running processes (stats and support for killing)
 * **Settings** Set Window Manager and Core settings
 * **Textpad** A simple Notepad-like application
+* **Music Player** You guessed it...
