@@ -3,6 +3,12 @@ This is a small overview of all the API functions and classes in the public name
 ## Utils
 Namespace: **OSjs.Utils**
 
+### Function: mergeObject()
+Merge two objects together
+
+### Function: inArray()
+Check if given value is in array
+
 ### Function: getCompability()
 Get a tuple with supported features in browser.
 
@@ -69,9 +75,6 @@ Gets the current running Window Manager instance (Default: *CoreWM*)
 ### Function: getCoreInstance()
 Gets the current running Main instance
 
-### Function: getConfig()
-Get a configuration value by Key (via Handler)
-
 ### Function: getDefaultPath()
 Gets the default filesystem path
 
@@ -83,6 +86,10 @@ Gets the URL to a resource file
 
 ### Function: getThemeResource()
 Get a resource that belongs to a theme. Images, Sounds etc.
+
+
+### Function: getApplicationResource()
+Same as ThemeResource only get from an Application package
 
 ### Function: call()
 Do API call
@@ -166,8 +173,7 @@ Menu Bar used in Windows. Makes use of *Menu* Class
 A list view (tables)
 
 ### Class: FileView
-A implementation of *ListView* that displays file listings using the FS API.
-Used in *FileDialog*.
+Browse files using *ListView* and *IconView* (Using FS API).
 
 ### Class: Textarea
 Textarea implementation.
@@ -190,5 +196,26 @@ Canvas wrapper Class.
 ### Class: ProgressBar
 Display progress in percentage with ProgressBar
 
+### Class: IconView
+Icon View
+
 ### Class: RichText
 A RichText editor style element using iframe
+
+### Class: Tabs
+Contains multiple views. Switch with tab-selection
+
+### Class: Select
+A normal dropdown box
+
+### Class: Text
+A normal text-area
+
+### Class: Checkbox
+A normal check-box with label
+
+### Class: Radio
+A normal radio-button with label
+
+### Class: Button
+A normal button
