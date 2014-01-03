@@ -24,7 +24,7 @@ Make it something like this:
 
 Follow the example in `backend/config.example.php`
 
-## Misc
+## Applications
 
 You can add multiple application repositories by cloning into OS.js base directory and adding it to the application path in backend. Example:
 
