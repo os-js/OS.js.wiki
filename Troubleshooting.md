@@ -15,4 +15,6 @@ Check your configured path permissions. It is very important that the web-server
 ## No Applications in frontend?
 Make sure you have the `packages.json` file and that it contains data.
 
-If not just run `bin/create-manifest`
+If not just run `bin/create-manifest`.
+
+**Make sure this file is served with the MIME type application/json or else parsing will fail and applications will not be loaded correctly. Use the debug tools in the browser to look up the response Content-Type or simply use curl: `curl -i -X HEAD http://osjsv2.0o.no/packages.json` **
