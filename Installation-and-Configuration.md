@@ -97,6 +97,8 @@ You also need to configure the frontend settings **Core.Home** (see *Frontend* s
 
 It is highly recommended to keep this path outside of your OS.js installation of security reasons.
 
+*You can manually modify these changes in `main.js` and `api.php` but is not recommended if you use Git*
+
 ### Example
 
 OS.js is installed in `/home/someuser/OS.js`, create directories `/home/someuser/OS.js-FS/home` and `/home/someuser/OS.js-FS/tmp`.
