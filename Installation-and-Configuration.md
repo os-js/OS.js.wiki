@@ -102,10 +102,11 @@ It is highly recommended to keep this path outside of your OS.js installation of
 OS.js is installed in `/home/someuser/OS.js`, create directories `/home/someuser/OS.js-FS/home` and `/home/someuser/OS.js-FS/tmp`.
 
 **In backend (ref. api.php):**
-
+```
 HOMEDIR = /home/someuser/OS.js-FS/home
 TMPDIR = /home/someuser/OS.js-FS/tmp
-
+```
 **In frontend (ref. main.js):**
-
+```
 Home = /home/someuser/OS.js-FS/home
+```
