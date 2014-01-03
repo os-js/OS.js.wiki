@@ -68,3 +68,15 @@ In **/etc/apache2/sites-enabled/100-osjs**
         </Directory>
 </VirtualHost>
 ```
+
+## Workarounds
+
+If you do not have access to a shell/terminal (ex. if using FTP only server) you have to manually make some changes to be able to run files in 'bin'.
+
+* Rename 'bin/create-manifest' to 'bin/create-manifest.php' (ex)
+* In '.htaccess' comment out the line restricting outside access to 'bin/' folder (see comments in file)
+* Make sure the root directory of OS.js is writable by web-server
+
+Now you can run the scripts with http://myhosting.net/bin/create-manifest.php
+
+**Please note that after making these changes EVERYONE can run this file. Use htpasswd or similar to restrict access if using in a production environment**
