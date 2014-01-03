@@ -88,3 +88,24 @@ Now you can run the scripts with http://myhosting.net/bin/create-manifest.php
   * https://github.com/andersevenrud/osjs-icon-theme
 * Download and unpack sound theme into `themes/default/sounds`
   * https://github.com/andersevenrud/osjs-sound-theme
+
+## Setting Filesystem paths
+
+To change the path you need to create a settings file (see *Backend* section above) and change these constants: **HOMEDIR** and **TMPDIR**.
+
+You also need to configure the frontend settings **Core.Home** (see *Frontend* section above).
+
+It is highly recommended to keep this path outside of your OS.js installation of security reasons.
+
+### Example
+
+OS.js is installed in `/home/someuser/OS.js`, create directories `/home/someuser/OS.js-FS/home` and `/home/someuser/OS.js-FS/tmp`.
+
+**In backend (ref. api.php):**
+
+HOMEDIR = /home/someuser/OS.js-FS/home
+TMPDIR = /home/someuser/OS.js-FS/tmp
+
+**In frontend (ref. main.js):**
+
+Home = /home/someuser/OS.js-FS/home
