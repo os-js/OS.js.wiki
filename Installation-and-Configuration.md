@@ -80,3 +80,11 @@ If you do not have access to a shell/terminal (ex. if using FTP only server) you
 Now you can run the scripts with http://myhosting.net/bin/create-manifest.php
 
 **Please note that after making these changes EVERYONE can run this file. Use htpasswd or similar to restrict access if using in a production environment**
+
+## Installation without Git
+
+* First download the main OS.js package from Github and unpack
+* Download and unpack icon theme into `themes/default/icons`
+  * https://github.com/andersevenrud/osjs-icon-theme
+* Download and unpack sound theme into `themes/default/sounds`
+  * https://github.com/andersevenrud/osjs-sound-theme
