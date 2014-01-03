@@ -91,13 +91,11 @@ Now you can run the scripts with http://myhosting.net/bin/create-manifest.php
 
 ## Setting Filesystem paths
 
-To change the path you need to create a settings file (see *Backend* section above) and change these constants: **HOMEDIR** and **TMPDIR**.
+To change the paths you have to edit (or create custom -- see top of page) configuration files and change a couple of settings for both frontend and backend.
 
-You also need to configure the frontend settings **Core.Home** (see *Frontend* section above).
+*It is highly recommended to keep this path outside of your OS.js installation directory for security reasons.*
 
-It is highly recommended to keep this path outside of your OS.js installation of security reasons.
-
-*You can manually modify these changes in `main.js` and `api.php` but is not recommended if you use Git*
+*You can make changes directly to `main.js` and `api.php` but is not recommended if you use Git*
 
 ### Example
 
