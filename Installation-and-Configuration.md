@@ -53,9 +53,9 @@ define("APPDIR", implode(":", $dirs));
 ### Repositories
 * https://github.com/andersevenrud/OS.js-v2-extras
 
-## Examples
+## Apache setup
 
-### On ubuntu running Apache
+### On a default Ubuntu installation (example)
 
 In **/etc/apache2/sites-enabled/100-osjs**
 ```
