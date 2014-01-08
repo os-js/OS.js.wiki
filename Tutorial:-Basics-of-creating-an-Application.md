@@ -10,12 +10,13 @@ This is a JSON-encoded file with some basic info about a package:
 ```javascript
 {
   "ApplicationApplicationName":  {               // Class Name set in OSjs.Applications
-    "enabled":    true,                          // If 'false' application will not be loaded or launchable
+    "enabled":    true,                          // If 'false' application will not be loaded or launchable (Optional)
     "name":       "Application Name",            // Application name
-    "mime":       null,                          // Or an array of regext match MIME strings
+    "category":   "unknown",                     // Application category (optional)
+    "mime":       null,                          // Or an array of regext match MIME strings (Optional)
     "icon":       "apps/file-manager.png",       // Application icon (use ./my-icon.png for icon inside app folder)
-    "singular":   false,                         // Allow only one instance ?
-    "splash":     false,                         // Show a splash screen when loading application
+    "singular":   false,                         // Allow only one instance ? (Optional)
+    "splash":     false,                         // Show a splash screen when loading application (Optional)
     "preload":    [                              // A list of files to preload in order to run app
       {"src": "main.js", "type": "javascript"},
       {"src": "main.css", "type": "stylesheet"}
