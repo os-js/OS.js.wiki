@@ -22,7 +22,11 @@ Make it something like this:
 
 ## Backend
 
+### PHP
 Follow the example in `backend/config.example.php`
+
+### Nodejs
+Follow the example in `backend/settings.example.json`
 
 ## Applications
 
