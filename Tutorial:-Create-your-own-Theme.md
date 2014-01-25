@@ -1,7 +1,15 @@
 A brief tutorial on how to add your own themes. This all takes place in the `themes` folder
 
 ## Create CSS file
-Copy `default.css` to `mythemename.css`
+Copy `default.css` to `mythemename.css` or use CSS importing:
+
+```css
+
+@import url('default.css');
+
+/* Override styles from default.css here */
+
+```
 
 ## Create Icon and Sound paths
 If you want to use the default sounds and icons, just symlink the folder `default` to `mythemename`.
