@@ -15,7 +15,7 @@ Then change the handler name in the configuration (There is a Wiki page for this
 ```javascript
 /**
  * Using WebSocket as communication
- * Please note that this is intended for usage, just as an example
+ * Please note that this is _NOT_ intended for usage, just as an example
  */
 (function() {
 
