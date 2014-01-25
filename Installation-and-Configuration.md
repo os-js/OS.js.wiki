@@ -108,32 +108,31 @@ Now you can run the scripts with http://myhosting.net/bin/create-manifest.php
 
 ## Setting Filesystem paths
 
-To change the paths you have to edit (or create custom -- see top of page) configuration files and change a couple of settings for both frontend and backend.
 
 *It is highly recommended to keep this path outside of your OS.js installation directory for security reasons.*
 
-*You can make changes directly to `main.js` and `api.php` but is not recommended if you use Git*
+*You can make changes directly to `main.js`, `api.php` and `server.js` but this is not recommended if you use Git -- See how to configure OS.js in the top of this page*
 
 ### Example
 
 OS.js is installed in `/home/someuser/OS.js`, create directories `/home/someuser/OS.js-FS/home` and `/home/someuser/OS.js-FS/tmp`.
 
-#### In backend for PHP (ref. api.php):
-```
+#### In backend for PHP (see api.php):
+```php
 define("HOMEDIR", "/home/someuser/OS.js-FS/home");
 define("TMPDIR", "/home/someuser/OS.js-FS/tmp");
 ```
 
-#### In backend for Nodejs (ref. server.js):
-```
+#### In backend for Nodejs (see server.js):
+```javascript
 {
   "vfsdir": "/home/someuser/OS.js-FS/home",
   "tmpdir": "/home/someuser/OS.js-FS/tmp"
 }
 ```
 
-#### In frontend (ref. main.js):
-```
+#### In frontend (see main.js):
+```javascript
 {
   Core: {
     Home: /home/someuser/OS.js-FS/home
