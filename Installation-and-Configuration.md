@@ -120,19 +120,23 @@ OS.js is installed in `/home/someuser/OS.js`, create directories `/home/someuser
 
 #### In backend for PHP (ref. api.php):
 ```
-HOMEDIR = /home/someuser/OS.js-FS/home
-TMPDIR = /home/someuser/OS.js-FS/tmp
+define("HOMEDIR", "/home/someuser/OS.js-FS/home");
+define("TMPDIR", "/home/someuser/OS.js-FS/tmp");
 ```
 
 #### In backend for Nodejs (ref. server.js):
 ```
 {
-  "vfsdir" = "/home/someuser/OS.js-FS/home",
-  "tmpdir" = "/home/someuser/OS.js-FS/tmp"
+  "vfsdir": "/home/someuser/OS.js-FS/home",
+  "tmpdir": "/home/someuser/OS.js-FS/tmp"
 }
 ```
 
 #### In frontend (ref. main.js):
 ```
-Home = /home/someuser/OS.js-FS/home
+{
+  Core: {
+    Home: /home/someuser/OS.js-FS/home
+  }
+}
 ```
