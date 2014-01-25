@@ -146,7 +146,7 @@ You can read more about handlers in the article [Tutorial: Write your own Core H
 
 ```
 
-### In backend/api.php
+### backend/api.php (can also be applied to backend/server.js)
 
 ```php
 
