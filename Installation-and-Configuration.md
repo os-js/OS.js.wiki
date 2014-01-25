@@ -118,12 +118,21 @@ To change the paths you have to edit (or create custom -- see top of page) confi
 
 OS.js is installed in `/home/someuser/OS.js`, create directories `/home/someuser/OS.js-FS/home` and `/home/someuser/OS.js-FS/tmp`.
 
-**In backend (ref. api.php):**
+#### In backend for PHP (ref. api.php):
 ```
 HOMEDIR = /home/someuser/OS.js-FS/home
 TMPDIR = /home/someuser/OS.js-FS/tmp
 ```
-**In frontend (ref. main.js):**
+
+#### In backend for Nodejs (ref. server.js):
+```
+{
+  "vfsdir" = "/home/someuser/OS.js-FS/home",
+  "tmpdir" = "/home/someuser/OS.js-FS/tmp"
+}
+```
+
+#### In frontend (ref. main.js):
 ```
 Home = /home/someuser/OS.js-FS/home
 ```
