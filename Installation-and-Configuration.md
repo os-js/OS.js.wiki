@@ -41,7 +41,7 @@ git clone http://some-repositry.git apps-repository
 ### Nodejs
 ```javascript
 {
-  "appdirs": ["/path/to/OSjs/apps", "/path/to/OSjs/more-apps"]
+  "appdirs": ["/path/to/OSjs/apps", "/path/to/OSjs/apps-repository"]
 }
 ```
 
