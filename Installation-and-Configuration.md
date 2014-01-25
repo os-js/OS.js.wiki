@@ -45,6 +45,11 @@ git clone http://some-repositry.git apps-repository
 }
 ```
 
+```shell
+# Update package manifest
+./bin/create-manifest
+```
+
 ### PHP
 ```php
 <?php
