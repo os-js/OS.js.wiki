@@ -38,6 +38,14 @@ cd /var/www/OSjs
 git clone http://some-repositry.git apps-repository
 ```
 
+### Nodejs
+```javascript
+{
+  "appdirs": ["/path/to/OSjs/apps", "/path/to/OSjs/more-apps"]
+}
+```
+
+### PHP
 ```php
 <?php
 // In config.php -- you can use absolute directories if you want
