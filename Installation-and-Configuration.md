@@ -135,7 +135,7 @@ define("TMPDIR", "/home/someuser/OS.js-FS/tmp");
 ```javascript
 {
   Core: {
-    Home: /home/someuser/OS.js-FS/home
+    Home: "/home/someuser/OS.js-FS/home"
   }
 }
 ```
