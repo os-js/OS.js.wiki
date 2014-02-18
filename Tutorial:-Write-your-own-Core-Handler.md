@@ -6,7 +6,7 @@ By default no logins are handled and all data is stored using *localStorage* (in
 
 Just create a script and extend the `DefaultHandler` class (see `handler.js`).
 
-Then change the handler name in the configuration (There is a Wiki page for this)
+Then replace the loaded handler in `index.html`
 
 ## Detailed
 
@@ -61,7 +61,7 @@ Then change the handler name in the configuration (There is a Wiki page for this
     _CID++;
   };
 
-  OSjs.Handlers.MyHandler = MyHandler;
+  OSjs.Handlers.Current = MyHandler; // Set as current!
 })();
 
 
