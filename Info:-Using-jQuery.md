@@ -1,4 +1,4 @@
-To use jQuery simply add this to `index.html` **add this to the top of <script> list**:
+To use jQuery simply add this to `index.html` **add this to the top of script list**:
 
 ```
     <script type="text/javascript" charset="utf-8" src="http://code.jquery.com/jquery-2.1.0.min.js"></script>
