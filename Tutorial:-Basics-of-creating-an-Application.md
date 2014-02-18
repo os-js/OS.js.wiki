@@ -11,6 +11,7 @@ This is a JSON-encoded file with some basic info about a package:
 {
   "ApplicationApplicationName":  {               // Class Name set in OSjs.Applications
     "enabled":    true,                          // If 'false' application will not be loaded or launchable (Optional)
+    "description":"Application Long Description",// Application description (optional)
     "name":       "Application Name",            // Application name
     "category":   "unknown",                     // Application category (optional)
     "mime":       null,                          // Or an array of regext match MIME strings (Optional)
@@ -24,6 +25,15 @@ This is a JSON-encoded file with some basic info about a package:
   }
 }
 
+// For translations use
+{
+  "names" : {
+    "no_NO" : "Norwegian name"
+  }
+  "descriptions" : {
+    "no_NO" : "Norwegian description"
+  }
+}
 ```
 
 To add the application to the global list you have to run `./bin/create-manifest` (you also need to run this after making changes to a metadata-file)
