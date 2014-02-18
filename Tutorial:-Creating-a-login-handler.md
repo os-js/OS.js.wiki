@@ -92,6 +92,7 @@ You can read more about handlers in the article [Tutorial: Write your own Core H
           return;
         }
         self.userData = result;
+        OSjs.Locale.setLocale((result.settings && result.settings.Core ? result.settings.Core.Locale : null) || self.config.Core.Locale);
 
         container.parentNode.removeChild(container);
         callback();
