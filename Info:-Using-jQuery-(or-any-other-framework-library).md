@@ -1,6 +1,4 @@
-To use jQuery simply add this to `index.html`
-
-**add this to the top of script list**
+Simply modify `index.html`, but remember to **add this to the top of script list** to ensure loading order is correct
 
 ## Using official CDN
 
