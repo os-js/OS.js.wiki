@@ -1,5 +1,5 @@
 This page contains a list of official version releases and ChangeLogs
-# Alpha-1 (to-be announced)
+# Alpha
 
 Rewritten from scratch with a lot of improvements. Lighter, faster and simpler!
 
@@ -15,6 +15,11 @@ Rewritten from scratch with a lot of improvements. Lighter, faster and simpler!
 * A basic Theme implementation (icons, sounds and CSS styles)
 * Simplified installation process (just two simple steps)
 * Can run without any backend (excluding filesystem operations and application specific APIs)
+* Localization (Translations)
+
+Comes with handlers:
+* Demo (no actual "users")
+* Example (example of how to use sessions and storage via database)
 
 Comes with application bundle:
 * **About** Just an "About" application
