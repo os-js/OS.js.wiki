@@ -1,3 +1,6 @@
+**THIS ARTICLE IS NOW OUTDATED AND OS.js WILL SHIP WITH AN EXAMPLE IN THE COMING WEEK**
+
+
 This article will take you through the steps required for making a login handler.
 
 You can read more about handlers in the article [Tutorial: Write your own Core Handler](Tutorial: Write your own Core Handler)
