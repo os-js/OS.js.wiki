@@ -111,7 +111,7 @@ Now you can run the scripts with http://myhosting.net/bin/create-manifest.php
 
 *It is highly recommended to keep this path outside of your OS.js installation directory for security reasons.*
 
-*You can make changes directly to `main.js`, `api.php` and `server.js` but this is not recommended if you use Git -- See how to configure OS.js in the top of this page*
+*You can make changes directly to `api.php` (or `server.js`) but this is not recommended if you use Git -- See how to configure OS.js in the top of this page*
 
 ### Example
 
@@ -128,15 +128,6 @@ define("TMPDIR", "/home/someuser/OS.js-FS/tmp");
 {
   "vfsdir": "/home/someuser/OS.js-FS/home",
   "tmpdir": "/home/someuser/OS.js-FS/tmp"
-}
-```
-
-#### In frontend (see main.js):
-```javascript
-{
-  Core: {
-    Home: "/home/someuser/OS.js-FS/home"
-  }
 }
 ```
 
