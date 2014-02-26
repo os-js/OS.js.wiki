@@ -1,14 +1,11 @@
 A brief tutorial on how to add your own themes. This all takes place in the `themes` folder
 
 ## Create CSS file
-Copy `default.css` to `mythemename.css` or use CSS importing:
 
-```css
+OS.js uses LESS for creating stylesheets. Look at the default themes to get the idea. Then run
 
-@import url('default.css');
-
-/* Override styles from default.css here */
-
+```
+lessc themes/mytheme.less themes/mytheme.css
 ```
 
 ## Create Icon and Sound paths
