@@ -148,3 +148,9 @@ You can also download jQuery to `frontend/jquery.js` and do this:
 ```
     <script type="text/javascript" charset="utf-8" src="/frontend/jquery.js"></script>
 ```
+
+# Minimizing and Compressing
+
+You can minimize/compress the sources by running `./bin/minimize`.
+
+See `doc/index.min.html` on how to implement.
