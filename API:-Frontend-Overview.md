@@ -2,6 +2,6 @@ This is a small overview of all the API functions and classes in the public name
 
 In your JavaScript developer console, dump API with:
 ```
->>> OS.js
+>>> OSjs
 entire tree will appear here
 ```
