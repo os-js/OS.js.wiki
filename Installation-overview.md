@@ -1,0 +1,44 @@
+
+# Clone OS.js
+```
+git clone --recursive https://github.com/andersevenrud/OS.js-v2.git
+```
+
+*If you cloned without --recursive you can just do this inside OS.js directory:*
+```
+git submodule init
+git submodule update
+```
+
+This makes sure you get all the correct theme files etc (you were missing these)
+
+## I do not have Git
+
+See the article **Installation and Configuration**
+
+# Set up VFS to make filesystem work correctly
+```
+sudo mkdir -p /opt/osjs/home
+sudo mkdir -p /opt/osjs/tmp
+
+sudo chown -R www-data:www-data /opt/osjs
+# www-data is Apache user on Ubuntu, _www on OSX
+```
+
+Or create your own paths, just create `backend/config.php` from `backend/config.example.php` file.
+See the article **Installation and Configuration** for more information
+
+
+# Set up web-server
+
+## PHP Internal server
+See `INSTALL.md`
+
+## Node
+See `INSTALL.md`
+
+## Lighttpd
+See `doc/lighttpd.conf` for example
+
+## Apache
+See `doc/apache.conf` for example
