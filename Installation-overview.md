@@ -15,7 +15,7 @@ This makes sure you get all the correct theme files etc.
 
 ## I do not have Git
 
-See the article [https://github.com/andersevenrud/OS.js-v2/wiki/Installation%20and%20Configuration#installation-without-git](Installation and Configuration)
+See the article [Installation and Configuration - without git](https://github.com/andersevenrud/OS.js-v2/wiki/Installation%20and%20Configuration#installation-without-git)
 
 # Set up VFS
 
@@ -33,16 +33,14 @@ sudo chown -R www-data:www-data /opt/osjs
 
 Or create your own paths, just create `backend/config.php` from `backend/config.example.php` file.
 
-See the article [https://github.com/andersevenrud/OS.js-v2/wiki/Installation-and-Configuration](Installation and Configuration) for more information
+See the article [Installation and Configuration](https://github.com/andersevenrud/OS.js-v2/wiki/Installation-and-Configuration) for more information
 
 
 # Set up web-server
 
 See `INSTALL.md`
 
-
-See the article [https://github.com/andersevenrud/OS.js-v2/wiki/Installation-and-Configuration](Installation and Configuration) for even more information
-
+See the article [Installation and Configuration](https://github.com/andersevenrud/OS.js-v2/wiki/Installation-and-Configuration) for even more information
 
 ## Node.js
 ...
