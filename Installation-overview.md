@@ -37,11 +37,14 @@ See the article **Installation and Configuration** for more information
 
 # Set up web-server
 
-## Node.js
 See `INSTALL.md`
 
+
+## Node.js
+...
+
 ## PHP w/PHP 5.4+ Internal Web Server
-See `INSTALL.md`
+...
 
 ## PHP w/Lighttpd
 See `doc/lighttpd.conf` for example
