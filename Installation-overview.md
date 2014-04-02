@@ -15,7 +15,7 @@ This makes sure you get all the correct theme files etc.
 
 ## I do not have Git
 
-See the article [https://github.com/andersevenrud/OS.js-v2/wiki/Installation-and-Configuration](Installation and Configuration)
+See the article [https://github.com/andersevenrud/OS.js-v2/wiki/Installation%20and%20Configuration#installation-without-git](Installation and Configuration)
 
 # Set up VFS
 
