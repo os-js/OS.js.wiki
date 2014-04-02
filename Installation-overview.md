@@ -19,7 +19,9 @@ See the article **Installation and Configuration**
 
 # Set up VFS
 
-Make sure the Filesystem API works correctly
+Make sure the Filesystem API works correctly.
+
+*This is not required to make OS.js run*
 
 ```
 sudo mkdir -p /opt/OSjs/home
