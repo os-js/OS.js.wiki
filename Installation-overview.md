@@ -31,10 +31,9 @@ sudo chown -R www-data:www-data /opt/osjs
 # www-data is Apache user on Ubuntu, _www on OSX
 ```
 
-Or create your own paths, just create `backend/config.php` from `backend/config.example.php` file.
-
-See the article [Installation and Configuration - filesystem paths](https://github.com/andersevenrud/OS.js-v2/wiki/Installation%20and%20Configuration#setting-filesystem-paths) and [Installation and Configuration - Configuration](https://github.com/andersevenrud/OS.js-v2/wiki/Installation%20and%20Configuration) for more information
-
+Or create your own paths:
+* [Installation and Configuration - filesystem paths](https://github.com/andersevenrud/OS.js-v2/wiki/Installation%20and%20Configuration#setting-filesystem-paths)
+* [Installation and Configuration - Configuration](https://github.com/andersevenrud/OS.js-v2/wiki/Installation%20and%20Configuration) 
 
 # Set up web-server
 
