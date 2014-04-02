@@ -20,8 +20,8 @@ See the article **Installation and Configuration**
 Make sure the Filesystem API works correctly
 
 ```
-sudo mkdir -p /opt/osjs/home
-sudo mkdir -p /opt/osjs/tmp
+sudo mkdir -p /opt/OSjs/home
+sudo mkdir -p /opt/OSjs/tmp
 
 sudo chown -R www-data:www-data /opt/osjs
 # www-data is Apache user on Ubuntu, _www on OSX
