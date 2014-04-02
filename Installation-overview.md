@@ -1,4 +1,3 @@
-
 # Clone OS.js
 ```
 git clone --recursive https://github.com/andersevenrud/OS.js-v2.git
@@ -16,7 +15,10 @@ This makes sure you get all the correct theme files etc (you were missing these)
 
 See the article **Installation and Configuration**
 
-# Set up VFS to make filesystem work correctly
+# Set up VFS
+
+Make sure the Filesystem API works correctly
+
 ```
 sudo mkdir -p /opt/osjs/home
 sudo mkdir -p /opt/osjs/tmp
