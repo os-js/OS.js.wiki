@@ -1,3 +1,5 @@
+A very simple overview on how to install OS.js
+
 # Clone OS.js
 ```
 git clone --recursive https://github.com/andersevenrud/OS.js-v2.git
@@ -9,7 +11,7 @@ git submodule init
 git submodule update
 ```
 
-This makes sure you get all the correct theme files etc (you were missing these)
+This makes sure you get all the correct theme files etc.
 
 ## I do not have Git
 
