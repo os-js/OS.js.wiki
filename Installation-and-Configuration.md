@@ -30,6 +30,8 @@ Follow the example in `backend/settings.example.json`
 
 ## lighttpd
 
+*This is just an example. I have yet to finish supported configuration. Stay tuned!**
+
 ```
 
 # Test with: lighttpd -t -f lighttpd.conf
