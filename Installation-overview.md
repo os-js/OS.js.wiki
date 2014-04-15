@@ -52,3 +52,9 @@ See `doc/lighttpd.conf` for example
 
 ## PHP w/Apache
 See `doc/apache.conf` for example
+
+Remember to enable *mod_rewrite*:
+```
+sudo a2enmod rewrite
+sudo /etc/init.d/apache2 restart
+```
