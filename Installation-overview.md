@@ -44,10 +44,16 @@ See `INSTALL.md`
 See the article [Installation and Configuration](https://github.com/andersevenrud/OS.js-v2/wiki/Installation-and-Configuration) for even more information
 
 ## Node.js
-...
+Run with:
+```
+node backend/server.js
+```
 
 ## PHP w/PHP 5.4+ Internal Web Server
-...
+Run with:
+```
+php -S localhost:8000 bin/php-webserver.php
+```
 
 ## PHP w/Lighttpd
 See `doc/lighttpd.conf` for example
