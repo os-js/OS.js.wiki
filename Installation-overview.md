@@ -1,5 +1,7 @@
 A very simple overview on how to install OS.js
 
+More information can be found in the article [Installation and Configuration](Installation and Configuration)
+
 # Clone OS.js
 ```
 git clone --recursive https://github.com/andersevenrud/OS.js-v2.git
