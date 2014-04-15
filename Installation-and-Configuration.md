@@ -1,5 +1,7 @@
 No configuration is required to make OS.js run by default. Installation instructions is found in `INSTALL.md`
 
+For a simplified step-by-step procedure on how to install OS.js see the article [Installation Overview](Installation Overview)
+
 ## Frontend
 
 You have to create your own file called `frontend/settings.js`.
