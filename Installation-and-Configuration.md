@@ -1,4 +1,4 @@
-No configuration is required to make OS.js run by default. Installation instructions is found in `INSTALL.md`
+OS.js requires no configuration to run by default.
 
 For a simplified step-by-step procedure on how to install OS.js see the article [Installation Overview](Installation Overview)
 
