@@ -2,6 +2,13 @@ A very simple overview on how to install OS.js
 
 More information can be found in the article [Installation and Configuration](Installation and Configuration)
 
+# Requirements
+
+* **lessc**
+* **java** if you want to build compressed dists
+* **npm install node-fs-extra** if you want filesystem support on Node server
+
+
 # Clone OS.js
 ```
 git clone --recursive https://github.com/andersevenrud/OS.js-v2.git
@@ -18,6 +25,13 @@ This makes sure you get all the correct theme files etc.
 ## I do not have Git
 
 See the article [Installation and Configuration - without git](https://github.com/andersevenrud/OS.js-v2/wiki/Installation%20and%20Configuration#installation-without-git)
+
+# Build OS.js
+
+Simply run:
+```
+make
+```
 
 # Set up VFS
 
