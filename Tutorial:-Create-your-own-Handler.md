@@ -9,7 +9,7 @@ By default no logins are handled and all data is stored using *localStorage* (in
 You can only have one running handler. It's easy to swap out
 
 * Create a new JavaScript handler in `src/javascript/handlers/myname.js`
-* Create a new PHP handler in `src/server-php/myname.php`
+* Create a new PHP handler in `src/server-php/handlers/myname.php`
 * Swap out the loaded handler in `index.html` (look for comment)
 * Create `src/server-php/config.php` (see Wiki article) and add `define("HANDLER", "myname");`
 
