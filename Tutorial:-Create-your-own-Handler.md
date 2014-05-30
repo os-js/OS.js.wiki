@@ -11,7 +11,7 @@ You can only have one running handler. It's easy to swap out
 * Create a new JavaScript handler in `src/javascript/handlers/myname.js`
 * Create a new PHP handler in `src/server-php/myname.php`
 * Swap out the loaded handler in `index.html` (look for comment)
-* Create `backend/config.php` (see Wiki article) and add `define("HANDLER", "myname");`
+* Create `src/server-php/config.php` (see Wiki article) and add `define("HANDLER", "myname");`
 
 *You'll only need the PHP stuff if you are planning on calling backend*
 
