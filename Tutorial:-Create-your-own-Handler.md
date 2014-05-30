@@ -9,9 +9,9 @@ By default no logins are handled and all data is stored using *localStorage* (in
 You can only have one running handler. It's easy to swap out
 
 * Create a new JavaScript handler in `src/javascript/handlers/myname.js`
-* Create a new PHP handler in `src/server-php/handlers/myname.php`
-* Edit the Makefile and replace demo.js with yours (I will create a config or something for this later)
-* Create `src/server-php/config.php` (see Wiki article) and add `define("HANDLER", "myname");`
+* Create a new Server handler in `src/server-php/handlers/myname.php`
+* Update `src/build.json`
+* Run `make config`
 * Run `make core`
 
 *You'll only need the PHP stuff if you are planning on calling backend*
