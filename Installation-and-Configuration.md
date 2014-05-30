@@ -34,40 +34,9 @@ Follow the example in `src/server-node/settings.example.json`
 
 You can add multiple application repositories by cloning into OS.js base directory and adding it to the application path in backend. Example:
 
-```shell
-# Add repository
-cd /var/www/OSjs
-git clone http://some-repositry.git src/packages/apps-repository
-```
-
-### Nodejs
-```javascript
-{
-  "appdirs": ["/var/www/OSjs/src/packages/default", "/var/www/OSjs/src/packages/apps-repository"]
-}
-```
-
-```shell
-# Update package manifest
-./bin/create-manifest
-```
-
-### PHP
-```php
-<?php
-// In config.php -- you can use absolute directories if you want
-$dirs = Array(
-  realpath(__DIR__. "/../packages/default"),
-  realpath(__DIR__ . "/../packages/apps-repository")
-);
-define("APPDIR", implode(":", $dirs));
-?>
-```
-
-```shell
-# Update package manifest
-make manifest
-```
+* Clone repo `git clone http://some-repositry.git src/packages/apps-repository`
+* Add the directory name to `src/packages/repositories.json`
+* Update manifest with `make manifest`
 
 ### Repositories
 * https://github.com/andersevenrud/OS.js-v2-extras
