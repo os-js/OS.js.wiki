@@ -5,7 +5,7 @@ A brief tutorial on how to add your own themes. This all takes place in the `the
 OS.js uses LESS for creating stylesheets. Look at the default themes to get the idea. Then run
 
 ```
-lessc themes/mytheme.less themes/mytheme.css
+make themes
 ```
 
 ## Create Icon and Sound paths
