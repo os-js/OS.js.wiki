@@ -4,9 +4,9 @@ For a simplified step-by-step procedure on how to install OS.js see the article 
 
 ## Frontend
 
-You have to create your own file called `frontend/settings.js`.
+You have to create your own file called `dist/settings.js`.
 
-Include this file in `index.html` **before** `core.js` in scripts section.
+Include this file in `index.html` **before** `osjs.js` in scripts section.
 
 Make it something like this:
 ```javascript
@@ -16,7 +16,7 @@ Make it something like this:
 
   OSjs.Settings.DefaultConfig = function() {
     return {
-      // See 'frontend/main.js' for the default list of settings
+      // See 'src/javascript/main.js' for the default list of settings
     };
   };
 })();
@@ -25,10 +25,10 @@ Make it something like this:
 ## Backend
 
 ### PHP
-Follow the example in `backend/config.example.php`
+Follow the example in `src/server-php/config.example.php`
 
 ### Nodejs
-Follow the example in `backend/settings.example.json`
+Follow the example in `src/server-node/settings.example.json`
 
 ## Applications
 
@@ -37,13 +37,13 @@ You can add multiple application repositories by cloning into OS.js base directo
 ```shell
 # Add repository
 cd /var/www/OSjs
-git clone http://some-repositry.git apps-repository
+git clone http://some-repositry.git src/packages/apps-repository
 ```
 
 ### Nodejs
 ```javascript
 {
-  "appdirs": ["/var/www/OSjs/apps", "/var/www/OSjs/apps-repository"]
+  "appdirs": ["/var/www/OSjs/src/packages/default", "/var/www/OSjs/src/packages/apps-repository"]
 }
 ```
 
@@ -57,8 +57,8 @@ git clone http://some-repositry.git apps-repository
 <?php
 // In config.php -- you can use absolute directories if you want
 $dirs = Array(
-  realpath(dirname(__FILE__) . "/../apps"),
-  realpath(dirname(__FILE__) . "/../apps-repository")
+  realpath(__DIR__. "/../packages/default"),
+  realpath(__DIR__ . "/../packages/apps-repository")
 );
 define("APPDIR", implode(":", $dirs));
 ?>
@@ -66,7 +66,7 @@ define("APPDIR", implode(":", $dirs));
 
 ```shell
 # Update package manifest
-./bin/create-manifest
+make manifest
 ```
 
 ### Repositories
@@ -84,25 +84,13 @@ In **/etc/apache2/sites-enabled/100-osjs**
 ```
 <VirtualHost *:80>
         ServerName osj.domain.no
-        DocumentRoot /home/user/OS.js-v2
+        DocumentRoot /home/user/OS.js-v2/dist
         <Directory />
                 Options FollowSymLinks
                 AllowOverride All
         </Directory>
 </VirtualHost>
 ```
-
-## Workarounds
-
-If you do not have access to a shell/terminal (ex. if using FTP only server) you have to manually make some changes to be able to run files in 'bin'.
-
-* Rename 'bin/create-manifest' to 'bin/create-manifest.php' (ex)
-* In '.htaccess' comment out the line restricting outside access to 'bin/' folder (see comments in file)
-* Make sure the root directory of OS.js is writable by web-server
-
-Now you can run the scripts with http://myhosting.net/bin/create-manifest.php
-
-**Please note that after making these changes EVERYONE can run this file. Use htpasswd or similar to restrict access if using in a production environment**
 
 ## Installation without Git
 
@@ -114,28 +102,9 @@ Now you can run the scripts with http://myhosting.net/bin/create-manifest.php
 
 ## Setting Filesystem paths
 
-
 *It is highly recommended to keep this path outside of your OS.js installation directory for security reasons.*
 
-*You can make changes directly to `api.php` (or `server.js`) but this is not recommended if you use Git -- See how to configure OS.js in the top of this page*
-
-### Example
-
-OS.js is installed in `/home/someuser/OS.js`, create directories `/home/someuser/OS.js-FS/home` and `/home/someuser/OS.js-FS/tmp`.
-
-#### In backend for PHP (see api.php):
-```php
-define("HOMEDIR", "/home/someuser/OS.js-FS/home");
-define("TMPDIR", "/home/someuser/OS.js-FS/tmp");
-```
-
-#### In backend for Nodejs (see server.js):
-```javascript
-{
-  "vfsdir": "/home/someuser/OS.js-FS/home",
-  "tmpdir": "/home/someuser/OS.js-FS/tmp"
-}
-```
+*These paths are configurable via the settings files*
 
 # Using jQuery (or any other web framework/library)
 
@@ -149,14 +118,15 @@ Simply modify `index.html`, but remember to **add this to the top of script list
 
 ## Using locally
 
-You can also download jQuery to `frontend/jquery.js` and do this:
+You can also download jQuery to `dist/jquery.js` and do this:
 
 ```
-    <script type="text/javascript" charset="utf-8" src="/frontend/jquery.js"></script>
+    <script type="text/javascript" charset="utf-8" src="/dist/jquery.js"></script>
 ```
 
 # Minimizing and Compressing
 
-You can minimize/compress the sources by running `./bin/minimize`.
-
-See `doc/index.min.html` on how to implement.
+Simply:
+```
+make compressed
+```
