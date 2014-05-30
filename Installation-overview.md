@@ -26,10 +26,7 @@ Make sure the Filesystem API works correctly.
 *This is not required to make OS.js run*
 
 ```
-sudo mkdir -p /opt/OSjs/home
-sudo mkdir -p /opt/OSjs/tmp
-
-sudo chown -R www-data:www-data /opt/osjs
+sudo chown -R www-data:www-data vfs/*
 # www-data is Apache user on Ubuntu, _www on OSX
 ```
 
@@ -46,12 +43,17 @@ See the article [Installation and Configuration](https://github.com/andersevenru
 ## Node.js
 Run with:
 ```
-node backend/server.js
+make node-webserver
+#or:
+node src/server-node/server.js
 ```
 
 ## PHP w/PHP 5.4+ Internal Web Server
 Run with:
 ```
+make php-webserver
+(cd dist; php -S localhost:8000 ../src/server-php/webserver.php)
+#or:
 php -S localhost:8000 bin/php-webserver.php
 ```
 
