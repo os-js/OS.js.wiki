@@ -1,6 +1,7 @@
 _This is a copy of INSTALL.md_
 
 # Requirements
+* **nodejs**
 * **lessc**
 * **GNU Make**
 * **java** if you want to build compressed dists
