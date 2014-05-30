@@ -1,8 +1,12 @@
 OS.js requires no configuration to run by default.
 
+# Installation
+
 For a simplified step-by-step procedure on how to install OS.js see the article [Installation Overview](Installation Overview)
 
-## Frontend
+# Configuration
+
+## Frontend configuration
 
 You have to create your own file called `dist/settings.js`.
 
@@ -22,7 +26,7 @@ Make it something like this:
 })();
 ```
 
-## Backend
+## Backend configuration
 
 ### PHP
 Follow the example in `src/server-php/config.example.php`
@@ -54,21 +58,3 @@ You can add multiple application repositories by cloning into OS.js base directo
 *It is highly recommended to keep this path outside of your OS.js installation directory for security reasons.*
 
 *These paths are configurable via the settings files*
-
-# Using jQuery (or any other web framework/library)
-
-Simply modify `index.html`, but remember to **add this to the top of script list** to ensure loading order is correct
-
-## Using official CDN
-
-```
-    <script type="text/javascript" charset="utf-8" src="http://code.jquery.com/jquery-2.1.0.min.js"></script>
-```
-
-## Using locally
-
-You can also download jQuery to `dist/jquery.js` and do this:
-
-```
-    <script type="text/javascript" charset="utf-8" src="/dist/jquery.js"></script>
-```
