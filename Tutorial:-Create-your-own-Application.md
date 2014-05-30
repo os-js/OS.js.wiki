@@ -1,6 +1,6 @@
 First you need to enter the OS.js directory using a shell. Then run `./bin/create-application ProjectName`.
 
-Now you have an application template ready for use in `apps/ProjectName/`.
+Now you have an application template ready for use in `src/packages/default/ProjectName/`.
 
 Below are some snipplets to show you how to do the most common tasks.
 
