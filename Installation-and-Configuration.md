@@ -1,10 +1,12 @@
-OS.js requires no configuration to run by default.
+
 
 # Installation
 
 For a simplified step-by-step procedure on how to install OS.js see the article [Installation Overview](Installation Overview)
 
 # Configuration
+
+OS.js requires no configuration to run by default.
 
 ## Frontend configuration
 
