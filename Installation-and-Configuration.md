@@ -95,9 +95,9 @@ In **/etc/apache2/sites-enabled/100-osjs**
 ## Installation without Git
 
 * First download the main OS.js package from Github and unpack
-* Download and unpack icon theme into `themes/default/icons`
+* Download and unpack icon theme into `src/themes/default/icons`
   * https://github.com/andersevenrud/osjs-icon-theme
-* Download and unpack sound theme into `themes/default/sounds`
+* Download and unpack sound theme into `src/themes/default/sounds`
   * https://github.com/andersevenrud/osjs-sound-theme
 
 ## Setting Filesystem paths
