@@ -30,7 +30,7 @@ Follow the example in `src/server-php/config.example.php`
 ### Nodejs
 Follow the example in `src/server-node/settings.example.json`
 
-## Applications
+## Packages
 
 You can add multiple application repositories by cloning into OS.js base directory and adding it to the application path in backend. Example:
 
@@ -72,26 +72,6 @@ make manifest
 ### Repositories
 * https://github.com/andersevenrud/OS.js-v2-extras
 
-## lighttpd setup
-
-See `doc/lighttpd.conf` for an example configuration with PHP
-
-## Apache setup
-
-### On a default Ubuntu installation (example)
-
-In **/etc/apache2/sites-enabled/100-osjs**
-```
-<VirtualHost *:80>
-        ServerName osj.domain.no
-        DocumentRoot /home/user/OS.js-v2/dist
-        <Directory />
-                Options FollowSymLinks
-                AllowOverride All
-        </Directory>
-</VirtualHost>
-```
-
 ## Installation without Git
 
 * First download the main OS.js package from Github and unpack
@@ -122,11 +102,4 @@ You can also download jQuery to `dist/jquery.js` and do this:
 
 ```
     <script type="text/javascript" charset="utf-8" src="/dist/jquery.js"></script>
-```
-
-# Minimizing and Compressing
-
-Simply:
-```
-make compressed
 ```
