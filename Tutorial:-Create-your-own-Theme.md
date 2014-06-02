@@ -15,13 +15,13 @@ If you have a set of custom resources, just follow the structure of the director
 
 ## Make available in WM
 
-In `build.json` `settings -> frontend` : 
+In `build.json` `settings -> frontend` (Example): 
 ```
 "WM" : {
   "exec" : "CoreWM",
   "args" : {
     "themes" : [
-      {name: 'default', title: 'Default'}, {name: 'mythemename', title: 'My Theme'}
+      {"name": "default", "title": "Default"}, {"name": "mythemename", "title": "My Theme"}
     ],
     "defaults" : {
       "theme": "mythemename"
