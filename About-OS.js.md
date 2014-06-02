@@ -8,5 +8,6 @@ OS.js is an open-source (BSD Licensed) web desktop solutions written in JavaScri
 
 ### Testers
 
+* **People of Reddit** You're awesome!
 * **Daniel Lang** A huge thanks for all the bug-reports and kind words
 * **Patrick James Quinn** Thank you for the support
