@@ -36,7 +36,7 @@ This is a JSON-encoded file with some basic info about a package:
 }
 ```
 
-To add the application to the global list you have to run `./bin/create-manifest` (you also need to run this after making changes to a metadata-file)
+To add the application to the global list you have to run `make manifest` (you also need to run this after making changes to a metadata-file)
 
 ## Adding a Window
 First you need to create a Window implementation.
