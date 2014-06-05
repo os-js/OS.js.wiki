@@ -1,5 +1,9 @@
 Basic troubleshooting guide. OS.js runs without much interaction with a backend -- so if you're experiencing errors in the frontend JavaScript code; submit a bug-report and it will be fixed in the next release.
 
+## Themes seems to be missing
+
+Did you install *less* ? If not, do that and run `make` again
+
 ## HTTP 500 when loading page
 There is something wrong with your web-server. See your error logs.
 
