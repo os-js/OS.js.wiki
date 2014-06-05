@@ -2,7 +2,7 @@ Basic troubleshooting guide. OS.js runs without much interaction with a backend 
 
 ## Themes seems to be missing
 
-Did you install *less* ? If not, do that and run `make` again
+Did you install *lessc* ? If not, do that and run `make` again
 
 ## HTTP 500 when loading page
 There is something wrong with your web-server. See your error logs.
