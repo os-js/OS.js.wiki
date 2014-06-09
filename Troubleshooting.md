@@ -8,7 +8,7 @@ Did you install *lessc* ? If not, do that and run `make` again
 There is something wrong with your web-server. See your error logs.
 
 ## HTTP 404 on resources (images, sounds, theme files)
-Did you clone OS.js using the *--recursive* option? You are probably missing the external modules in `themes/default/`.
+Did you clone OS.js using the *--recursive* option? You are probably missing the external modules in `src/themes/*`.
 
 `git submodule init && git submodule update`
 
