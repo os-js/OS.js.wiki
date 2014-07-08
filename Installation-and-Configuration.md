@@ -4,9 +4,7 @@ For a simplified step-by-step procedure on how to install OS.js see the article 
 
 # Configuration
 
-OS.js requires no configuration to run by default.
-
-## Editing configuration
+_OS.js requires no configuration to run by default._
 
 Just edit `src/build.json` to modify settings (both backend and frontend).
 
