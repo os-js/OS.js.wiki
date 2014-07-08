@@ -2,6 +2,8 @@ Basic troubleshooting guide. OS.js runs without much interaction with a backend 
 
 ## Themes seems to be missing
 
+_Symptoms include transparent windows and panel elements or missing icons_
+
 Did you install *lessc* ? If not, do that and run `make` again
 
 ## HTTP 500 when loading page
