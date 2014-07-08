@@ -1,4 +1,3 @@
-
 # Installation
 
 For a simplified step-by-step procedure on how to install OS.js see the article [Installation Overview](Installation Overview)
@@ -7,17 +6,11 @@ For a simplified step-by-step procedure on how to install OS.js see the article 
 
 OS.js requires no configuration to run by default.
 
-## Frontend configuration
+## Editing configuration
 
-Edit the file `src/build.json` to override settings from `src/javascript/main.js`. Use the `settings.frontend` object.
+Just edit `src/build.json` to modify settings (both backend and frontend).
 
-Run `make config` when you are finished
-
-## Backend configuration
-
-Edit the file `src/build.json` to override settings from  `src/server-php/api.php` and `src/server-node/server.js`
-
-Run `make config` when you are finished
+Run `make config` when done to generate files.
 
 ## Packages
 
