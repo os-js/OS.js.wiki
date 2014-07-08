@@ -10,6 +10,12 @@ Just edit `src/build.json` to modify settings (both backend and frontend).
 
 Run `make config` when done to generate files.
 
+
+### VFS Paths
+
+*It is highly recommended to keep this path outside of your OS.js installation directory for security reasons.*
+
+
 ## Packages
 
 You can add multiple application repositories by cloning into OS.js base directory and adding it to the application path in backend. Example:
@@ -28,9 +34,3 @@ You can add multiple application repositories by cloning into OS.js base directo
   * https://github.com/andersevenrud/osjs-icon-theme
 * Download and unpack sound theme into `src/themes/default/sounds`
   * https://github.com/andersevenrud/osjs-sound-theme
-
-## Setting Filesystem paths
-
-*It is highly recommended to keep this path outside of your OS.js installation directory for security reasons.*
-
-*These paths are configurable via the settings files*
