@@ -9,11 +9,6 @@ Did you install *lessc* ? If not, do that and run `make` again
 ## HTTP 500 when loading page
 There is something wrong with your web-server. See your error logs.
 
-## HTTP 404 on resources (images, sounds, theme files)
-Did you clone OS.js using the *--recursive* option? You are probably missing the external modules in `src/themes/*`.
-
-`git submodule init && git submodule update`
-
 ## HTTP 500 on API calls
 There is something wrong with your PHP setup. See your error logs.
 
