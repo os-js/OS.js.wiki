@@ -1,9 +1,11 @@
-_This is a copy of INSTALL.md_
-
+X
 # Requirements
+Make sure you have these dependencies installed.
+
 * **nodejs**
-* **lessc**
-* **GNU Make**
+* **lessc** (`sudo npm -g less`)
+* **bash**
+* **GNU Make** makes building easier, but not a dependency
 * **java** if you want to build compressed dists
 
 # Installation
@@ -13,7 +15,7 @@ Installation only requires a few small steps.
 
 Run `git pull --recursive https://github.com/andersevenrud/OS.js-v2.git`
 
-Or if you do not have Git see this wiki article: [Installation without Git](https://github.com/andersevenrud/OS.js-v2/wiki/Installation%20and%20Configuration#installation-without-git)
+Or if you do not have Git see this wiki article: [Installation without Git](https://github.com/andersevenrud/OS.js-v2/wiki/Installation%20and%20Configurati>
 
 ## 2: Build OS.js
 
