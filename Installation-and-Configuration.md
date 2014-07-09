@@ -20,7 +20,7 @@ Run `make config` when done to generate files.
 
 You can add multiple application repositories by cloning into OS.js base directory and adding it to the application path in backend. Example:
 
-* Clone repo `git clone http://some-repositry.git src/packages/apps-repository`
+* Clone repo `git clone http://some-repositry.git src/packages/some-repository`
 * Add the directory name to `src/packages/repositories.json`
 * Update manifest with `make manifest`
 
