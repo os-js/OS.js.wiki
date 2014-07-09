@@ -4,7 +4,7 @@ Basic troubleshooting guide. OS.js runs without much interaction with a backend 
 
 _Symptoms include transparent windows and panel elements or missing colors_
 
-Did you install *lessc* ? If not, do that and run `make` again
+Did you install *lessc* ? If not, do that and run `make themes`
 
 ## HTTP 500 errors
 There is something wrong with your web-server. See your error logs.
