@@ -6,11 +6,8 @@ _Symptoms include transparent windows and panel elements or missing icons_
 
 Did you install *lessc* ? If not, do that and run `make` again
 
-## HTTP 500 when loading page
+## HTTP 500 errors
 There is something wrong with your web-server. See your error logs.
-
-## HTTP 500 on API calls
-There is something wrong with your PHP setup. See your error logs.
 
 ## Cannot use the File System
 Check your configured path permissions. It is very important that the web-server has write access!
