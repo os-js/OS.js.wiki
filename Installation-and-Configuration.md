@@ -29,8 +29,4 @@ You can add multiple application repositories by cloning into OS.js base directo
 
 ## Installation without Git
 
-* First download the main OS.js package from Github and unpack
-* Download and unpack icon theme into `src/themes/default/icons`
-  * https://github.com/andersevenrud/osjs-icon-theme
-* Download and unpack sound theme into `src/themes/default/sounds`
-  * https://github.com/andersevenrud/osjs-sound-theme
+Just download the latest release and unpack it. Works exactly like a git clone
