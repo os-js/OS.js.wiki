@@ -9,7 +9,7 @@ delete(filename) - Delete a file
 copy(src, dest) - Copy a file
 move(src, dest) - Move a file
 mkdir(dir) - Create a new directory
-fileexists(path) - Check if file exists
+exists(path) - Check if file exists
 fileinfo(filename) - Get file information
 
 ```
