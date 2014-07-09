@@ -1,4 +1,3 @@
-X
 # Requirements
 Make sure you have these dependencies installed.
 
