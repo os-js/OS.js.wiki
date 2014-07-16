@@ -24,6 +24,4 @@ See examples below
 
 ## Examples
 
-You can have a look at the demo implementation in `src/javascript/handlers/demo.js`
-
-There is also an example handler that does logins and sessions via database in `src/javascript/handlers/example.js`
+See `doc/example-handler.txt`
