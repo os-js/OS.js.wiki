@@ -20,7 +20,8 @@ This is a JSON-encoded file with some basic info about a package:
     "splash":     false,                         // Show a splash screen when loading application (Optional)
     "preload":    [                              // A list of files to preload in order to run app
       {"src": "main.js", "type": "javascript"},
-      {"src": "main.css", "type": "stylesheet"}
+      {"src": "main.css", "type": "stylesheet"},
+      {"src": "foo.js", "type": "javascript", combine: false} // Do not combine this script in 'dist'
     ]
   }
 }
