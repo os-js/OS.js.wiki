@@ -27,6 +27,7 @@ You can add multiple application repositories by cloning into OS.js base directo
 
 ### Repositories
 * https://github.com/andersevenrud/OS.js-v2-extras
+* https://github.com/andersevenrud/OS.js-v2-expermiments
 
 ## Installation without Git
 
