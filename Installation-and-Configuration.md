@@ -1,6 +1,6 @@
 # Installation
 
-Clone or download the latest zip file from Github
+Clone or download the latest zip file from Github and view `INSTALL.md` for instructions.
 
 # Configuration
 
