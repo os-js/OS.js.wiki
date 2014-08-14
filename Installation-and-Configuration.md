@@ -1,6 +1,6 @@
 # Installation
 
-For a simplified step-by-step procedure on how to install OS.js see the article [Installation Overview](Installation Overview)
+Clone or download the latest zip file from Github
 
 # Configuration
 
@@ -28,7 +28,3 @@ You can add multiple application repositories by cloning into OS.js base directo
 ### Repositories
 * https://github.com/andersevenrud/OS.js-v2-extras
 * https://github.com/andersevenrud/OS.js-v2-expermiments
-
-## Installation without Git
-
-Just download the latest release and unpack it. Works exactly like a git clone
