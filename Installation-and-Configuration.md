@@ -22,7 +22,7 @@ You can add multiple application repositories by cloning into OS.js base directo
 
 * Clone repo `git clone http://some-repositry.git src/packages/some-repository`
 * Add the directory name to `src/packages/repositories.json`
-* Copy packages to dist with `make packages`
+* Build dist packages to with `make packages`
 * Update manifest with `make manifest`
 
 ### Repositories
