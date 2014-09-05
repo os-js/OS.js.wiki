@@ -1,6 +1,6 @@
-First you need to enter the OS.js directory using a shell. Then run `./src/tools/ojt create-application ProjectName`.
+Just run `./src/tools/ojt create-package PackageName`.
 
-Now you have an application template ready for use in `src/packages/default/ProjectName/`.
+Now you have an application template ready for use in `src/packages/default/PackageName/`.
 
 Below are some snipplets to show you how to do the most common tasks.
 
