@@ -1,4 +1,4 @@
-First you need to enter the OS.js directory using a shell. Then run `./bin/create-application ProjectName`.
+First you need to enter the OS.js directory using a shell. Then run `./src/tools/ojt create-application ProjectName`.
 
 Now you have an application template ready for use in `src/packages/default/ProjectName/`.
 
