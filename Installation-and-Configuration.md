@@ -18,21 +18,21 @@ Run `make config` when done to generate files.
 
 ## Packages
 
-You can use the built-in tools
+You can use the built-in tools to add and remove custom packages
 
 ```
 # Clone and add to list
 ./src/tools/ojbt repositry clone foobar https://github.com/username/package-repository
+
+# Or if you want to add a custom folder of packages
+cp /path/to/packages src/packages/my-repo-name
+./src/tools/ojbt add my-repo-name
 
 # Then remove with
 ./src/tools/ojbt repository remove foobar
 
 # Or delete entirely with
 ./src/tools/ojbt repository delete foobar
-
-# Or if you want to add a custom folder of packages
-cp /path/to/packages src/packages/my-repo-name
-./src/tools/ojbt add my-repo-name
 
 ```
 
