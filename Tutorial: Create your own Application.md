@@ -1,4 +1,4 @@
-Just run `./src/tools/ojbt create-package PackageName`.
+Just run `./obt create-package PackageName`.
 
 Now you have an application template ready for use in `src/packages/default/PackageName/`.
 
