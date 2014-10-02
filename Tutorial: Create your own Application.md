@@ -88,9 +88,9 @@ A basic example.
 ```javascript
     var app = this; // or 'this._appRef' inside a window
     var par = null; // or refer to a parent window
-    app._createDialog('File', [{type: 'open', path: '/'}, function(btn, fname, fmime) {
+    app._createDialog('File', [{type: 'open', path: '/'}, function(btn, file) {
       if ( btn != 'ok' ) return;
-      alert("You selected the file: " + fname + ", " + fmime);
+      alert("You selected the file: " + file.path);
     }], par);
 
 ```
@@ -124,23 +124,20 @@ var gel = this._getGUIElement('MyListView');
       Application.prototype.init.apply(this, arguments);
 
       // Get an argument, ex. the filename and mime
-      var fname = this._getArgument('path');
-      var fmime = this._getArgument('mime');
-      if ( fname ) {
-        this.openFile(fname, fmime);
+      var file = this._getArgument('file');
+      if ( file && file.path ) {
+        this.openFile(file);
       }
     };
 
-    ApplicationProjectName.prototype.openFile = function(fname, fmime) {
-      if ( fmime && !fmime.match(/^image/) ) {
+    ApplicationProjectName.prototype.openFile = function(file) {
+      if ( file && !file.mime.match(/^image/) ) {
         throw "Unsupported MIME";
       }
-      this.currentFilename = fname;
-      this.currentFileMime = fmime;
+      this.currentFile = fname;
 
       // Setting values
-      this._setArgument('path', fname);
-      this._setArgument('mime', fmime);
+      this._setArgument('file', file);
     };
 
 ```
