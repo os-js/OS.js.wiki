@@ -8,8 +8,8 @@ By default no logins are handled and all data is stored using *localStorage* (in
 
 You can only have one running handler. It's easy to swap out
 
-* Create a new JavaScript handler in `src/javascript/handlers/myname.js`
-* Create a new Server handler in `src/server-php/handlers/myname.php`
+* Create a new JavaScript handler in `src/javascript/handlers/myname/handler.js`
+* Create a new Server handler in `src/server-php/handlers/myname/handler.php`
 * Update `src/build.json`
 * Run `make config core dist-dev-index`
 
@@ -23,4 +23,4 @@ See examples below
 
 ## Examples
 
-See `doc/example-handler.txt`
+See `doc/example-handler.txt` and in `src/javascript/handlers/`
