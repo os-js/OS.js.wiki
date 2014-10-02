@@ -1,27 +1,121 @@
-# VFS
+# API
+Namespace: **OSjs.API**
 
+```javascript
+getDefaultPath
+getThemeCSS
+getThemeResource
+getApplicationResource
+getIcon
+call
+error
+open
+launch
+launchList
+kill
+playSound
+message
+getProcess
+createLoading
+destroyLoading
+getProcesses
+getHandlerInstance
+getWMInstance
+isMouseLock
+_onMouseDown
+getWindowSpace
+getAnimDuration 
+```
+
+Namespace: **OSjs.Core**
+```
+[Class]Process
+[Class]Application
+[Class]Service
+[Class]Window
+[Class]DialogWindow
+[Class]WindowManager 
+```
+
+# VFS
+Namespace: **OSjs.VFS**
 ```
 
 scandir(dir) - Return a list of directory contents
-write(filename, contents) - Write to a file
-read(filename) - Get file contents
-delete(filename) - Delete a file
+write(file, contents) - Write to a file
+read(file) - Get file contents
+unlink(file) - Delete a file
 copy(src, dest) - Copy a file
 move(src, dest) - Move a file
 mkdir(dir) - Create a new directory
-exists(path) - Check if file exists
-fileinfo(filename) - Get file information
+exists(file) - Check if file exists
+fileinfo(file) - Get file information
+download(file) - Downloads file
+upload(args) - Uploads file
 
 ```
 
-# Core
-`TODO`
-
 # Window
-`TODO`
-
-# Dialog
-`TODO`
+```
+init
+_inited
+destroy
+_addEventListener
+_addHook
+_fireHook
+_removeGUIElement
+_addGUIElement
+_addChild
+_removeChild
+_getChild
+_getChildById
+_getChildByName
+_getChildrenByTag
+_getChildren
+_removeChildren
+_close
+_minimize
+_maximize
+_restore
+_focus
+_blur
+_resizeTo
+_resize
+_moveTo
+_move
+_error
+_toggleDisabled
+_toggleLoading
+_toggleAttentionBlink
+_onDndEvent
+_onKeyEvent
+_onWindowIconClick
+_onWindowButtonClick
+_onChange
+_getMaximizedSize
+_getViewRect
+_getRoot
+_getGUIElement
+_setTitle
+_setIcon 
+```
 
 # Application
-`TODO`
+
+```javascript
+init
+destroy
+_onMessage
+_call
+_createDialog
+_addWindow
+_removeWindow
+_getWindow
+_getWindowByName
+_getWindowsByTag
+_getWindows
+_getSetting
+_setSetting
+_getArgument
+_setArgument 
+```
