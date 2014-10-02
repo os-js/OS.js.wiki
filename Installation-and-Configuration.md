@@ -6,7 +6,7 @@ Clone or download the latest zip file from Github and view `INSTALL.md` for inst
 
 _OS.js requires no configuration to run by default._
 
-Just edit `src/build.json` to modify settings (both backend and frontend).
+Just edit `src/build.json` to modify settings (both backend and frontend). Or better yet, copy it to `src/build.custom.json` to avoid git conflicts (if you are a developer).
 
 Run `make config` when done to generate files.
 
