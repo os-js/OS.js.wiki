@@ -1,3 +1,5 @@
+Contact me if you have any applications or repositories you would like to share and I will add it to the list
+
 # Extras
 
 Official "Extras"
