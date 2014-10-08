@@ -1,4 +1,4 @@
-TODO
+TODO. I suggest you use developer tools (inspector) in your browser too look at the API for now. The list below is complete, but does not contain any descriptions of any kind yet
 
 # API
 Namespace: **OSjs.API**
