@@ -41,7 +41,6 @@ Namespace: **OSjs.Core**
 
 # VFS
 Namespace: **OSjs.VFS**
-```
 
 Path: */* OS.js public dir
 
@@ -51,6 +50,7 @@ Path: *home:///* OS.js user dir
 
 Path: *google-drive:///* Google Drive
 
+```
 scandir(dir, cb) - Return a list of directory contents
 write(file, contents, cb) - Write to a file
 read(file, cb) - Get file contents
