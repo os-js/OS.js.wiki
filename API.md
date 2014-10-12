@@ -43,17 +43,25 @@ Namespace: **OSjs.Core**
 Namespace: **OSjs.VFS**
 ```
 
-scandir(dir) - Return a list of directory contents
-write(file, contents) - Write to a file
-read(file) - Get file contents
-unlink(file) - Delete a file
-copy(src, dest) - Copy a file
-move(src, dest) - Move a file
-mkdir(dir) - Create a new directory
-exists(file) - Check if file exists
-fileinfo(file) - Get file information
-download(file) - Downloads file
-upload(args) - Uploads file
+Path: */* OS.js public dir
+
+Path: *osjs:///* OS.js dist dir
+
+Path: *home:///* OS.js user dir
+
+Path: *google-drive:///* Google Drive
+
+scandir(dir, cb) - Return a list of directory contents
+write(file, contents, cb) - Write to a file
+read(file, cb) - Get file contents
+unlink(file, cb) - Delete a file
+copy(src, dest, cb) - Copy a file
+move(src, dest, cb) - Move a file
+mkdir(dir, cb) - Create a new directory
+exists(file, cb) - Check if file exists
+fileinfo(file, cb) - Get file information
+download(file, cb) - Downloads file
+upload(args, cb) - Uploads file
 
 ```
 
