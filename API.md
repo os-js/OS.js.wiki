@@ -1,4 +1,4 @@
-TODO. I suggest you use developer tools (inspector) in your browser too look at the API for now. The list below is complete, but does not contain any descriptions of any kind yet.... and may be "slightly" out of date.
+This documentation is not finished yet, but should contain all methods. You can use your browser inspector to browse namespaces by simply typing `OSjs` into the JavaScript console.
 
 
 # API
