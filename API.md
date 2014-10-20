@@ -72,6 +72,7 @@ Callbacks are always: ```function(error, result) {}```
 Module       Path                Description
 Public       /                   OS.js Public Storage
 User         home:///            OS.js User Storage
+OS.js        osjs:///            OS.js Dist (Read-only)
 GoogleDrive  google-drive:///    Google Drive Storage
 ```
 
