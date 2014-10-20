@@ -106,47 +106,48 @@ upload(args, cb) - Uploads file
 
 # Window
 ```
-init
-_inited
-destroy
-_addEventListener
-_addHook
-_fireHook
-_removeGUIElement
-_addGUIElement
-_addChild
-_removeChild
-_getChild
-_getChildById
-_getChildByName
-_getChildrenByTag
-_getChildren
-_removeChildren
-_close
-_minimize
-_maximize
-_restore
-_focus
-_blur
-_resizeTo
-_resize
-_moveTo
-_move
-_error
-_toggleDisabled
-_toggleLoading
-_toggleAttentionBlink
-_onDndEvent
-_onKeyEvent
-_onWindowIconClick
-_onWindowButtonClick
-_onChange
-_getMaximizedSize
-_getViewRect
-_getRoot
-_getGUIElement
-_setTitle
-_setIcon 
+init(wmRef)
+destroy()
+
+_inited()
+_addEventListener(domElement, eventName, callbackRef)
+_addHook(name, callbackRef)
+_fireHook(name, args)
+_removeGUIElement(guielement) => boolean
+_addGUIElement(guielement) => GUIElement (ref)
+_addChild(window) => boolean
+_removeChild(window) => boolean
+_getChild(id, key) => Window
+_getChildById(id) => Window
+_getChildByName(name) => Window
+_getChildrenByTag(tag) => Array
+_getChildren() => Array
+_removeChildren()
+_close()
+_minimize()
+_maximize()
+_restore()
+_focus()
+_blur()
+_resizeTo(w, h, limit, move, container)
+_resize(w, h, force)
+_moveTo(pos)
+_move(x, y)
+_error(title, description, message, exception, bugreport) -- Same as API error call
+_toggleDisabled(toggle) -- Toggle Disabled Overlay
+_toggleLoading(toggle) -- Toggle Loading Overlay
+_toggleAttentionBlink(toggle) -- Toggle Attention
+_onDndEvent(ev, type)
+_onKeyEvent(ev)
+_onWindowIconClick(ev, el)
+_onWindowButtonClick(ev)
+_onChange()
+_getMaximizedSize => object
+_getViewRect() => object
+_getRoot() => DOMElement
+_getGUIElement(name) => GUIElement
+_setTitle(title)
+_setIcon(icon)
 ```
 
 # Application
@@ -154,6 +155,7 @@ _setIcon
 ```javascript
 init(settings, metadata)
 destroy()
+
 _onMessage(obj, msg, args)
 _call(method, args, onSuccess, onError) -- Call ApplicationAPI (backend)
 _createDialog(className, args, parentClass)
