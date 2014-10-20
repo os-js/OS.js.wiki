@@ -1,58 +1,92 @@
 TODO. I suggest you use developer tools (inspector) in your browser too look at the API for now. The list below is complete, but does not contain any descriptions of any kind yet.... and may be "slightly" out of date.
 
-I will create full documentation for the beta release
 
 # API
 Namespace: **OSjs.API**
 
 ```javascript
-getDefaultPath
-getThemeCSS
-getThemeResource
-getApplicationResource
-getIcon
-call
-error
-open
-launch
-launchList
-kill
-playSound
-message
-getProcess
-createLoading
-destroyLoading
-getProcesses
-getHandlerInstance
-getWMInstance
-isMouseLock
-_onMouseDown
-getWindowSpace
-getAnimDuration 
+getDefaultPath(fallback) => string
+getThemeCSS(name) => string
+getThemeResource(name, type, args) => string
+getDefaultSettings() => object
+getApplicationResource(app, name) => string
+getProcess(name, first) => Process
+getProcesses() => Array
+getHandlerInstance() => Handler
+getWMInstance() => WindowManager
+getWindowSpace() => object
+getAnimDuration() => integer
+getIcon(name, app) => string
+call(method, args, cbSucess, cbError)
+error(title, message, error, exception, bugreport)
+open(path, args)
+launch(name, args, onFinished, onError, onConstructed)
+launchList(list, onSuccess, onError, onFinished)
+kill(pid) => boolean
+playSound(name, volume)
+message(msg, opts)
+createLoading(name, opts, panelId)
+destroyLoading(name, panelId)
+_isMouseLock() => boolean
+_onMouseDown()
 ```
 
 Namespace: **OSjs.Core**
 ```
-[Class]Process
-[Class]Application
-[Class]Service
-[Class]Window
-[Class]DialogWindow
-[Class]WindowManager 
+[Class] Process(name)
+[Class] Application(name, args, metadata, settings)
+[Class] Service(name, args)
+[Class] DialogWindow() -- Same as Window
+[Class] WindowManager(name, ref, args, metadata)
+[Class] Window(name, args)
+
+initialize()
+shutdown(save)
+signOut()
+```
+
+# Dialogs
+Namespace: **OSjs.Dialogs**
+
+```
+[Class] Alert(msg, onClose, args)
+[Class] ApplicationChooser(file, list, onClose)
+[Class] Color(opts, onClose)
+[Class] Confirm(msg, onClose, args)
+[Class] ErrorMessage()
+[Class] File(args, onClose)
+[Class] FileInfo(file, onClose)
+[Class] FileProgress(title)
+[Class] FileUpload(dest, file, onClose)
+[Class] Font(args, onClose)
+[Class] Input(msg, val, onClose, onCreated)
+[Class] StandardDialog(className, args, opts, onClose)
 ```
 
 # VFS
 Namespace: **OSjs.VFS**
 
-Path: */* OS.js public dir
-
-Path: *osjs:///* OS.js dist dir
-
-Path: *home:///* OS.js user dir
-
-Path: *google-drive:///* Google Drive
+Callbacks are always: ```function(error, result) {}```
 
 ```
+Module       Path                Description
+Public       /                   OS.js Public Storage
+User         home:///            OS.js User Storage
+GoogleDrive  google-drive:///    Google Drive Storage
+```
+
+```
+[Class] File(path, mime)
+[Class] File(parameters)
+
+getModules(cb) - Returns a list for VFS modules
+getModuleFromPath()
+getRelativeURL()
+isInternalModule()
+internalCall()
+filterScandir()
+
+
 scandir(dir, cb) - Return a list of directory contents
 write(file, contents, cb) - Write to a file
 read(file, cb) - Get file contents
