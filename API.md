@@ -1,6 +1,23 @@
 This documentation is not finished yet, but should contain all methods. You can use your browser inspector to browse namespaces by simply typing `OSjs` into the JavaScript console.
 
 
+# Core
+
+Namespace: **OSjs.Core**
+```
+[Class] Process(name)
+[Class] Application(name, args, metadata, settings)
+[Class] Service(name, args)
+[Class] DialogWindow() -- Same as Window
+[Class] WindowManager(name, ref, args, metadata)
+[Class] Window(name, args)
+
+initialize()
+shutdown(save)
+signOut()
+```
+
+
 # API
 Namespace: **OSjs.API**
 
@@ -29,20 +46,6 @@ createLoading(name, opts, panelId)
 destroyLoading(name, panelId)
 _isMouseLock() => boolean
 _onMouseDown()
-```
-
-Namespace: **OSjs.Core**
-```
-[Class] Process(name)
-[Class] Application(name, args, metadata, settings)
-[Class] Service(name, args)
-[Class] DialogWindow() -- Same as Window
-[Class] WindowManager(name, ref, args, metadata)
-[Class] Window(name, args)
-
-initialize()
-shutdown(save)
-signOut()
 ```
 
 # Dialogs
