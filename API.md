@@ -152,19 +152,19 @@ _setIcon
 # Application
 
 ```javascript
-init
-destroy
-_onMessage
-_call
-_createDialog
-_addWindow
-_removeWindow
-_getWindow
-_getWindowByName
-_getWindowsByTag
-_getWindows
-_getSetting
-_setSetting
-_getArgument
-_setArgument 
+init(settings, metadata)
+destroy()
+_onMessage(obj, msg, args)
+_call(method, args, onSuccess, onError) -- Call ApplicationAPI (backend)
+_createDialog(className, args, parentClass)
+_addWindow(window)
+_removeWindow(window)
+_getWindow(value, key) => Window
+_getWindowByName(name) => Window
+_getWindowsByTag(tag) => Array
+_getWindows() => Array
+_getSetting(key) => mixed
+_setSetting(key, value) => boolean
+_getArgument(key) => mixed
+_setArgument(key, value) => boolean
 ```
