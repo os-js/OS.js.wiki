@@ -68,8 +68,10 @@ Namespace: **OSjs.VFS**
 
 Callbacks are always: ```function(error, result) {}```
 
+Path prefixes:
 ```
 Module       Path                Description
+--------------------------------------------------------------
 Public       /                   OS.js Public Storage
 User         home:///            OS.js User Storage
 OS.js        osjs:///            OS.js Dist (Read-only)
