@@ -1,4 +1,6 @@
-TODO. I suggest you use developer tools (inspector) in your browser too look at the API for now. The list below is complete, but does not contain any descriptions of any kind yet
+TODO. I suggest you use developer tools (inspector) in your browser too look at the API for now. The list below is complete, but does not contain any descriptions of any kind yet.... and may be "slightly" out of date.
+
+I will create full documentation for the beta release
 
 # API
 Namespace: **OSjs.API**
