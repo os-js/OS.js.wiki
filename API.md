@@ -31,6 +31,74 @@ shutdown(save)
 signOut()
 ```
 
+
+## Window
+```
+init(wmRef)
+destroy()
+
+_inited()
+_addEventListener(domElement, eventName, callbackRef)
+_addHook(name, callbackRef)
+_fireHook(name, args)
+_removeGUIElement(guielement) => boolean
+_addGUIElement(guielement) => GUIElement (ref)
+_addChild(window) => boolean
+_removeChild(window) => boolean
+_getChild(id, key) => Window
+_getChildById(id) => Window
+_getChildByName(name) => Window
+_getChildrenByTag(tag) => Array
+_getChildren() => Array
+_removeChildren()
+_close()
+_minimize()
+_maximize()
+_restore()
+_focus()
+_blur()
+_resizeTo(w, h, limit, move, container)
+_resize(w, h, force)
+_moveTo(pos)
+_move(x, y)
+_error(title, description, message, exception, bugreport) -- Same as API error call
+_toggleDisabled(toggle) -- Toggle Disabled Overlay
+_toggleLoading(toggle) -- Toggle Loading Overlay
+_toggleAttentionBlink(toggle) -- Toggle Attention
+_onDndEvent(ev, type)
+_onKeyEvent(ev)
+_onWindowIconClick(ev, el)
+_onWindowButtonClick(ev)
+_onChange()
+_getMaximizedSize => object
+_getViewRect() => object
+_getRoot() => DOMElement
+_getGUIElement(name) => GUIElement
+_setTitle(title)
+_setIcon(icon)
+```
+
+## Application
+
+```javascript
+init(settings, metadata)
+destroy()
+
+_onMessage(obj, msg, args)
+_call(method, args, onSuccess, onError) -- Call ApplicationAPI (backend)
+_createDialog(className, args, parentClass)
+_addWindow(window)
+_removeWindow(window)
+_getWindow(value, key) => Window
+_getWindowByName(name) => Window
+_getWindowsByTag(tag) => Array
+_getWindows() => Array
+_getSetting(key) => mixed
+_setSetting(key, value) => boolean
+_getArgument(key) => mixed
+_setArgument(key, value) => boolean
+```
+
 # Utils
 Namespace: **OSjs.Utils**
 
@@ -206,71 +274,4 @@ fileinfo(file, cb) - Get file information
 download(file, cb) - Downloads file
 upload(args, cb) - Uploads file
 
-```
-
-# Window
-```
-init(wmRef)
-destroy()
-
-_inited()
-_addEventListener(domElement, eventName, callbackRef)
-_addHook(name, callbackRef)
-_fireHook(name, args)
-_removeGUIElement(guielement) => boolean
-_addGUIElement(guielement) => GUIElement (ref)
-_addChild(window) => boolean
-_removeChild(window) => boolean
-_getChild(id, key) => Window
-_getChildById(id) => Window
-_getChildByName(name) => Window
-_getChildrenByTag(tag) => Array
-_getChildren() => Array
-_removeChildren()
-_close()
-_minimize()
-_maximize()
-_restore()
-_focus()
-_blur()
-_resizeTo(w, h, limit, move, container)
-_resize(w, h, force)
-_moveTo(pos)
-_move(x, y)
-_error(title, description, message, exception, bugreport) -- Same as API error call
-_toggleDisabled(toggle) -- Toggle Disabled Overlay
-_toggleLoading(toggle) -- Toggle Loading Overlay
-_toggleAttentionBlink(toggle) -- Toggle Attention
-_onDndEvent(ev, type)
-_onKeyEvent(ev)
-_onWindowIconClick(ev, el)
-_onWindowButtonClick(ev)
-_onChange()
-_getMaximizedSize => object
-_getViewRect() => object
-_getRoot() => DOMElement
-_getGUIElement(name) => GUIElement
-_setTitle(title)
-_setIcon(icon)
-```
-
-# Application
-
-```javascript
-init(settings, metadata)
-destroy()
-
-_onMessage(obj, msg, args)
-_call(method, args, onSuccess, onError) -- Call ApplicationAPI (backend)
-_createDialog(className, args, parentClass)
-_addWindow(window)
-_removeWindow(window)
-_getWindow(value, key) => Window
-_getWindowByName(name) => Window
-_getWindowsByTag(tag) => Array
-_getWindows() => Array
-_getSetting(key) => mixed
-_setSetting(key, value) => boolean
-_getArgument(key) => mixed
-_setArgument(key, value) => boolean
 ```
