@@ -2,8 +2,8 @@ This documentation is not finished yet, but should contain all methods. You can 
 
 * OSjs
   * API
-  * Applications
-  * Compability
+  * *Applications*
+  * *Compability*
   * Core
     * Application
     * Window
