@@ -17,6 +17,50 @@ shutdown(save)
 signOut()
 ```
 
+# Utils
+Namespace: **OSjs.Utils**
+
+```
+[Tuple] Keys
+
+$(id) => DOMElement
+$addClass(element, string)
+$createCSS(src)
+$createJS(src, onreadystatechange, onload, onerror)
+$empty(element)
+$getStyle(element, rule)
+$index(element, parentElement)
+$position(element, parentElement)
+$removeClass(element, string)
+$safeName(string)
+$selectRange(element, start, stop)
+Ajax(url, onSucces, onError, opts)
+AjaxDownload(url, onSuccess, onError)
+AjaxUpload(File, size, dest, callbacks)
+HEXtoRGB(hex) => Object
+Preload(list, callback, callbackProgress)
+RGBtoHEX(r, g, b) => String
+checkAcceptMime(mime, list) => boolean
+cloneObject(obj) => Object
+dirname(string) => String
+escapeFilename(string) => String
+filename(string) => String
+filext(string) => String
+format(string, ...) => String
+getCompability() => Object
+getFilenameRange(string) => Object
+humanFileSize(int) => String
+inArray(array, value) => boolean
+isFormElement(element, types) => boolean
+isIE() => boolean
+isInputElement() -- alias of isFormElement()
+mergeObject(obj1, obj2) => Object
+mouseButton(event) => String
+replaceFileExtension(filename, replaceWith) => String
+replaceFilename(path, replaceWith) => String
+urlsafe_b64encode(str) => String
+urlsafe_b64decode(str) => String
+```
 
 # API
 Namespace: **OSjs.API**
