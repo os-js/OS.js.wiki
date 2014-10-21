@@ -9,9 +9,13 @@ This documentation is not finished yet, but should contain all methods. You can 
     * Window
   * Dialogs
   * GUI
-  * Handlers
+  * *Handlers*
   * Helpers
-  * Locales
+    * *GoogleAPI*
+    * *IndexedDB*
+    * *DefaultApplication*
+    * *DefaultApplicationWindow*
+  * *Locales*
   * Utils
   * VFS
 
