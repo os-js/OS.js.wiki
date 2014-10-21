@@ -66,6 +66,10 @@ urlsafe_b64decode(str) => String
 Namespace: **OSjs.API**
 
 ```javascript
+_(fmt, ...) => String -- Translates a string by format
+__(list, fmt, ...) => String -- Same as _() but first argument is a list of translations
+setLocale(string) => boolean
+getLocale() => String
 getDefaultPath(fallback) => string
 getThemeCSS(name) => string
 getThemeResource(name, type, args) => string
