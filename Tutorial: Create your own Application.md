@@ -8,23 +8,23 @@ Below are some snipplets to show you how to do the most common tasks.
 This is a JSON-encoded file with some basic info about a package:
 
 ```javascript
+
 {
-  "ApplicationApplicationName":  {               // Class Name set in OSjs.Applications
-    "enabled":    true,                          // If 'false' application will not be loaded or launchable (Optional)
-    "description":"Application Long Description",// Application description (optional)
-    "name":       "Application Name",            // Application name
-    "category":   "unknown",                     // Application category (optional)
-    "mime":       null,                          // Or an array of regext match MIME strings (Optional)
-    "icon":       "apps/file-manager.png",       // Application icon (use ./my-icon.png for icon inside app folder)
-    "singular":   false,                         // Allow only one instance ? (Optional)
-    "splash":     false,                         // Show a splash screen when loading application (Optional)
-    "compability":[],                            // Array of features to check for (Optional, uses Utils.getCompability())
-    "preload":    [                              // A list of files to preload in order to run app
-      {"src": "main.js", "type": "javascript"},
-      {"src": "main.css", "type": "stylesheet"},
-      {"src": "foo.js", "type": "javascript", combine: false} // Do not combine this script in 'dist'
-    ]
-  }
+  "className":  "ApplicationApplicationName",  // ClassName used in namespaces
+  "enabled":    true,                          // If 'false' application will not be loaded or launchable (Optional)
+  "description":"Application Long Description",// Application description (optional)
+  "name":       "Application Name",            // Application name
+  "category":   "unknown",                     // Application category (optional)
+  "mime":       null,                          // Or an array of regext match MIME strings (Optional)
+  "icon":       "apps/file-manager.png",       // Application icon (use ./my-icon.png for icon inside app folder)
+  "singular":   false,                         // Allow only one instance ? (Optional)
+  "splash":     false,                         // Show a splash screen when loading application (Optional)
+  "compability":[],                            // Array of features to check for (Optional, uses Utils.getCompability())
+  "preload":    [                              // A list of files to preload in order to run app
+    {"src": "main.js", "type": "javascript"},
+    {"src": "main.css", "type": "stylesheet"},
+    {"src": "foo.js", "type": "javascript", combine: false} // Do not combine this script in 'dist'
+  ]
 }
 
 // For translations use
