@@ -48,6 +48,45 @@ _isMouseLock() => boolean
 _onMouseDown()
 ```
 
+# GUI
+
+Namespace: **OSjs.GUI**
+
+```
+[Class] GUIElement(name, opts)
+[Class] _Input(name, opts)
+[Class] _DataView(name, opts)
+
+[Class] Canvas(name, opts)
+[Class] Label(name, opts)
+[Class] Checkbox(name, opts)
+[Class] Radio(name, opts)
+[Class] Select(name, opts)
+[Class] SelectList(name, opts)
+[Class] Slider(name, opts)
+[Class] Text(name, opts)
+[Class] Textarea(name, opts)
+[Class] Richtext(name, opts)
+[Class] ColorSwatch(name, w, h, onSelect)
+[Class] FileView(name, opts)
+[Class] IconView(name, opts)
+[Class] TreeView(name, opts)
+[Class] ToolBar(name, opts)
+[Class] MenuBar(name, opts)
+[Class] StatusBar(name, opts)
+[Class] ProgressBar(name, opts)
+[Class] PanedView(name, opts)
+[Class] ScrollView(name, opts)
+[Class] Tabs(name, opts)
+
+createMenu(items, pos)
+blurMenu()
+createDraggable(el, args)
+createDroppable(el, args)
+getFileIcon(filename, mime, type, icon, size) => String
+
+```
+
 # Dialogs
 Namespace: **OSjs.Dialogs**
 
