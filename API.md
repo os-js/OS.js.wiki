@@ -32,7 +32,7 @@ signOut()
 ```
 
 
-## Window
+## Core::Window
 ```
 init(wmRef)
 destroy()
@@ -78,7 +78,7 @@ _setTitle(title)
 _setIcon(icon)
 ```
 
-## Application
+## Core::Application
 
 ```javascript
 init(settings, metadata)
