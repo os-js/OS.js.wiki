@@ -1,11 +1,12 @@
 This documentation is not finished yet, but should contain all methods. You can use your browser inspector to browse namespaces by simply typing `OSjs` into the JavaScript console.
 
-This is the complete namespace:
 * OSjs
   * API
   * Applications
   * Compability
   * Core
+    * Application
+    * Window
   * Dialogs
   * GUI
   * Handlers
