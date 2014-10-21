@@ -67,7 +67,7 @@ Namespace: **OSjs.GUI**
 [Class] Text(name, opts)
 [Class] Textarea(name, opts)
 [Class] Richtext(name, opts)
-[Class] ColorSwatch(name, w, h, onSelect)
+[Class] ColorSwatch(name, opts)
 [Class] FileView(name, opts)
 [Class] IconView(name, opts)
 [Class] TreeView(name, opts)
