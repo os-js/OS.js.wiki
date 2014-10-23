@@ -7,6 +7,7 @@ Official "Extras"
 * Chat (XMPP)
 * CodeMirror IDE
 * RTC Group Video Conference
+* Archiver
 
 https://github.com/andersevenrud/OS.js-v2-extras
 
@@ -16,6 +17,8 @@ https://github.com/andersevenrud/OS.js-v2-extras
 * DrumSampler - Create your own beats
 * Mail - GMail Client
 * DropboxVFS - Dropbox support in VFS
+* ThreeJS Example
+* OS.js GUI Test Application
 
 Applications under development and experiments
 
