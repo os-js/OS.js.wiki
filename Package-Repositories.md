@@ -14,12 +14,13 @@ https://github.com/andersevenrud/OS.js-v2-extras
 
 # Experimental
 
+Applications under development and experiments
+
 * DrumSampler - Create your own beats
 * Mail - GMail Client
 * DropboxVFS - Dropbox support in VFS
 * ThreeJS Example
 * OS.js GUI Test Application
 
-Applications under development and experiments
 
 https://github.com/andersevenrud/OS.js-v2-expermiments
