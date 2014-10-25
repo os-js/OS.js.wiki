@@ -1,13 +1,19 @@
-Welcome to the OS.js (v2) Wiki
-
 ![Logo](https://raw.githubusercontent.com/andersevenrud/OS.js-v2/master/doc/logo-normal.png)
 
-OS.js is a light-weight JavaScript based web/cloud desktop solution.
+OS.js is a desktop implementation for your browser with a fully-fletched window manager, Application APIs, GUI toolkits and filesystem abstraction.
 
-All the documentation is located in the [Pages](wiki/_pages) section.
+Works in any modern browser and can be deployed on any server using Node or PHP (Windows requries cygwin).
 
-If you are looking for source-code documentation see the `doc/` directory.
+You can read more on [the official homepage](http://andersevenrud.github.io/OS.js-v2/)
 
+Current version: [Alpha](https://github.com/andersevenrud/OS.js-v2/wiki/Current-Version)
+
+# Overview
+
+* [Installation and Configuration](https://github.com/andersevenrud/OS.js-v2/wiki/Installation-and-Configuration)
+* [Package Repositories](https://github.com/andersevenrud/OS.js-v2/wiki/Package-Repositories)
+* [API](https://github.com/andersevenrud/OS.js-v2/wiki/API)
+* [Tutorials](https://github.com/andersevenrud/OS.js-v2/wiki/Tutorials)
 
 # Links
 * [Homepage](http://andersevenrud.github.io/OS.js-v2/)
