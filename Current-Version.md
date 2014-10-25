@@ -2,10 +2,10 @@
 
 *OS.js is currently stable, but API is not completely finalized.*
 
-There may occur changes to some function parameters (for consistency sake), but nothing major that causes compability breaking.
+# Roadmap
 
-When the API is finished (and thoroughly tested) and frozen I will mark it as Beta. This will most likely occur in very early 2015.
+A beta will arrive in early 2015. **I need testers** to check for bugs etc., so if you have the time please consider taking a deep dive into OS.js and check out all the features and look for any errors or missing stuff :)
 
-The roadmap for changes is located in `TODO.md`
+You can find contact information on the Homepage or Github project page.
 
-If you find any bugs or have suggestions; just send me a mail or create an issue :)
+You can look at `TODO.md` for any planned changes.
