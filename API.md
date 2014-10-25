@@ -266,9 +266,9 @@ internalCall()
 filterScandir()
 
 
-scandir(dir, cb) - Return a list of directory contents
-write(file, contents, cb) - Write to a file
-read(file, cb) - Get file contents
+scandir(dir, cb, options) - Return a list of directory contents
+write(file, contents, cb, options) - Write to a file
+read(file, cb, options) - Get file contents
 unlink(file, cb) - Delete a file
 copy(src, dest, cb) - Copy a file
 move(src, dest, cb) - Move a file
@@ -276,6 +276,6 @@ mkdir(dir, cb) - Create a new directory
 exists(file, cb) - Check if file exists
 fileinfo(file, cb) - Get file information
 download(file, cb) - Downloads file
-upload(args, cb) - Uploads file
+upload(args, cb, options) - Uploads file
 
 ```
