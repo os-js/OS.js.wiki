@@ -8,7 +8,7 @@ You can read more on [the official homepage](http://andersevenrud.github.io/OS.j
 
 Current version: [Alpha](https://github.com/andersevenrud/OS.js-v2/wiki/Current-Version)
 
-# Commonly looked up wiki articles
+# Getting Started
 
 * [Installation and Configuration](https://github.com/andersevenrud/OS.js-v2/wiki/Installation-and-Configuration)
 * [Package Repositories](https://github.com/andersevenrud/OS.js-v2/wiki/Package-Repositories)
