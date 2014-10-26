@@ -123,9 +123,9 @@ $selectRange(element, start, stop)
 Ajax(url, onSucces, onError, opts)
 AjaxDownload(url, onSuccess, onError)
 AjaxUpload(File, size, dest, callbacks)
-HEXtoRGB(hex) => Object
+convertToRGB(hex) => Object
+convertToHEX(r, g, b) => String
 Preload(list, callback, callbackProgress)
-RGBtoHEX(r, g, b) => String
 checkAcceptMime(mime, list) => boolean
 cloneObject(obj) => Object
 dirname(string) => String
