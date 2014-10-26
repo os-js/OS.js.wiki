@@ -244,6 +244,8 @@ Namespace: **OSjs.VFS**
 
 Callbacks are always: ```function(error, result) {}```
 
+Supplied src/dest arguments are always an instance of **OSjs.VFS.File**
+
 Path prefixes:
 ```
 Module       Path                Description
