@@ -8,9 +8,11 @@ You can read more on [the official homepage](http://andersevenrud.github.io/OS.j
 
 Current version: [Alpha](https://github.com/andersevenrud/OS.js-v2/wiki/Current-Version)
 
-[Join the testing team](https://github.com/andersevenrud/OS.js-v2/wiki/Join-the-testing-team)
+# Contribute
 
-[Join the translation team](https://github.com/andersevenrud/OS.js-v2/wiki/Join-the-translation-team)
+* [Join the testing team](https://github.com/andersevenrud/OS.js-v2/wiki/Join-the-testing-team)
+* [Join the translation team](https://github.com/andersevenrud/OS.js-v2/wiki/Join-the-translation-team)
+* [Submit bug or request feauter](https://github.com/andersevenrud/OS.js-v2/issues)
 
 # Getting Started
 
