@@ -25,3 +25,5 @@ If you cannot run a server on your own computer, you could always perform all th
 Please keep in mind that these applications are not done and has missing fetures already: Writer, Archiver and Draw
 
 If any bugs or errors are found, just report them to me on andersevenrud@gmail.com or create a new issue on Github: https://github.com/andersevenrud/OS.js-v2/issues
+
+If you want to join the team make sure to send me a message if you want to be on the credits list :)
