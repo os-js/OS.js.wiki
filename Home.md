@@ -8,7 +8,7 @@ You can read more on [the official homepage](http://andersevenrud.github.io/OS.j
 
 Current version: [Alpha](https://github.com/andersevenrud/OS.js-v2/wiki/Current-Version)
 
-[Join the testing team](https://github.com/andersevenrud/OS.js-v2/wiki/Join-the-testing-team!)
+[Join the testing team](https://github.com/andersevenrud/OS.js-v2/wiki/Join-the-testing-team)
 
 # Getting Started
 
