@@ -9,6 +9,7 @@ There is no official testing procedure as of now, but this is how I normally do 
     * PHP Apache
     * Node
 * In all browsers I then go through this list of functions
+  * Test WindowManager (move, resize, minimize, maximize windows etc)
   * Launch all applications to see if they start up correctly
     * Test creating new File
     * Test opening existing File
