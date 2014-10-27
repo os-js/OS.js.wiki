@@ -12,7 +12,9 @@ Current version: [Alpha](https://github.com/andersevenrud/OS.js-v2/wiki/Current-
 
 * [Join the testing team](https://github.com/andersevenrud/OS.js-v2/wiki/Join-the-testing-team)
 * [Join the translation team](https://github.com/andersevenrud/OS.js-v2/wiki/Join-the-translation-team)
-* [Submit bug or request feauter](https://github.com/andersevenrud/OS.js-v2/issues)
+* [Submit bug or request feautes](https://github.com/andersevenrud/OS.js-v2/issues)
+
+Github pull requests are also much appreciated :)
 
 # Getting Started
 
