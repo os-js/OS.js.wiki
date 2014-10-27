@@ -17,6 +17,7 @@ There is no official testing procedure as of now, but this is how I normally do 
   * Test dialogs and GUI elements with the "GUITest" application
   * Change theme, background settings, etc.
   * Test Panel customization
+  * Look out for any missing locales/translations
   * Log out and save current session
     * Re-launch to see if session is correctly restored
 
