@@ -8,4 +8,4 @@ A beta will arrive in early 2015. **I need testers** to check for bugs etc., so 
 
 You can find contact information on the Homepage or Github project page.
 
-You can look at `TODO.md` for any planned changes.
+Full beta roadmap is here: https://github.com/andersevenrud/OS.js-v2/milestones/2.0.0-beta1
