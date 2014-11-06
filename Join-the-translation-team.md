@@ -21,9 +21,10 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 * In `src/build.json`
   * Add the new language to `Languages` tuple
   * Add the file to `javascript => files` array.
-* Run `make config`
+* Run `make config` to update config files
 * Developers: Run `./obt dist-dev-index` to update the index file (so it is loaded)
 * Production: Just run `make core`
+* Test changes and Commit :)
 
 ## Application Instructions
 
@@ -33,3 +34,4 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
   * Add a new tuple and copy the `en_EN`
 * Developers: *Nothing needs to be done if using dist-dev*
 * Production: Just run `make packages`
+* Test changes and Commit :)
