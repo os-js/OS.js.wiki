@@ -3,7 +3,7 @@ This is just a page listing all the people who helped creating OS.js
 # Coders
 
 # Testers
-* **Patrick James Quinn** Thank you for the support
+* *Patrick James Quinn* Thank you for the support
 
 # Translators
 
@@ -13,9 +13,9 @@ This is just a page listing all the people who helped creating OS.js
 * Russian (ru_RU) - [Fedor Tarasov](https://github.com/Fabel)
 
 # Misc
-* **Daniel Lang**
+* *Daniel Lang*
   * A huge thanks for all the bug-reports and kind words
-* **People of Reddit**
+* *People of Reddit*
   * You're awesome!
-* **Freedesktop** for making a free and open-source sound theme
-* **Gnome/GTK** for the Sound and Icon themes
+* *Freedesktop* for making a free and open-source sound theme
+* *Gnome/GTK* for the Sound and Icon themes
