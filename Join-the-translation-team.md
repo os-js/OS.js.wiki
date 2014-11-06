@@ -13,6 +13,7 @@ The list of people who has joined the team and maintain locales
 * French (fr_FR) - [@Emersion](https://github.com/emersion)
 * Russian (ru_RU) - [Fedor Tarasov](https://github.com/Fabel)
 
+See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fame) to see the full list of contributors
 ## Core Instructions
 
 * Copy `src/javascript/locales/en_EN.js` to `src/javascript/locales/my_LOCALE.js`
