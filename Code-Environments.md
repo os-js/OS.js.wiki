@@ -10,6 +10,8 @@ A simple repository system is included. You can add/remove repositores as you li
 
 # Building and Distributions
 
+OS.js has two sets of builds: **dist** and **dist-dev**
+
 ## dist
 
 This dist contains a production build of OS.js. It is creating using `make packages manifest`.
