@@ -22,7 +22,6 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 
 * [Installation and Configuration](https://github.com/andersevenrud/OS.js-v2/wiki/Installation-and-Configuration)
 * [Package Repositories](https://github.com/andersevenrud/OS.js-v2/wiki/Package-Repositories)
-* [Environments/Distrubutions](https://github.com/andersevenrud/OS.js-v2/wiki/Code-Environments)
 * [API Overview](https://github.com/andersevenrud/OS.js-v2/wiki/API)
 
 # Tutorials
