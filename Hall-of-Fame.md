@@ -8,11 +8,11 @@ This is just a page listing all the people who helped creating OS.js
 # Translators
 
 * German (de_DE)
-  * Daniel Lang
+  Daniel Lang
 * French (fr_FR)
-  * [@Emersion](https://github.com/emersion)
+  [@Emersion](https://github.com/emersion)
 * Russian (ru_RU)
-  * [Fedor Tarasov](https://github.com/Fabel)
+  [Fedor Tarasov](https://github.com/Fabel)
 
 # Misc
 * *Patrick James Quinn*
