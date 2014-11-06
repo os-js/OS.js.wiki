@@ -11,8 +11,9 @@ You can reach me at: andersevenrud@gmail.com
 
 ## Instructions
 
-In `src/build.json` add the new language to `Languages` tuple, then add the file to `javascript=>files` array.
-
-Developers: Run `./obt dist-dev-index` to update the index file (so it is loaded)
-
-Production: Just run `make core`
+* Copy `src/javascript/locales/en_EN.js` to `src/javascript/locales/my_LOCALE.js`
+* In `src/build.json`
+  * Add the new language to `Languages` tuple
+  * Add the file to `javascript => files` array.
+* Developers: Run `./obt dist-dev-index` to update the index file (so it is loaded)
+* Production: Just run `make core`
