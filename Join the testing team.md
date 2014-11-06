@@ -1,9 +1,8 @@
 I'm currently looking for testers to find bugs, errors and give suggestions on how to improve OS.js.
 
-
 ## Testers
 
-:(
+*None yet*
 
 ## Instructions
 
