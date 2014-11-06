@@ -4,6 +4,8 @@ I'm currently looking for testers to find bugs, errors and give suggestions on h
 
 *None yet*
 
+See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fame) to see the full list of contributors
+
 ## Instructions
 
 There is no official testing procedure as of now, but this is how I normally do my testing:
