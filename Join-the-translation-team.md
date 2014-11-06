@@ -13,6 +13,7 @@ You can reach me at: andersevenrud@gmail.com
 ## Instructions
 
 * Copy `src/javascript/locales/en_EN.js` to `src/javascript/locales/my_LOCALE.js`
+* In the copied file make sure to replace `en_EN` with your locale
 * In `src/build.json`
   * Add the new language to `Languages` tuple
   * Add the file to `javascript => files` array.
