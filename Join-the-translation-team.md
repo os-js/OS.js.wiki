@@ -15,5 +15,6 @@ You can reach me at: andersevenrud@gmail.com
 * In `src/build.json`
   * Add the new language to `Languages` tuple
   * Add the file to `javascript => files` array.
+* Run `make config`
 * Developers: Run `./obt dist-dev-index` to update the index file (so it is loaded)
 * Production: Just run `make core`
