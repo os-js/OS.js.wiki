@@ -16,6 +16,8 @@ Current version: [Alpha](https://github.com/andersevenrud/OS.js-v2/wiki/Current-
 
 Github pull requests are also much appreciated :)
 
+See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fame) for full list of contributors.
+
 # Getting Started
 
 * [Installation and Configuration](https://github.com/andersevenrud/OS.js-v2/wiki/Installation-and-Configuration)
