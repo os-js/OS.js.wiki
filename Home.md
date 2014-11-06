@@ -8,7 +8,7 @@ You can read more on [the official homepage](http://andersevenrud.github.io/OS.j
 
 Current version: [Alpha](https://github.com/andersevenrud/OS.js-v2/wiki/Current-Version)
 
-# Contribute
+## Contribute
 
 * [Join the testing team](https://github.com/andersevenrud/OS.js-v2/wiki/Join-the-testing-team)
 * [Join the translation team](https://github.com/andersevenrud/OS.js-v2/wiki/Join-the-translation-team)
@@ -18,19 +18,19 @@ Github pull requests are also much appreciated :)
 
 See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fame) for full list of contributors.
 
-# Getting Started
+## Getting Started
 
 * [Installation and Configuration](https://github.com/andersevenrud/OS.js-v2/wiki/Installation-and-Configuration)
 * [Package Repositories](https://github.com/andersevenrud/OS.js-v2/wiki/Package-Repositories)
 * [API Overview](https://github.com/andersevenrud/OS.js-v2/wiki/API)
 
-## Tutorials
+### Tutorials
 * [Create your own Application](https://github.com/andersevenrud/OS.js-v2/wiki/Tutorial:-Create-your-own-Application)
 * [Create your own Handler](https://github.com/andersevenrud/OS.js-v2/wiki/Tutorial:-Create-your-own-Handler)
 * [Create your own Panel Item](https://github.com/andersevenrud/OS.js-v2/wiki/Tutorial:-Create-your-own-Panel-Item)
 * [Create your own Theme](https://github.com/andersevenrud/OS.js-v2/wiki/Tutorial:-Create-your-own-Theme)
 
-# Links
+## Links
 * [Homepage](http://andersevenrud.github.io/OS.js-v2/)
 * [Github Wiki Pages](https://github.com/andersevenrud/OS.js-v2/wiki)
 * [Github Project Page](https://github.com/andersevenrud/OS.js-v2)
