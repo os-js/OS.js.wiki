@@ -1,7 +1,7 @@
 I need people to translate OS.js.
 
 Current translation maintainers:
-* Norwegian (no_NO) - Anders Evenrud - andersevenrud@gmail.com
+* Norwegian (no_NO) - [andersevenrud](https://github.com/andersevenrud)
 * German (de_DE) - Daniel Lang
 * French (fr_FR) - [Emersion](https://github.com/emersion)
 * Russian (ru_RU) - @Fabel
