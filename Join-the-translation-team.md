@@ -11,7 +11,7 @@ If you want to join the team make sure to send me a message if you want to be on
 You can reach me at: andersevenrud@gmail.com
 
 
-## Instructions
+## Core Translations - Instructions
 
 * Copy `src/javascript/locales/en_EN.js` to `src/javascript/locales/my_LOCALE.js`
 * In the copied file make sure to replace `en_EN` with your locale
@@ -21,3 +21,11 @@ You can reach me at: andersevenrud@gmail.com
 * Run `make config`
 * Developers: Run `./obt dist-dev-index` to update the index file (so it is loaded)
 * Production: Just run `make core`
+
+## Application/Package Translations - Instructions
+
+*Not all applications have completed native translations yet*
+
+* Locate the translations in top of the files for `src/packages/<repo>/<app>/main.js`
+  * Add a new tuple and copy the `en_EN`
+* Production: Just run `make packages`
