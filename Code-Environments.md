@@ -6,11 +6,9 @@ All the source code is located in the `src/` directory. The subdirectory names s
 
 # Packages
 
-A simple repository system is included. You can clone external applications into `src/packages/` and add the directory name to `src/packages/repositories.json`
+A simple repository system is included. You can add/remove repositores as you like by using `./obt repository <cmd> <args>`
 
 # Building and Distributions
-
-You can run `make` to build and apply code-changes.
 
 ## dist
 
@@ -20,6 +18,8 @@ All Core and Package stylesheet- and javascript-files are combined to speed up l
 
 **Caching depends on your web-server configs in this buid**
 
+You can run `make` to build and apply code-changes.
+
 ## dist-dev
 
 This is the developer dist. You should use this while making and testing changes because it uses raw sources from the `src/` directory. Any exceptions or errors will point to the correct file and line-number in the developer console.
@@ -27,3 +27,5 @@ This is the developer dist. You should use this while making and testing changes
 You're only required to run `make manifest` to create a package manifest.
 
 **Caching is disabled in this build**
+
+You only need to run `make config` every time you change settings in `build.json`
