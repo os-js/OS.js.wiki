@@ -13,5 +13,7 @@ This is just a page listing all the people who helped creating OS.js
 * Russian (ru_RU) - [Fedor Tarasov](https://github.com/Fabel)
 
 # Misc
-* **Daniel Lang** A huge thanks for all the bug-reports and kind words
-* **People of Reddit** You're awesome!
+* **Daniel Lang**
+  * A huge thanks for all the bug-reports and kind words
+* **People of Reddit**
+  * You're awesome!
