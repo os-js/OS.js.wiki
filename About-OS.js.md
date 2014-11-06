@@ -2,12 +2,4 @@ OS.js is an open-source (BSD Licensed) web desktop solutions written in JavaScri
 
 *I WILL INSERT MORE TEXT HERE LATER*
 
-
-## Thanks to
-**Freedesktop** and **Gnome/GTK** for the Sound and Icon themes.
-
-### Testers
-
-* **People of Reddit** You're awesome!
-* **Daniel Lang** A huge thanks for all the bug-reports and kind words
-* **Patrick James Quinn** Thank you for the support
+The [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fame) article contains a list of everyone who helped make *OS.js* possible
