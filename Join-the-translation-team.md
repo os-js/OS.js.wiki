@@ -1,15 +1,17 @@
 I need people to translate OS.js.
 
-Current translation maintainers:
-* Norwegian (no_NO) - [@andersevenrud](https://github.com/andersevenrud)
-* German (de_DE) - Daniel Lang
-* French (fr_FR) - [@Emersion](https://github.com/emersion)
-* Russian (ru_RU) - [@Fabel](https://github.com/Fabel)
-
 If you want to join the team make sure to send me a message if you want to be on the credits list :)
 
 You can reach me at: andersevenrud@gmail.com
 
+## Maintainers
+
+The list of people who has joined the team and maintain locales
+
+* Norwegian (no_NO) - [@andersevenrud](https://github.com/andersevenrud)
+* German (de_DE) - Daniel Lang
+* French (fr_FR) - [@Emersion](https://github.com/emersion)
+* Russian (ru_RU) - [@Fabel](https://github.com/Fabel)
 
 ## Core Instructions
 
