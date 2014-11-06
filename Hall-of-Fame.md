@@ -17,5 +17,7 @@ This is just a page listing all the people who helped creating OS.js
   * A huge thanks for all the bug-reports and kind words
 * *People of Reddit*
   * You're awesome!
-* *Freedesktop* for making a free and open-source sound theme
-* *Gnome/GTK* for the Sound and Icon themes
+* *Freedesktop*
+  * Provider of default Sound theme
+* *Gnome/GTK*
+  * Provider of default Icon theme
