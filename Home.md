@@ -24,7 +24,7 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 * [Package Repositories](https://github.com/andersevenrud/OS.js-v2/wiki/Package-Repositories)
 * [API Overview](https://github.com/andersevenrud/OS.js-v2/wiki/API)
 
-# Tutorials
+## Tutorials
 * [Create your own Application](https://github.com/andersevenrud/OS.js-v2/wiki/Tutorial:-Create-your-own-Application)
 * [Create your own Handler](https://github.com/andersevenrud/OS.js-v2/wiki/Tutorial:-Create-your-own-Handler)
 * [Create your own Panel Item](https://github.com/andersevenrud/OS.js-v2/wiki/Tutorial:-Create-your-own-Panel-Item)
