@@ -1,5 +1,12 @@
 I'm currently looking for testers to find bugs, errors and give suggestions on how to improve OS.js.
 
+
+## Testers
+
+:(
+
+## Instructions
+
 There is no official testing procedure as of now, but this is how I normally do my testing:
 
 * Set up a fresh instance
