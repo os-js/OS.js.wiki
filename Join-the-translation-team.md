@@ -28,4 +28,5 @@ You can reach me at: andersevenrud@gmail.com
 
 * Locate the translations in top of the files for `src/packages/<repo>/<app>/main.js`
   * Add a new tuple and copy the `en_EN`
+* Developers: *Nothing needs to be done if using dist-dev*
 * Production: Just run `make packages`
