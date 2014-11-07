@@ -3,7 +3,7 @@ Contact me if you have any applications or repositories you would like to share 
 
 ```
 
-# Clone respository
+# Clone respository (this will just do a 'git-clone' and 'obt repository add')
 ./obt repository clone http://foo/bar
 
 # Add existing
