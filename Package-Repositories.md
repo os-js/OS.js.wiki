@@ -1,5 +1,22 @@
 Contact me if you have any applications or repositories you would like to share and I will add it to the list
 
+
+```
+
+# Clone respository
+./obt repository clone http://foo/bar
+
+# Add existing
+./obt repositiry add foobar
+
+# Remove
+./obt repository remove foobar
+
+# Remove and delete files
+./obt repository delete foobar
+
+```
+
 # Extras
 
 Official "Extras"
