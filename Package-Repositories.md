@@ -17,6 +17,10 @@ Contact me if you have any applications or repositories you would like to share 
 
 ```
 
+Remember to run this when done:
+
+`make packages manifest`
+
 # Extras
 
 Official "Extras"
