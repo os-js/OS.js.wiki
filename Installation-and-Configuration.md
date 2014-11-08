@@ -88,10 +88,7 @@ broadwayd --address 0.0.0.0 :5
 BROADWAY_DISPLAY=:5 GDK_BACKEND=broadway UBUNTU_MENUPROXY= LIBOVERLAY_SCROLLBAR=0 gtk3-demo
 ```
 
-And in the browser console:
-```
-OSjs.Core.Broadway.init()
-```
+Then just start the `Broadway Client` application in frontend
 
 # Dropbox
 
