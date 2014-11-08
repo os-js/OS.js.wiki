@@ -66,3 +66,31 @@ You're only required to run `make manifest` to create a package manifest.
 **Caching is disabled in this build**
 
 You only need to run `make config` every time you change settings in `build.json`
+
+# Broadway
+
+With *Broadway* you can run native GTK+ 3.x Linux applications in OS.js via WebSockets. 
+
+This is not yet ready for production: #29
+
+## Installation
+
+- Add repository
+  - `./obt repository clone https://github.com/andersevenrud/OS.js-v2-expermiments`
+  - In `src/packages/experiments/Broadway/package.json` make sure enabled is set and correct server settting
+- Developers:
+  - `./obt dist-dev-index`
+  - `make config manifest`
+- Production:
+  - `make config core packages manifest`
+
+The only way to start it up is to do this on the server:
+```
+broadwayd --address 0.0.0.0 :5
+BROADWAY_DISPLAY=:5 GDK_BACKEND=broadway UBUNTU_MENUPROXY= LIBOVERLAY_SCROLLBAR=0 gtk3-demo
+```
+
+And in the browser console:
+```
+OSjs.Core.Broadway.init()
+```
