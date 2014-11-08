@@ -75,11 +75,9 @@ This is not yet ready for production: [Github issue](https://github.com/andersev
 
 - Add repository
   - `./obt repository clone https://github.com/andersevenrud/OS.js-v2-expermiments`
-  - In `src/packages/experiments/Broadway/package.json` make sure enabled is set and correct server settting
-- Developers:
-  - `./obt dist-dev-index`
-  - `make config manifest`
-- Production:
+- Developers (dist-dev):
+  - `make config manifest dist-dev-index`
+- Production (dist):
   - `make config core packages manifest`
 
 The only way to start it up is to do this on the server:
@@ -103,8 +101,7 @@ Dropbox support requires you to install an external repository:
   - In `src/packages/experiments/DropboxVFS/package.json`
     - Make sure `enabled` is *true*
     - Make sure `clientKey` is set
-- Developers:
-  - `./obt dist-dev-index`
-  - `make config manifest`
-- Production:
+- Developers (dist-dev):
+  - `make config manifest dist-dev-index`
+- Production (dist):
   - `make config core packages manifest`
