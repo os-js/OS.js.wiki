@@ -81,7 +81,7 @@ This is not yet ready for production: [Github issue](https://github.com/andersev
   - `make config core packages manifest`
 
 
-On the server run this: `Broadway/vendor/broadway-server.sh`
+On the server run this: `Broadway/vendor/broadway-server.sh` (make sure you have set permission via `xhost +<host>`. Run `xhost +` to allow all connections)
 
 Then just start the `Broadway Client` application in frontend
 
