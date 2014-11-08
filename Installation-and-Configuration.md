@@ -71,7 +71,7 @@ You only need to run `make config` every time you change settings in `build.json
 
 With *Broadway* you can run native GTK+ 3.x Linux applications in OS.js via WebSockets. 
 
-This is not yet ready for production: #29
+This is not yet ready for production: [Github issue](https://github.com/andersevenrud/OS.js-v2/issues/29)
 
 ## Installation
 
