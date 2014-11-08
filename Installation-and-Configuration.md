@@ -26,7 +26,7 @@ You can use the built-in tools to add and remove custom packages
 
 # Or if you want to add a custom folder of packages
 cp /path/to/packages src/packages/my-repo-name
-./obt add my-repo-name
+./obt repositry add my-repo-name
 
 # Then remove with
 ./obt repository remove foobar
