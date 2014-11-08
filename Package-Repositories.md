@@ -1,26 +1,6 @@
 Contact me if you have any applications or repositories you would like to share and I will add it to the list
 
-
-```
-
-# Clone respository (this will just do a 'git-clone' and 'obt repository add')
-./obt repository clone http://foo/bar
-
-# Add existing
-./obt repositiry add foobar
-
-# Remove
-./obt repository remove foobar
-
-# Remove and delete files
-./obt repository delete foobar
-
-```
-
-Remember to run this when done:
-
-`make packages manifest`
-
+For instructions on how to set up repositories: [See this article](https://github.com/andersevenrud/OS.js-v2/wiki/Installation-and-Configuration#packages)
 # Extras
 
 Official "Extras"
