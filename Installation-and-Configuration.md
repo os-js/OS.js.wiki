@@ -76,7 +76,7 @@ This is not yet ready for production: [Github issue](https://github.com/andersev
 - Add repository
   - `./obt repository clone https://github.com/andersevenrud/OS.js-v2-expermiments`
 - Developers (dist-dev):
-  - `make config manifest dist-dev-index`
+  - `make config manifest`
 - Production (dist):
   - `make config core packages manifest`
 
@@ -99,6 +99,6 @@ Dropbox support requires you to install an external repository:
     - Make sure `enabled` is *true*
     - Make sure `clientKey` is set
 - Developers (dist-dev):
-  - `make config manifest dist-dev-index`
+  - `make config manifest`
 - Production (dist):
   - `make config core packages manifest`
