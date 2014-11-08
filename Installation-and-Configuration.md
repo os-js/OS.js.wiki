@@ -92,3 +92,18 @@ And in the browser console:
 ```
 OSjs.Core.Broadway.init()
 ```
+
+# Dropbox
+
+Dropbox support requires you to install an external repository:
+
+- Add repository
+  - `./obt repository clone https://github.com/andersevenrud/OS.js-v2-expermiments`
+  - In `src/packages/experiments/DropboxVFS/package.json`
+    - Make sure `enabled` is *true*
+    - Make sure `clientKey` is set
+- Developers:
+  - `./obt dist-dev-index`
+  - `make config manifest`
+- Production:
+  - `make config core packages manifest`
