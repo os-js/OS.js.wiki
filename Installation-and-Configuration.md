@@ -80,11 +80,8 @@ This is not yet ready for production: [Github issue](https://github.com/andersev
 - Production (dist):
   - `make config core packages manifest`
 
-The only way to start it up is to do this on the server:
-```
-broadwayd --address 0.0.0.0 :5
-BROADWAY_DISPLAY=:5 GDK_BACKEND=broadway UBUNTU_MENUPROXY= LIBOVERLAY_SCROLLBAR=0 gtk3-demo
-```
+
+On the server run this: `Broadway/vendor/broadway-server.sh`
 
 Then just start the `Broadway Client` application in frontend
 
