@@ -22,17 +22,17 @@ You can use the built-in tools to add and remove custom packages
 
 ```
 # Clone and add to list
-./src/tools/ojbt repositry clone foobar https://github.com/username/package-repository
+./obt repositry clone foobar https://github.com/username/package-repository
 
 # Or if you want to add a custom folder of packages
 cp /path/to/packages src/packages/my-repo-name
-./src/tools/ojbt add my-repo-name
+./obt add my-repo-name
 
 # Then remove with
-./src/tools/ojbt repository remove foobar
+./obt repository remove foobar
 
 # Or delete entirely with
-./src/tools/ojbt repository delete foobar
+./obt repository delete foobar
 
 ```
 
