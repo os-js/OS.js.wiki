@@ -38,9 +38,7 @@ cp /path/to/packages src/packages/my-repo-name
 
 Remember to update manifest with `make manifest`. And if you are planning on deploying or creating a dist build: `make packages`
 
-### Repositories
-* https://github.com/andersevenrud/OS.js-v2-extras
-* https://github.com/andersevenrud/OS.js-v2-expermiments
+Full list of packages can be found on [this Wiki article](https://github.com/andersevenrud/OS.js-v2/wiki/Package-Repositories)
 
 
 # Building and Distributions
