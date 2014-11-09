@@ -65,6 +65,26 @@ You're only required to run `make manifest` to create a package manifest.
 
 You only need to run `make config` every time you change settings in `build.json`
 
+# Dropbox
+
+**Requires HTTPS**
+
+Dropbox support requires you to install an external repository:
+
+- Set correct settings in `src/build.json`
+  - Enable and set ClientKey
+  - Add `{"type": "javascript", "src": "/vendor/dropbox.js"}` to Preloads
+- Set up [dropboxjs](https://github.com/dropbox/dropbox-js) into `vendor/`
+- Then make correct symlinks
+  - `ln -sf vendor/dropbox-js/lib/dropbox.js dist/vendor/dropbox.js`
+  - `ln -sf vendor/dropbox-js/lib/dropbox.min.map dist/vendor/dropbox.min.map`
+  - `ln -sf vendor/dropbox-js/lib/dropbox.js dist-dev/vendor/dropbox.js`
+  - `ln -sf vendor/dropbox-js/lib/dropbox.min.map dist-dev/vendor/dropbox.min.map`
+- Run `make config`
+
+
+
+
 # Broadway
 
 With *Broadway* you can run native GTK+ 3.x Linux applications in OS.js via WebSockets. 
@@ -84,20 +104,3 @@ This is not yet ready for production: [Github issue](https://github.com/andersev
 On the server run this: `Broadway/vendor/broadway-server.sh` (make sure you have set permission via `xhost +<host>`. Run `xhost +` to allow all connections)
 
 Then just start the `Broadway Client` application in frontend
-
-# Dropbox
-
-**Requires HTTPS**
-
-Dropbox support requires you to install an external repository:
-
-- Set correct settings in `src/build.json`
-  - Enable and set ClientKey
-  - Add `{"type": "javascript", "src": "/vendor/dropbox.js"}` to Preloads
-- Set up [dropboxjs](https://github.com/dropbox/dropbox-js) into `vendor/`
-- Then make correct symlinks
-  - `ln -sf vendor/dropbox-js/lib/dropbox.js dist/vendor/dropbox.js`
-  - `ln -sf vendor/dropbox-js/lib/dropbox.min.map dist/vendor/dropbox.min.map`
-  - `ln -sf vendor/dropbox-js/lib/dropbox.js dist-dev/vendor/dropbox.js`
-  - `ln -sf vendor/dropbox-js/lib/dropbox.min.map dist-dev/vendor/dropbox.min.map`
-- Run `make config`
