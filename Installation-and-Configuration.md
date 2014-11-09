@@ -85,10 +85,6 @@ On the server run this: `Broadway/vendor/broadway-server.sh` (make sure you have
 
 Then just start the `Broadway Client` application in frontend
 
-## Preview
-
-I have a [video demonstration](https://www.youtube.com/watch?v=Hd73b-Twf4I) on YouTube
-
 # Dropbox
 
 Dropbox support requires you to install an external repository:
