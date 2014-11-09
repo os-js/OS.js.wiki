@@ -87,6 +87,8 @@ Then just start the `Broadway Client` application in frontend
 
 # Dropbox
 
+**Requires HTTPS**
+
 Dropbox support requires you to install an external repository:
 
 - Add repository
