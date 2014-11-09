@@ -91,12 +91,13 @@ Then just start the `Broadway Client` application in frontend
 
 Dropbox support requires you to install an external repository:
 
-- Add repository
-  - `./obt repository clone https://github.com/andersevenrud/OS.js-v2-expermiments`
-  - In `src/packages/experiments/DropboxVFS/package.json`
-    - Make sure `enabled` is *true*
-    - Make sure `clientKey` is set
-- Developers (dist-dev):
-  - `make config manifest`
-- Production (dist):
-  - `make config core packages manifest`
+- Set correct settings in `src/build.json`
+  - Enable and set ClientKey
+  - Add `{"type": "javascript", "src": "/vendor/dropbox.js"}` to Preloads
+- Set up [dropboxjs](https://github.com/dropbox/dropbox-js) into `vendor/`
+- Then make correct symlinks
+  - `ln -sf vendor/dropbox-js/lib/dropbox.js dist/vendor/dropbox.js`
+  - `ln -sf vendor/dropbox-js/lib/dropbox.min.map dist/vendor/dropbox.min.map`
+  - `ln -sf vendor/dropbox-js/lib/dropbox.js dist-dev/vendor/dropbox.js`
+  - `ln -sf vendor/dropbox-js/lib/dropbox.min.map dist-dev/vendor/dropbox.min.map`
+- Run `make config`
