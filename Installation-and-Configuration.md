@@ -61,6 +61,8 @@ This is the developer dist. You should use this while making and testing changes
 
 You're only required to run `make manifest` to create a package manifest.
 
+If you're adding new source files to `build.json` make sure to run `make dist-dev-index` to update `index.html` with correct includes.
+
 **Caching is disabled in this build**
 
 You only need to run `make config` every time you change settings in `build.json`
