@@ -144,8 +144,10 @@ mergeObject(obj1, obj2) => Object
 mouseButton(event) => String
 replaceFileExtension(filename, replaceWith) => String
 replaceFilename(path, replaceWith) => String
-urlsafe_b64encode(str) => String
-urlsafe_b64decode(str) => String
+btoaUrlsafe(str) => String
+atobUrlsafe(str) => String
+btoaUtf(str) => String
+atobUtf(str) => String
 ```
 
 # API
