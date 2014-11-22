@@ -8,7 +8,7 @@ This is just a page listing all the people who helped creating OS.js
 # Translators
 
 ### German (de_DE)
-Daniel Lang
+[Daniel Lang](https://github.com/danielang)
 
 ### French (fr_FR)
 [Emersion](https://github.com/emersion)
