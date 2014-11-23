@@ -16,6 +16,8 @@ The list of people who has joined the team and maintain locales
 See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fame) to see the full list of contributors
 ## Core Instructions
 
+**Make sure you have the latest sources**
+
 * Copy `src/javascript/locales/en_EN.js` to `src/javascript/locales/my_LOCALE.js`
 * In the copied file make sure to replace `en_EN` with your locale
 * In `src/build.json`
@@ -29,6 +31,8 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 ## Application Instructions
 
 *Not all applications have completed native translations yet*
+
+**Make sure you have the latest sources**
 
 You can use `File Manager` as an example.
 
