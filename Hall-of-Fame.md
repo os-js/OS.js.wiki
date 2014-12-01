@@ -20,8 +20,6 @@ This is just a page listing all the people who helped creating OS.js
 # Misc
 * *Patrick James Quinn*
   * Thank you for the support
-* *Daniel Lang*
-  * A huge thanks for all the bug-reports and kind words
 * *People of Reddit*
   * You're awesome!
 * *Freedesktop*
