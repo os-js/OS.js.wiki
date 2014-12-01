@@ -4,6 +4,7 @@ This is just a page listing all the people who helped creating OS.js
 
 # Testers
 
+* [Daniel Lang](https://github.com/danielang)
 
 # Translators
 
