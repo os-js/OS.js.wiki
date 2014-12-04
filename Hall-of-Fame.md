@@ -2,6 +2,8 @@ This is just a page listing all the people who helped creating OS.js
 
 # Coders
 
+* [Daniel Lang](https://github.com/danielang)
+
 # Testers
 
 * [Daniel Lang](https://github.com/danielang)
