@@ -120,9 +120,7 @@ $position(element, parentElement)
 $removeClass(element, string)
 $safeName(string)
 $selectRange(element, start, stop)
-Ajax(url, onSucces, onError, opts)
-AjaxDownload(url, onSuccess, onError)
-AjaxUpload(File, size, dest, callbacks)
+ajax(options)
 convertToRGB(hex) => Object
 convertToHEX(r, g, b) => String
 Preload(list, callback, callbackProgress)
@@ -140,6 +138,7 @@ inArray(array, value) => boolean
 isFormElement(element, types) => boolean
 isIE() => boolean
 isInputElement() -- alias of isFormElement()
+invertHEX(hex) => String
 mergeObject(obj1, obj2) => Object
 mouseButton(event) => String
 replaceFileExtension(filename, replaceWith) => String
@@ -256,11 +255,13 @@ Public       /                   OS.js Public Storage
 User         home:///            OS.js User Storage
 OS.js        osjs:///            OS.js Dist (Read-only)
 GoogleDrive  google-drive:///    Google Drive Storage
+OneDrive     onedrive:///        Microsoft OneDrive (SkyDrive)
 ```
 
 ```
-[Class] File(path, mime)
-[Class] File(parameters)
+[Class] File(path, mime) - OS.js File Metadata
+[Class] File(parameters) - OS.js File Metadata
+[class] FileDataURL(string) - Base64 encoded DataURL wrapper
 
 getModules(cb) - Returns a list for VFS modules
 getModuleFromPath()
@@ -269,6 +270,11 @@ isInternalModule()
 internalCall()
 filterScandir()
 
+abToBinaryString() -- Convert ArrayBuffer to binarystring
+abToDataSource() -- Convert ArrayBuffer to datasource
+abToText() -- Convert ArrayBuffer to plaintext
+dataSourceToAb() -- Convert datasource to ArrayBuffer
+textToAb() -- Convert plaintext to ArrayBuffer
 
 scandir(dir, cb, options) - Return a list of directory contents
 write(file, contents, cb, options) - Write to a file
@@ -281,5 +287,9 @@ exists(file, cb) - Check if file exists
 fileinfo(file, cb) - Get file information
 download(file, cb) - Downloads file
 upload(args, cb, options) - Uploads file
+trash(item, cb) - Trash a file
+untrash(item, cb) - Untrash a file
+emptyTrash(cb) - Empty the trash
+readRemote(options, cb) - Read file via CORS
 
 ```
