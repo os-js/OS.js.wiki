@@ -170,6 +170,7 @@ getWindowSpace() => object
 getAnimDuration() => integer
 getIcon(name, app) => string
 call(method, args, cbSucess, cbError)
+curl(options)
 error(title, message, error, exception, bugreport)
 open(path, args)
 launch(name, args, onFinished, onError, onConstructed)
