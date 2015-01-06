@@ -15,9 +15,16 @@ This documentation is not finished yet, but should contain all methods. You can 
     * *IndexedDB*
     * *DefaultApplication*
     * *DefaultApplicationWindow*
+    * *WindowsLiveAPI*
   * *Locales*
   * Utils
   * VFS
+    * *Public*
+    * *OSjs*
+    * *User*
+    * *Dropbox*
+    * *GoogleDrive*
+    * *OneDrive*
 
 # Core
 
