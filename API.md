@@ -8,6 +8,17 @@ This documentation is not finished yet, but should contain all methods. You can 
     * Application
     * Window
   * Dialogs
+    * *Alert*
+    * *ApplicationChooser*
+    * *Color*
+    * *Confirm*
+    * *ErrorMessage*
+    * *File*
+    * *FileInfo*
+    * *FileProgress*
+    * *FileUpload*
+    * *Font*
+    * *Input*
   * GUI
   * *Handlers*
   * Helpers
