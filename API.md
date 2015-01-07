@@ -1,3 +1,5 @@
+**THIS IS OUTDATED AS OF JAN 7. HELPER FUNCTIONS IS ALL IN API NAMESPACE NOW**
+
 This documentation is not finished yet, but should contain all methods. You can use your browser inspector to browse namespaces by simply typing `OSjs` into the JavaScript console.
 
 * OSjs
