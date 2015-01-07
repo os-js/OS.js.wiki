@@ -1,8 +1,9 @@
 This is just a page listing all the people who helped creating OS.js
 
-# Testers and Coders
+# Testers, Coders and helpers
 
 * [Daniel Lang](https://github.com/danielang)
+* @RyanRiffle
 
 # Translators
 
