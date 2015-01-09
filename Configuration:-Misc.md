@@ -2,9 +2,7 @@ Some information on configuring stuff that does not need its own article
 
 ## Custom build.json file
 
-Just edit `src/build.json` to modify settings (both backend and frontend). Or better yet, copy it to `src/build.custom.json` to avoid git conflicts (if you are a developer).
-
-Run `make config` when done to generate files.
+Copy `src/build.json => src/build.custom.json`
 
 ## Google API
 
