@@ -15,6 +15,8 @@ This is just a page listing all the people who helped creating OS.js
 | Norwegian (no_NO) | [Anders Evenrud](https://github.com/andersevenrud) |
 
 # Misc
+* Leo
+  * For making a logo and homepage design <3
 * *Patrick James Quinn*
   * Thank you for the support
 * *People of Reddit*
