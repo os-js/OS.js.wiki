@@ -22,7 +22,7 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 
 * [Installation and Configuration](https://github.com/andersevenrud/OS.js-v2/wiki/Installation-and-Configuration)
 * [Package Repositories](https://github.com/andersevenrud/OS.js-v2/wiki/Package-Repositories)
-* [Documentation](http://andersevenrud.github.io/OS.js-v2/doc/client/)
+* [Documentation](http://andersevenrud.github.io/OS.js-v2/doc/)
 
 ### Tutorials
 * [Create your own Application](https://github.com/andersevenrud/OS.js-v2/wiki/Tutorial:-Create-your-own-Application)
