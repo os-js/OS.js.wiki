@@ -5,6 +5,7 @@ For instructions on how to set up repositories: [See this article](https://githu
 
 Official "Extras"
 
+* PDF.js (PDF Reader)
 * Chat (XMPP)
 * CodeMirror IDE
 * RTC Group Video Conference
