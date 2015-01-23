@@ -20,9 +20,9 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 
 ## Getting Started
 
-* [Installation and Configuration](https://github.com/andersevenrud/OS.js-v2/wiki/Installation-and-Configuration)
-* [Package Repositories](https://github.com/andersevenrud/OS.js-v2/wiki/Package-Repositories)
 * [Documentation, Manuals and Tutorials](http://andersevenrud.github.io/OS.js-v2/doc/)
+* [Package Repositories](https://github.com/andersevenrud/OS.js-v2/wiki/Package-Repositories)
+
 
 ## Links
 * [Homepage](http://andersevenrud.github.io/OS.js-v2/)
