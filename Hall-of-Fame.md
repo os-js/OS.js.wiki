@@ -12,7 +12,9 @@ This is just a page listing all the people who helped creating OS.js
 | German (de_DE)    | [Daniel Lang](https://github.com/danielang)        |
 | French (fr_FR)    | [Emersion](https://github.com/emersion)            |
 | Russian (ru_RU)   | [Fedor Tarasov](https://github.com/Fabel)          |
+| Russian (ru_RU)   | [vlad008](https://github.com/vlad008)              |
 | Norwegian (no_NO) | [Anders Evenrud](https://github.com/andersevenrud) |
+| Chinese (zh_CN)   | [zqqq](https://github.com/zqqq                     |
 
 # Misc
 * Leo
