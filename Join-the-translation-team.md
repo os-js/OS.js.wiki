@@ -20,8 +20,9 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 
 * Copy `src/javascript/locales/en_EN.js` to `src/javascript/locales/my_LOCALE.js`
 * In the copied file make sure to replace `en_EN` with your locale
-* In `src/build.json`
+* In `src/conf/111-languages.json`
   * Add the new language to `Languages` tuple
+* In `src/conf/200-compile.json`
   * Add the file to `javascript => files` array.
 * Run `make config` to update config files
 * Developers: Run `./obt dist-dev-index` to update the index file (so it is loaded)
@@ -36,7 +37,7 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 
 You can use `File Manager` as an example.
 
-* Locate the translations in top of the files for `src/packages/<repo>/<app>/main.js`
+* Locate the translations in top of the files for `src/packages/<repo>/<app>/locale.js`
   * Add a new tuple and copy the `en_EN`
 * Add new translation entries to `src/pacakages/<repo>/<app>/package.json`
   * Add a new tuple and copy the `en_EN`
