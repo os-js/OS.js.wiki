@@ -15,6 +15,7 @@ This is just a page listing all the people who helped creating OS.js
 |                   | [vlad008](https://github.com/vlad008)              |
 | Norwegian (no_NO) | [Anders Evenrud](https://github.com/andersevenrud) |
 | Chinese (zh_CN)   | [zqqq](https://github.com/zqqq)                    |
+| Dutch (nl_NL)     | Imre Biacsics	                                 |
 
 # Misc
 * Leo
