@@ -6,12 +6,9 @@ You can reach me at: andersevenrud@gmail.com
 
 ## Maintainers
 
-The list of people who has joined the team and maintain locales
+List of translators is maintaned here: Core Translations #14
 
-* Norwegian (no_NO) - [@andersevenrud](https://github.com/andersevenrud)
-* German (de_DE) - Daniel Lang
-* French (fr_FR) - [@Emersion](https://github.com/emersion)
-* Russian (ru_RU) - [Fedor Tarasov](https://github.com/Fabel)
+The list of people who has joined the team and maintain locales
 
 See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fame) to see the full list of contributors
 ## Core Instructions
