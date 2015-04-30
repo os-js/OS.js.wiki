@@ -25,3 +25,10 @@ Applications under development and experiments
 
 
 https://github.com/andersevenrud/OS.js-v2-expermiments
+
+# Submissions
+
+* Google Maps
+* Calendar
+
+https://github.com/andersevenrud/OS.js-v2-Submissions
