@@ -1,6 +1,6 @@
 Contact me if you have any applications or repositories you would like to share and I will add it to the list
 
-For instructions on how to set up repositories: [See this article](https://github.com/andersevenrud/OS.js-v2/wiki/Installation-and-Configuration#packages)
+
 # Extras
 
 Official "Extras"
