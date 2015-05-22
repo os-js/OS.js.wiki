@@ -2,18 +2,12 @@
 
 OS.js is a desktop implementation for your browser with a fully-fledged window manager, Application APIs, GUI toolkits and filesystem abstraction.
 
-Works in any modern browser and can be deployed on any server using Node or PHP (Windows requries cygwin).
-
-You can read more on [the official homepage](http://andersevenrud.github.io/OS.js-v2/)
-
-Current version: [Alpha](https://github.com/andersevenrud/OS.js-v2/wiki/Current-Version)
-
 ## Contribute
 
 * [Join the testing team](https://github.com/andersevenrud/OS.js-v2/wiki/Join-the-testing-team)
 * [Join the translation team](https://github.com/andersevenrud/OS.js-v2/wiki/Join-the-translation-team)
 * [Submit bug or request feautes](https://github.com/andersevenrud/OS.js-v2/issues)
-* [Submit your application](https://github.com/andersevenrud/OS.js-v2/issues/81)
+* [Questions, submissions, discussions and suggestions](https://github.com/andersevenrud/OS.js-v2/issues/49)
 
 
 Github pull requests are also much appreciated :)
