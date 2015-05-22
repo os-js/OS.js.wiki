@@ -1,4 +1,4 @@
-This is just a page listing all the people who helped creating OS.js
+This is a page dedicated to those who helped creating, testing and improving OS.js.
 
 # Testers, Coders and helpers
 
