@@ -17,7 +17,7 @@ This is just a page listing all the people who helped creating OS.js
 | Chinese (zh_CN)   | [zqqq](https://github.com/zqqq)                    |
 | Dutch (nl_NL)     | Imre Biacsics	                                 |
 | Polish (pl_PL)    | [michal4132](https://github.com/michal4132)        |
-
+| Vientamese (vi_VN)| [khoaakt](https://github.com/khoaakt)              |
 
 # Misc
 * Leo
