@@ -7,17 +7,17 @@ This is a page dedicated to those who helped creating, testing and improving OS.
 
 # Translators
 
-| Language          | Translator                                         |
-| ----------------- | -------------------------------------------------- |
-| German (de_DE)    | [Daniel Lang](https://github.com/danielang)        |
-| French (fr_FR)    | [Emersion](https://github.com/emersion)            |
-| Russian (ru_RU)   | [Fedor Tarasov](https://github.com/Fabel)          |
-|                   | [vlad008](https://github.com/vlad008)              |
-| Norwegian (no_NO) | [Anders Evenrud](https://github.com/andersevenrud) |
-| Chinese (zh_CN)   | [zqqq](https://github.com/zqqq)                    |
-| Dutch (nl_NL)     | Imre Biacsics	                                 |
-| Polish (pl_PL)    | [michal4132](https://github.com/michal4132)        |
-| Vientamese (vi_VN)| [khoaakt](https://github.com/khoaakt)              |
+| Language          | Translator                                         | About Translator |
+| ----------------- | -------------------------------------------------- | ---------------- |
+| German (de_DE)    | [Daniel Lang](https://github.com/danielang)        |                  |
+| French (fr_FR)    | [Emersion](https://github.com/emersion)            |                  |
+| Russian (ru_RU)   | [Fedor Tarasov](https://github.com/Fabel)          |                  |
+|                   | [vlad008](https://github.com/vlad008)              |                  |
+| Norwegian (no_NO) | [Anders Evenrud](https://github.com/andersevenrud) |                  |
+| Chinese (zh_CN)   | [zqqq](https://github.com/zqqq)                    |                  |
+| Dutch (nl_NL)     | Imre Biacsics	                                 |                  |
+| Polish (pl_PL)    | [michal4132](https://github.com/michal4132)        |                  |
+| Vientamese (vi_VN)| [khoaakt](https://github.com/khoaakt)              |                  |
 
 # Misc
 * Leo
