@@ -2,6 +2,8 @@ This is a page dedicated to those who helped creating, testing and improving OS.
 
 # Coders
 
+https://github.com/andersevenrud/OS.js-v2/graphs/contributors
+
 # Testers and helpers
 
 * [Daniel Lang](https://github.com/danielang)
