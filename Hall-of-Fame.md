@@ -1,6 +1,8 @@
 This is a page dedicated to those who helped creating, testing and improving OS.js.
 
-# Testers, Coders and helpers
+# Coders
+
+# Testers and helpers
 
 * [Daniel Lang](https://github.com/danielang)
 * [Ryan Riffle](https://github.com/RyanRiffle)
