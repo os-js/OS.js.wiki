@@ -6,7 +6,7 @@ You can reach me at: andersevenrud@gmail.com
 
 ## Maintainers
 
-List of translators is maintaned here: [Translations #14](https://github.com/andersevenrud/OS.js-v2/issues/14)
+List of translators is maintaned here: [Translations #18](https://github.com/andersevenrud/OS.js-v2/issues/18)
 
 The list of people who has joined the team and maintain locales
 
