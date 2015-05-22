@@ -41,3 +41,31 @@ You can use `File Manager` as an example.
 * Developers: *Nothing needs to be done if using dist-dev*
 * Production: Just run `grunt packages`
 * Test changes and Commit :)
+
+
+File list:
+
+```
+# Simply fill out the objects in top of file
+src/packages/default/CoreWM/locales.js
+src/packages/default/Draw/locales.js
+src/packages/default/FileManager/locales.js
+src/packages/default/MusicPlayer/locales.js
+src/packages/default/Writer/locales.js
+src/packages/default/Settings/locales.js
+
+# Simply add new entries (see 'About/package.json' for example)
+src/packages/default/About/package.json
+src/packages/default/BugReport/package.json
+src/packages/default/Calculator/package.json
+src/packages/default/CoreWM/package.json
+src/packages/default/Draw/package.json
+src/packages/default/FileManager/package.json
+src/packages/default/FirefoxMarketplace/package.json
+src/packages/default/MusicPlayer/package.json
+src/packages/default/Preview/package.json
+src/packages/default/ProcessViewer/package.json
+src/packages/default/Textpad/package.json
+src/packages/default/Writer/package.json
+src/packages/default/Settings/package.json
+```
