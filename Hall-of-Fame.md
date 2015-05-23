@@ -22,7 +22,7 @@ https://github.com/andersevenrud/OS.js-v2/graphs/contributors
 | Chinese (zh_CN)   | [zqqq](https://github.com/zqqq)                    |                  |
 | Dutch (nl_NL)     | Imre Biacsics	                                 |                  |
 | Polish (pl_PL)    | [michal4132](https://github.com/michal4132)        |                  |
-| Vientamese (vi_VN)| [khoaakt](https://github.com/khoaakt)              |                  |
+| Vientamese (vi_VN)| [Nguyễn Anh Khoa](https://github.com/khoaakt)      |                  |
 
 # Misc
 * Leo
