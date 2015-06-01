@@ -4,7 +4,7 @@ Basic troubleshooting guide. OS.js runs without much interaction with a backend 
 
 _Symptoms include transparent windows and panel elements or missing colors_
 
-Did you install *lessc* ? If not, do that and run `make themes`
+Did you install *lessc* ? If not, do that and run `grunt themes`
 
 ## Errors on Startup
 Probably something wrong with your configuration if the Window Manager will not load.
