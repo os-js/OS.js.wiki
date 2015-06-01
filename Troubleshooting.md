@@ -6,15 +6,13 @@ _Symptoms include transparent windows and panel elements or missing colors_
 
 Did you install *lessc* ? If not, do that and run `make themes`
 
+## Errors on Startup
+Probably something wrong with your configuration if the Window Manager will not load.
+
+Anything else is probably a server configuration error.
+
 ## HTTP 500 errors
 There is something wrong with your web-server. See your error logs.
 
 ## Cannot use the File System
 Check your configured path permissions. It is very important that the web-server has write access!
-
-## No Applications in frontend?
-Make sure you have the `dist/packages.json` file and that it contains data.
-
-If not just run `make manifest`.
-
-**Make sure this file is served with the MIME type application/json or else parsing will fail and applications will not be loaded correctly. Use the debug tools in the browser to look up the response Content-Type or simply use curl: `curl -i -X HEAD http://osjsv2.0o.no/packages.json`**
