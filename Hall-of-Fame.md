@@ -29,8 +29,6 @@ https://github.com/andersevenrud/OS.js-v2/graphs/contributors
   * For making a logo and homepage design <3
 * *Patrick James Quinn*
   * Thank you for the support
-* *People of Reddit*
-  * You're awesome!
 * *Freedesktop*
   * Provider of default Sound theme
 * *Gnome/GTK*
