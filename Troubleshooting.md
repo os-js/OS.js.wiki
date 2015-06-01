@@ -1,4 +1,4 @@
-Basic troubleshooting guide. OS.js runs without much interaction with a backend -- so if you're experiencing errors in the frontend JavaScript code; submit a bug-report and it will be fixed in the next release.
+OS.js runs almost purely in your web-browser. If you get any errors while starting up the cause is most likely an error in configuration files and/or the web-server.
 
 ## Themes seems to be missing
 
