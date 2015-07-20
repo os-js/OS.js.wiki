@@ -22,7 +22,6 @@ https://github.com/andersevenrud/OS.js-v2-extras
 Applications under development and experiments
 
 * DrumSampler - Create your own beats
-* Mail - GMail Client
 * ThreeJS Example
 * OS.js GUI Test Application
 
