@@ -11,6 +11,8 @@ Official "Extras"
 * CodeMirror IDE
 * RTC Group Video Conference
 * Archiver
+* Google Mail
+* Google Contacts
 
 https://github.com/andersevenrud/OS.js-v2-extras
 
