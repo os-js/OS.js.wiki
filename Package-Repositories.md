@@ -2,9 +2,7 @@ Contact me if you have any applications or repositories you would like to share 
 
 **These are system installable packages, but you can download them one by one and zip them if you want. These will also go to the official app store**
 
-# Extras
-
-Official "Extras"
+# Official Extras
 
 * PDF.js (PDF Reader)
 * Chat (XMPP)
@@ -17,9 +15,7 @@ Official "Extras"
 https://github.com/andersevenrud/OS.js-v2-extras
 
 
-# Experimental
-
-Applications under development and experiments
+# Official Experimental
 
 * Broadway - GTK3/Broadway client
 * DrumSampler - Create your own beats
