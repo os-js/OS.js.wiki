@@ -21,10 +21,11 @@ https://github.com/andersevenrud/OS.js-v2-extras
 
 Applications under development and experiments
 
+* Broadway - GTK3/Broadway client
 * DrumSampler - Create your own beats
-* ThreeJS Example
-* OS.js GUI Test Application
-
+* Tetris (Game)
+* ThreeJS (Example)
+* Wolfenstein3D (Game)
 
 https://github.com/andersevenrud/OS.js-v2-expermiments
 
