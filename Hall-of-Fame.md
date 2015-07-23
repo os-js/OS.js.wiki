@@ -7,7 +7,7 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 * [Daniel Lang](https://github.com/danielang)
 * [Ryan Riffle](https://github.com/RyanRiffle)
 * [Mike Pratt](https://github.com/staticextasy)
-* [Khoa Nguyen Anh](https://github.com/khoaakt)
+* [Nguyễn Anh Khoa](https://github.com/khoaakt)
 
 # Translators
 
@@ -19,10 +19,9 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 |                   | [vlad008](https://github.com/vlad008)              |                  |
 | Norwegian (no_NO) | [Anders Evenrud](https://github.com/andersevenrud) |                  |
 | Chinese (zh_CN)   | [zqqq](https://github.com/zqqq)                    |                  |
-| Dutch (nl_NL)     | Imre Biacsics	                                     |                  |
+| Dutch (nl_NL)     | Imre Biacsics	                                 |                  |
 | Polish (pl_PL)    | [michal4132](https://github.com/michal4132)        |                  |
 | Vietnamese (vi_VN)| [Nguyễn Anh Khoa](https://github.com/khoaakt)      |                  |
-|                   | [Khoa Nguyen Anh](https://github.com/khoaakt)      |                  |
  
 # Misc
 * Leo
