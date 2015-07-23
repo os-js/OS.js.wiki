@@ -17,7 +17,6 @@ https://github.com/andersevenrud/OS.js-v2-extras
 
 # Official Experimental
 
-* Broadway - GTK3/Broadway client
 * DrumSampler - Create your own beats
 * Tetris (Game)
 * ThreeJS (Example)
