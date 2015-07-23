@@ -1,8 +1,6 @@
 This is a page dedicated to those who helped creating, testing and improving OS.js.
 
-# Coders
-
-https://github.com/andersevenrud/OS.js-v2/graphs/contributors
+Github provides a list of [code contributors](https://github.com/andersevenrud/OS.js-v2/graphs/contributors).
 
 # Testers and helpers
 
