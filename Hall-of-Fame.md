@@ -21,10 +21,11 @@ https://github.com/andersevenrud/OS.js-v2/graphs/contributors
 |                   | [vlad008](https://github.com/vlad008)              |                  |
 | Norwegian (no_NO) | [Anders Evenrud](https://github.com/andersevenrud) |                  |
 | Chinese (zh_CN)   | [zqqq](https://github.com/zqqq)                    |                  |
-| Dutch (nl_NL)     | Imre Biacsics	                                 |                  |
+| Dutch (nl_NL)     | Imre Biacsics	                                     |                  |
 | Polish (pl_PL)    | [michal4132](https://github.com/michal4132)        |                  |
 | Vietnamese (vi_VN)| [Nguyễn Anh Khoa](https://github.com/khoaakt)      |                  |
-
+|                   | [Khoa Nguyen Anh](https://github.com/khoaakt)      |                  |
+ 
 # Misc
 * Leo
   * For making a logo and homepage design <3
