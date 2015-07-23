@@ -9,6 +9,7 @@ https://github.com/andersevenrud/OS.js-v2/graphs/contributors
 * [Daniel Lang](https://github.com/danielang)
 * [Ryan Riffle](https://github.com/RyanRiffle)
 * [Mike Pratt](https://github.com/staticextasy)
+* [Khoa Nguyen Anh](https://github.com/khoaakt)
 
 # Translators
 
