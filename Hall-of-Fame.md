@@ -8,6 +8,7 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 * [Ryan Riffle](https://github.com/RyanRiffle)
 * [Mike Pratt](https://github.com/staticextasy)
 * [Nguyễn Anh Khoa](https://github.com/khoaakt)
+* [John Unland](https://github.com/junland)
 
 # Translators
 
