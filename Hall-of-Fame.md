@@ -23,6 +23,7 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | Dutch (nl_NL)     | Imre Biacsics	                                 |                  |
 | Polish (pl_PL)    | [michal4132](https://github.com/michal4132)        |                  |
 | Vietnamese (vi_VN)| [Nguyễn Anh Khoa](https://github.com/khoaakt)      |                  |
+| Spanish (es_ES)   | [Luis Sieira(https://github.com/sieira)            |                  |
  
 # Misc
 * Leo
