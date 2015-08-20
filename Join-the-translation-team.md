@@ -15,7 +15,7 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 
 **Make sure you have the latest sources**
 
-* Copy `src/javascript/locales/en_EN.js` to `src/javascript/locales/my_LOCALE.js`
+* Copy `src/client/javascript/locales/en_EN.js` to `src/client/javascript/locales/my_LOCALE.js`
 * In the copied file make sure to replace `en_EN` with your locale
 * In `src/conf/111-languages.json`
   * Add the new language to `Languages` tuple
