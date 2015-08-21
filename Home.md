@@ -16,12 +16,12 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 
 ## Getting Started
 
-* [Documentation, Manuals and Tutorials](http://andersevenrud.github.io/OS.js-v2/doc/)
+* [Documentation, Manuals and Tutorials](http://os.js.org/doc/)
 * [Package Repositories](https://github.com/andersevenrud/OS.js-v2/wiki/Package-Repositories)
 
 
 ## Links
-* [Homepage](http://andersevenrud.github.io/OS.js-v2/)
+* [Homepage](http://os.js.org)
 * [Demo Page](http://osjsv2.0o.no/)
 * [Author Homepage](http://andersevenrud.github.io/)
 * [Author Blog](http://anderse.wordpress.com)
