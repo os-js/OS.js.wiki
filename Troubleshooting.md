@@ -1,5 +1,8 @@
 OS.js runs almost purely in your web-browser. If you get any errors while starting up the cause is most likely an error in configuration files and/or the web-server.
 
+
+**Before troubleshooting, make sure OS.js has been built, with the command:** `grunt`
+
 ## Themes seems to be missing
 
 _Symptoms include transparent windows and panel elements or missing colors_
