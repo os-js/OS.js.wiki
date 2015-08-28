@@ -35,67 +35,72 @@ Look at the source code to get a better understanding of the code style:
 
 ```javascript
 
-/**
- * Functions
- */
-function doSomething(foo) {
-  function innerFunction() {
-    return 'bar';
+(function(NamespaceAlias) {
+  var SOME_CONSTANT = 666;
+
+  /**
+   * Functions
+   */
+  function doSomething(foo) {
+    function innerFunction() {
+      return 'bar';
+    }
+
+    var result = null;
+    if ( foo ) {
+      result = innerFunction();
+    }
+    return result;
   }
 
-  var result = null;
-  if ( foo ) {
-    result = innerFunction();
-  }
-  return result;
-}
+  /**
+   * Namespace definitions
+   */
 
-/**
- * Namespace definitions
- */
+  window.MyNamespace = window.MyNameSpace || {};
+  MyNameSpace.ChildSpace = MyNameSpace.ChildSpace || {};
 
-window.MyNamespace = window.MyNameSpace || {};
-MyNameSpace.ChildSpace = MyNameSpace.ChildSpace || {};
-
-function myPublicMethod() {
-}
-
-MyNameSpace.ChildSpace.publicMethod = myPublicMethod;
-
-/**
- * Classes
- */
-function MyClass() {
-}
-
-MyClass.staticMethod = function() {
-  return true;
-};
-
-MyClass.prototype.getData = function() {
-  function getBaz() { // Inner function
-    return 'cthulu';
+  function myPublicMethod() {
   }
 
-  return {
-    foo: 'bar',
-    baz: getBaz()
+  MyNameSpace.ChildSpace.publicMethod = myPublicMethod;
+
+  /**
+   * Classes
+   */
+  function MyClass() {
+  }
+
+  MyClass.staticMethod = function() {
+    return true;
   };
-};
 
-function MyChildClass() {
-  MyClass.apply(this, arguments);
-}
+  MyClass.prototype.getData = function() {
+    function getBaz() { // Inner function
+      return 'cthulu';
+    }
 
-MyChildClass.prototype = Object.create(MyClass.prototype);
-MyChildClass.constructor = MyClass;
+    return {
+      foo: 'bar',
+      baz: getBaz()
+    };
+  };
 
-MyChildClass.prototyoe.something = function(callback) {
-  function asyncFunction(cb) {
-    cb('Error message', {result: 'data'});
+  function MyChildClass() {
+    MyClass.apply(this, arguments);
   }
 
-  asyncFunction(callback);
-};
+  MyChildClass.prototype = Object.create(MyClass.prototype);
+  MyChildClass.constructor = MyClass;
+
+  MyChildClass.prototyoe.something = function(callback) {
+    function asyncFunction(cb) {
+      cb('Error message', {result: 'data'});
+    }
+
+    asyncFunction(callback);
+  };
+
+})(Include.Some.Namespace);
 
 ```
