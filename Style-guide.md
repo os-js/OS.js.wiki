@@ -86,6 +86,9 @@ Look at the source code to get a better understanding of the code style:
     };
   };
 
+  /**
+   * Child Classes
+   */
   function MyChildClass() {
     MyClass.apply(this, arguments);
   }
