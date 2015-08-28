@@ -2,9 +2,9 @@ This is a page dedicated to those who helped creating, testing and improving OS.
 
 Github provides a list of [code contributors](https://github.com/andersevenrud/OS.js-v2/graphs/contributors).
 
-# Coders
+# Developers
 
-* [Ryan Riffle](https://github.com/RyanRiffle)
+* [Ryan Riffle](https://github.com/RyanRiffle) :star:
 
 # Testers and helpers
 
