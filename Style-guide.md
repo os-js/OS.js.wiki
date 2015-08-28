@@ -1,4 +1,4 @@
-Look at the source code to get a better understanding of the code style:
+Look at the source code to get a better understanding of the code style.
 
 ## General
 
@@ -15,6 +15,7 @@ Look at the source code to get a better understanding of the code style:
 * Brackets are kept on the same line
 * Spaces in statement parentheses
 * Always use `===`
+* Don't use `var MyFunction = function() {}`
 
 ## CSS
 
