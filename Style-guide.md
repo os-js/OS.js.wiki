@@ -47,7 +47,7 @@ Look at the source code to get a better understanding of the code style:
     }
 
     var result = null;
-    if ( foo ) {
+    if ( typeof foo == 'undefined' ) {
       result = innerFunction();
     }
     return result;
