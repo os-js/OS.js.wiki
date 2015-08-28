@@ -14,6 +14,7 @@ Look at the source code to get a better understanding of the code style:
 * Filenames are always in lowercase. If camel-cased, separate with dash. Example: *SomeName* = *some-name*
 * Brackets are kept on the same line
 * Spaces in statement parentheses
+* Always use `===`
 
 ## CSS
 
@@ -47,7 +48,7 @@ Look at the source code to get a better understanding of the code style:
     }
 
     var result = null;
-    if ( typeof foo == 'undefined' ) {
+    if ( typeof foo !== 'undefined' ) {
       result = innerFunction();
     }
     return result;
