@@ -27,3 +27,5 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 * [Author Blog](http://anderse.wordpress.com)
 * [Google+ Page](https://plus.google.com/b/113399210633478618934/113399210633478618934)
 * [Facebook Page](https://www.facebook.com/pages/OSjs/226644300734574)
+* [OS.js on OpenHub](https://www.openhub.net/p/OS_js)
+* [Google Groups](https://groups.google.com/forum/#!forum/osjsplatform)
