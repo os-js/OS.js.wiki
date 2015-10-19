@@ -1,15 +1,10 @@
 This is a Wiki page dedicated to get OS.js running on the [Arduino Yun](http://www.arduino.org/products/boards/4-arduino-boards/arduino-yun).
 
-**THIS IS A WORK IN PROGRESS**
-
-*Current image is 2M -- but still looking into shrinking it even further!*
-
-https://github.com/andersevenrud/OS.js-v2/tree/arduino-build
-
+**THIS IS A WORK IN PROGRESS**: *Current image is 2M -- but still looking into shrinking it even further!*
 
 ## Build
 
-Do a fresh clone of OS.js using the branch **arduino-build** (outside of your development repo)
+Do a fresh clone of OS.js using the branch [arduino-build](https://github.com/andersevenrud/OS.js-v2/tree/arduino-build) (outside of your development repo)
 
 * Run `ln -sf src/templates/500-arduino.json src/conf/500-arduino.json`
 * Run `./bin/arduino-build.sh`
