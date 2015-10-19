@@ -5,6 +5,7 @@ This is a Wiki page dedicated to get OS.js running on the [Arduino Yun](http://w
 https://github.com/andersevenrud/OS.js-v2/tree/arduino-build
 
 * Do a fresh clone of OS.js using the branch **arduino-build**
+* Run `ln -sf src/templates/500-arduino.json src/conf/500-arduino.json`
 * Run `./bin/arduino-build.sh`
 * Copy to your arduino: `scp -r .arduino/build root@arduino-device:/opt/osjs`
 
