@@ -1,5 +1,7 @@
 This is a Wiki page dedicated to get OS.js running on the [Arduino Yun](http://www.arduino.org/products/boards/4-arduino-boards/arduino-yun).
 
+**THIS IS A WORK IN PROGRESS**
+
 https://github.com/andersevenrud/OS.js-v2/tree/arduino-build
 
 * Do a fresh clone of OS.js using the branch **arduino-build**
