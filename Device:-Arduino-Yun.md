@@ -15,7 +15,7 @@ Do a fresh clone of OS.js using the branch [arduino-build](https://github.com/an
 
 mkdir -p /opt/osjs
 mv /www /opt/www-backup
-ln -sf /opt/osjs /www
+ln -sf /opt/osjs/dist /www
 
 
 ```
