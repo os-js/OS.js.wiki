@@ -9,10 +9,22 @@ Do a fresh clone of OS.js using the branch [arduino-build](https://github.com/an
 * Run `ln -sf src/templates/500-arduino.json src/conf/500-arduino.json`
 * Run `./bin/arduino-build.sh`
 
+## Prepare device
+
+```
+
+mkdir -p /opt/osjs
+mv /www /opt/www-backup
+ln -sf /opt/osjs /www
+
+
+```
+
 ## Transfer
 
-Copy to your arduino: `scp -r .arduino/build root@arduino-device:/opt/osjs`
+Copy to your arduino: `scp -r .arduino/build/* root@arduino-device:/opt/osjs/`
 
-## Setting up
 
-Start the server with `./bin/start-arduino.sh` (on the arduino) and navigate to http://arduino-device:8000/
+## Done
+
+You're now ready to go!
