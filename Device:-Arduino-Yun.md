@@ -2,6 +2,12 @@ This is a Wiki page dedicated to get OS.js running on the [Arduino Yun](http://w
 
 **THIS IS A WORK IN PROGRESS**: *Current image is 2M -- but still looking into shrinking it even further!*
 
+## Dependencies
+
+- https://github.com/keplerproject/cgilua
+- https://github.com/keplerproject/wsapi
+- https://github.com/keplerproject/luafilesystem
+
 ## Build
 
 Do a fresh clone of OS.js using the branch [arduino-build](https://github.com/andersevenrud/OS.js-v2/tree/arduino-build) (outside of your development repo)
