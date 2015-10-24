@@ -5,6 +5,7 @@ This is a Wiki page dedicated to get OS.js running on the [Arduino Yun](http://w
 ## Dependencies
 
 - https://github.com/keplerproject/wsapi
+- https://github.com/toastdriven/lua-base64
 - ~~https://github.com/keplerproject/cgilua~~
 - ~~https://github.com/keplerproject/luafilesystem~~
 - ~~https://github.com/keplerproject/coxpcall~~
