@@ -22,7 +22,8 @@ Do a fresh clone of OS.js using the branch [arduino-build](https://github.com/an
 mkdir -p /opt/osjs
 mv /www /opt/www-backup
 ln -sf /opt/osjs/dist /www
-
+ln -sf /opt/osjs/lib/osjs.lua /usr/lib/lua/osjs.lua
+ln -sf /opt/osjs/lib/osjs /usr/lib/lua/osjs
 
 ```
 
