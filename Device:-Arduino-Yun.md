@@ -19,7 +19,7 @@ Do a fresh clone of OS.js using the branch [arduino-build](https://github.com/an
 
 ## Prepare device
 
-```
+```shell
 
 # We store OS.js here
 mkdir -p /opt/osjs
@@ -59,7 +59,7 @@ Requires NPM, Node, running on a NIX-like OS.
 
 ### Your Device
 
-```
+```shell
 
 # Make sure Lua library is linked
 ln -sf /opt/osjs-dev/src/serer/lua/osjs.lua /usr/lib/lua/osjs.lua
@@ -77,7 +77,7 @@ ln -sf /opt/osjs-dev/dist-dev /www
 
 ### Your Computer
 
-```
+```shell
 # Install dependencies
 sudo npm install -g grunt-cli
 
