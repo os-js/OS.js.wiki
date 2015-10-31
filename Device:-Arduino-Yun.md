@@ -40,7 +40,63 @@ ln -sf /opt/osjs/lib/osjs /usr/lib/lua/osjs
 
 Copy to your arduino: `scp -r .arduino/build/* root@arduino-device:/opt/osjs/`
 
+**You're now ready to go!**
 
-## Done
 
-You're now ready to go!
+# Development Environment
+
+**THIS IS A WRITING IN PROGRESS. THIS HAS NOT BEEN TESTED. I AM JUST PLANNING**
+
+To set up a development environment you need a SD-card on your device and `sshfs` installed on your computer.
+
+Requires NPM, Node, running on a NIX-like OS.
+
+## Setup
+
+### Your Device
+
+```
+
+# Make sure Lua library is linked
+ln -sf /opt/osjs-dev/src/serer/lua/osjs.lua /usr/lib/lua/osjs.lua
+
+# Prepare a folder for the application APIs to be stored
+mkdir -p /usr/lib/lua/osjs/app
+
+# Now, this is a bit hack-ish, but works just fine
+# The downside is that you manually have to link all the apps you want to develop
+ln -sf /opt/osjs-dev/src/packages/myrepo/myapp/server.lua /usr/lib/lua/osjs/app/myapp.lua
+
+# Make OS.js the new www root (you have to remove the old one first)
+ln -sf /opt/osjs-dev/dist-dev /www
+```
+
+### Your Computer
+
+```
+# Install dependencies
+sudo npm install -g grunt-cli
+
+# Set up Remote
+cd ~/Projects
+mkdir osjs-arduino
+sshfs root@arduino-device:/opt osjs-arduino
+
+# Build
+cd osjs-arduino
+git clone https://github.com/andersevenrud/OS.js-v2.git osjs-dev
+cd osjs-dev
+git checkout arduino-build
+npm install
+grunt
+
+# Set up required Lua server stuff
+(cd dist-dev; ln -sf ../src/server/lua cgi-bin)
+
+edit src/server/lua/osjs.lua # Change paths
+
+```
+
+## How to develop
+
+Just edit files like normal. You don't need to run `grunt` except for when you change config and theme files, just reload the browser :)
