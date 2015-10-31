@@ -6,7 +6,7 @@ This is a Wiki page dedicated to get OS.js running on the [Arduino Yun](http://w
 
 - https://github.com/keplerproject/wsapi
 - https://github.com/toastdriven/lua-base64
-- https://github.com/arduino/YunWebUI
+- https://github.com/arduino/YunWebUI (comes with the device)
 
 ## Build
 
@@ -19,10 +19,19 @@ Do a fresh clone of OS.js using the branch [arduino-build](https://github.com/an
 
 ```
 
+# We store OS.js here
 mkdir -p /opt/osjs
+
+# Move the old web application into a backup location
 mv /www /opt/www-backup
+
+# Make OS.js the new web application
 ln -sf /opt/osjs/dist /www
+
+# These is the base OS.js Core API
 ln -sf /opt/osjs/lib/osjs.lua /usr/lib/lua/osjs.lua
+
+# These are the application APIs
 ln -sf /opt/osjs/lib/osjs /usr/lib/lua/osjs
 
 ```
