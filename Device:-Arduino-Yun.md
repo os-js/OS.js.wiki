@@ -53,6 +53,8 @@ To set up a development environment you need a SD-card on your device and `sshfs
 
 Requires NPM, Node, running on a NIX-like OS.
 
+*If you want to run a production environment as well, you'll have to rename the Lua lib files and the files that require()s them*
+
 ## Setup
 
 ### Your Device
@@ -94,6 +96,7 @@ grunt
 
 # Set up required Lua server stuff
 (cd dist-dev; ln -sf ../src/server/lua cgi-bin)
+(cd src/conf; ln -sf ../templates/conf/500-arduino.json 500-arduino.json)
 
 edit src/server/lua/osjs.lua # Change paths
 
