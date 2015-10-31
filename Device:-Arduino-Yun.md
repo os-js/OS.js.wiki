@@ -1,6 +1,8 @@
+# Installing on the Arduino
+
 This is a Wiki page dedicated to get OS.js running on the [Arduino Yun](http://www.arduino.org/products/boards/4-arduino-boards/arduino-yun).
 
-**THIS IS A WORK IN PROGRESS**: *Current image is 2M -- but still looking into shrinking it even further!*
+*This is a work in progress and experimental*
 
 ## Dependencies
 
