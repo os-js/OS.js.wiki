@@ -53,7 +53,7 @@ To set up a development environment you need a SD-card on your device and `sshfs
 
 Requires NPM, Node, running on a NIX-like OS.
 
-*If you want to run a production environment as well, you'll have to rename the Lua lib files and the files that require()s them*
+*If you want to run a production environment in combination with this, you'll have to rename the Lua lib files and the files that require()s them*
 
 ## Setup
 
