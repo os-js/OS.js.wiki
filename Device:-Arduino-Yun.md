@@ -2,7 +2,7 @@
 
 This is a Wiki page dedicated to get OS.js running on the [Arduino Yun](http://www.arduino.org/products/boards/4-arduino-boards/arduino-yun).
 
-*This is a work in progress and experimental*
+*This is a work in progress and experimental. The installation procedure will change upon release*
 
 ## Dependencies
 
