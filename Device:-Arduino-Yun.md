@@ -4,8 +4,6 @@ This is a Wiki page dedicated to get OS.js running on the [Arduino Yun](http://w
 
 *This is a work in progress and experimental. The installation procedure will change upon release*
 
-**As of now it is hardcoded to use "root"**
-
 ## Dependencies
 
 - https://github.com/keplerproject/wsapi
