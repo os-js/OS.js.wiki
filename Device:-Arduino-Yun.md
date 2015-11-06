@@ -44,6 +44,9 @@ Copy to your arduino: `scp -r .arduino/build/* root@arduino-device:/opt/osjs/`
 
 **You're now ready to go!**
 
+## Skipping login for testing purposes
+
+In `osjs.lua` set `DEBUGMODE = true` then go to `http://ip-address/?DEBUGMODE`
 
 # Development Environment
 
