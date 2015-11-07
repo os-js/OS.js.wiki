@@ -51,7 +51,7 @@ opkg install osjs_2.0.0-buildXXXX_ar71xx.ipk
 
 ## Skipping login for testing purposes
 
-In `osjs.lua` set `DEBUGMODE = true` then go to `http://ip-address/?DEBUGMODE`
+Just use `http://ip-address/?DEBUGMODE`. Please note that this feature will be removed in production release.
 
 # Development Environment
 
