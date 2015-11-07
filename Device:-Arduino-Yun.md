@@ -4,6 +4,8 @@ This is a Wiki page dedicated to get OS.js running on the [Arduino Yun](http://w
 
 *This is a work in progress and experimental. The installation procedure will change upon release*
 
+**You can get a prebuilt version here: ** https://www.dropbox.com/sh/sydlllnedxrcg45/AADhQznNo9aXnxrWNQ0dzO76a?dl=0
+
 ## Dependencies
 
 You need to have the default WebUI installed (comes with device), and these packages:
