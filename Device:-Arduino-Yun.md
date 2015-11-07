@@ -31,6 +31,8 @@ npm install
 scp .arduino/osjs_2.0.0-buildXXXX_ar71xx.ipk root@device:/root
 ```
 
+*You don't have to make a ipkg. You can transfer all the files in .arduino manually*
+
 ## Install on device
 
 ```shell
