@@ -22,31 +22,27 @@ Do a fresh clone of OS.js using the branch [arduino](https://github.com/andersev
 
 * Run `(cd src/conf/; ln -sf ../templates/conf/500-arduino.json 500-arduino.json)`
 * Run `./bin/arduino-build.sh`
+* Run `./bin/arduino-mkipkg.sh`
 
-## Prepare device
-
-```shell
-
-# We store OS.js here
-mkdir -p /opt/osjs
-
-# Move the old web application into a backup location
-mv /www /opt/www-backup
-
-# Make OS.js the new web application
-ln -sf /opt/osjs/dist /www
-
-# These is the base OS.js Core API
-ln -sf /opt/osjs/lib/osjs.lua /usr/lib/lua/osjs.lua
-
-# These are the application APIs
-ln -sf /opt/osjs/lib/osjs /usr/lib/lua/osjs
+## Copy files to device
 
 ```
+scp .arduino/osjs_2.0.0-buildXXXX_ar71xx.ipk root@device:/root
+```
 
-## Transfer
+## Install on device
 
-Copy to your arduino: `scp -r .arduino/build/* root@arduino-device:/opt/osjs/`
+```shell
+# Move our old luci installation
+mkdir -p /opt/backup
+mv /www /opt/backup/
+ln -sf /opt/osjs/dist /www
+
+# Install
+opkg install lua-base64_1.0.0_ar71xx.ipk
+opkg install wsapi_1.6.1_ar71xx.ipk
+opkg install osjs_2.0.0-buildXXXX_ar71xx.ipk
+```
 
 **You're now ready to go!**
 
