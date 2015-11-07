@@ -10,6 +10,12 @@ This is a Wiki page dedicated to get OS.js running on the [Arduino Yun](http://w
 - https://github.com/toastdriven/lua-base64
 - https://github.com/arduino/YunWebUI (comes with the device)
 
+I have made builds of the dependencies available from my Dropbox:
+```
+https://www.dropbox.com/s/lyf711xm3511zlx/lua-base64_1.0.0_ar71xx.ipk?dl=0
+https://www.dropbox.com/s/hop0nsqzx64ycml/wsapi_1.6.1_ar71xx.ipk?dl=0
+```
+
 ## Build
 
 Do a fresh clone of OS.js using the branch [arduino](https://github.com/andersevenrud/OS.js-v2/tree/arduino) (outside of your development repo)
