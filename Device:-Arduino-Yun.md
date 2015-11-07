@@ -6,27 +6,26 @@ This is a Wiki page dedicated to get OS.js running on the [Arduino Yun](http://w
 
 ## Dependencies
 
-- https://github.com/keplerproject/wsapi
-- https://github.com/toastdriven/lua-base64
-- https://github.com/arduino/YunWebUI (comes with the device)
+You need to have the default WebUI installed (comes with device), and these packages:
 
-I have made builds of the dependencies available from my Dropbox:
 ```
 https://www.dropbox.com/s/lyf711xm3511zlx/lua-base64_1.0.0_ar71xx.ipk?dl=0
 https://www.dropbox.com/s/hop0nsqzx64ycml/wsapi_1.6.1_ar71xx.ipk?dl=0
 ```
 
-## Build
+## Build and Transfer files
 
 Do a fresh clone of OS.js using the branch [arduino](https://github.com/andersevenrud/OS.js-v2/tree/arduino) (outside of your development repo)
 
-* Run `(cd src/conf/; ln -sf ../templates/conf/500-arduino.json 500-arduino.json)`
-* Run `./bin/arduino-build.sh`
-* Run `./bin/arduino-mkipkg.sh`
+```shell
+git clone https://github.com/andersevenrud/OS.js-v2.git --branch arduino
+cd OS.js-v2
+npm install
+(cd src/conf/; ln -sf ../templates/conf/500-arduino.json 500-arduino.json)
+./bin/arduino-build.sh
+./bin/arduino-mkipkg.sh
 
-## Copy files to device
-
-```
+# Replace the XXXX-es
 scp .arduino/osjs_2.0.0-buildXXXX_ar71xx.ipk root@device:/root
 ```
 
