@@ -12,10 +12,8 @@ This is a Wiki page dedicated to get OS.js running on the [Arduino Yun](http://w
 
 You need to have the default WebUI installed (comes with device), and these packages:
 
-```
-https://www.dropbox.com/s/lyf711xm3511zlx/lua-base64_1.0.0_ar71xx.ipk?dl=0
-https://www.dropbox.com/s/hop0nsqzx64ycml/wsapi_1.6.1_ar71xx.ipk?dl=0
-```
+- https://www.dropbox.com/s/lyf711xm3511zlx/lua-base64_1.0.0_ar71xx.ipk?dl=0
+- https://www.dropbox.com/s/hop0nsqzx64ycml/wsapi_1.6.1_ar71xx.ipk?dl=0
 
 ## Build and Transfer files
 
