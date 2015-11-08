@@ -1,21 +1,18 @@
-https://github.com/andersevenrud/OS.js-v2/wiki/Device:-Embedded-Development-Environment
-
 # Installing on the Arduino
 
 This is a Wiki page dedicated to get OS.js running on the [Arduino Yun](http://www.arduino.org/products/boards/4-arduino-boards/arduino-yun).
 
-*This is a work in progress and experimental. The installation procedure will change upon release*
+If you want to set up a development environment, [look here](https://github.com/andersevenrud/OS.js-v2/wiki/Device:-Embedded-Development-Environment)
 
-**You can get a prebuilt versions here:** https://www.dropbox.com/sh/sydlllnedxrcg45/AADhQznNo9aXnxrWNQ0dzO76a?dl=0
-
-## Dependencies
+## Packages
 
 You need to have the default WebUI installed (comes with device), and these packages:
 
-- https://www.dropbox.com/s/lyf711xm3511zlx/lua-base64_1.0.0_ar71xx.ipk?dl=0
-- https://www.dropbox.com/s/hop0nsqzx64ycml/wsapi_1.6.1_ar71xx.ipk?dl=0
+- [lua-base64.ipk](https://www.dropbox.com/s/lyf711xm3511zlx/lua-base64_1.0.0_ar71xx.ipk?dl=0)
+- [wsapi.ipk](https://www.dropbox.com/s/hop0nsqzx64ycml/wsapi_1.6.1_ar71xx.ipk?dl=0)
+- [osjs builds](https://www.dropbox.com/sh/sydlllnedxrcg45/AADhQznNo9aXnxrWNQ0dzO76a?dl=0)
 
-## Build and Transfer files
+## Building
 
 Do a fresh clone of OS.js using the branch [arduino](https://github.com/andersevenrud/OS.js-v2/tree/arduino) (outside of your development repo)
 
