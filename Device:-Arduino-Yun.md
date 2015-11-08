@@ -42,6 +42,13 @@ ln -sf /opt/osjs/dist /www
 opkg install lua-base64_1.0.0_ar71xx.ipk
 opkg install wsapi_1.6.1_ar71xx.ipk
 opkg install osjs_2.0.0-buildXXXX_ar71xx.ipk
+
+# Set up ArduinoLuci support (iframe application)
+
+mkdir /www/luci
+ln -sf /opt/www-backup/index.html /www/luci/index.html
+ln -sf /opt/www-backup/luci-static /www/luci-static
+ln -sf /opt/www-backup/cgi-bin/luci /www/cgi-bin/luci
 ```
 
 **You're now ready to go!**
@@ -51,14 +58,3 @@ opkg install osjs_2.0.0-buildXXXX_ar71xx.ipk
 Set `{debugmode:true}` in `/opt/osjs/settings.json`
 
 Just use `http://ip-address/?DEBUGMODE`. Please note that this feature will be removed in production release.
-
-## Adding ApplicationArduinoLuci support
-
-```shell
-
-mkdir /www/luci
-ln -sf /opt/www-backup/index.html /www/luci/index.html
-ln -sf /opt/www-backup/luci-static /www/luci-static
-ln -sf /opt/www-backup/cgi-bin/luci /www/cgi-bin/luci
-
-```
