@@ -14,7 +14,7 @@ You need to have the default WebUI installed (comes with device), and these pack
 
 ## Building
 
-Do a fresh clone of OS.js using the branch [arduino](https://github.com/andersevenrud/OS.js-v2/tree/arduino) (outside of your development repo)
+If you want to create your own build:
 
 ```shell
 git clone https://github.com/andersevenrud/OS.js-v2.git --branch arduino
@@ -43,8 +43,7 @@ opkg install lua-base64_1.0.0_ar71xx.ipk
 opkg install wsapi_1.6.1_ar71xx.ipk
 opkg install osjs_2.0.0-buildXXXX_ar71xx.ipk
 
-# Set up ArduinoLuci support (iframe application)
-
+# Set up ArduinoLuci support (iframe application) -- OPTIONAL
 mkdir /www/luci
 ln -sf /opt/www-backup/index.html /www/luci/index.html
 ln -sf /opt/www-backup/luci-static /www/luci-static
