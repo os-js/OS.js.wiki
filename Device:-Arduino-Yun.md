@@ -9,6 +9,7 @@ If you want to set up a development environment, [look here](https://github.com/
 You need to have the default WebUI installed (comes with device), and these packages:
 
 - Dependency: [lua-base64.ipk](https://www.dropbox.com/s/lyf711xm3511zlx/lua-base64_1.0.0_ar71xx.ipk?dl=0)
+- Dependency: [lua-filesystem.ipk](https://www.dropbox.com/s/qb1hogw3cx8nar7/lua-filesystem_1.6.3-1_ar71xx.ipk?dl=0)
 - Dependency: [wsapi.ipk](https://www.dropbox.com/s/hop0nsqzx64ycml/wsapi_1.6.1_ar71xx.ipk?dl=0)
 - Latest build: [listings here](https://www.dropbox.com/sh/sydlllnedxrcg45/AADhQznNo9aXnxrWNQ0dzO76a?dl=0)
 
