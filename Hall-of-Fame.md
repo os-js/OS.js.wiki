@@ -27,7 +27,10 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | Polish (pl_PL)    | [michal4132](https://github.com/michal4132)        |                  |
 | Vietnamese (vi_VN)| [Nguyễn Anh Khoa](https://github.com/khoaakt)      |                  |
 | Spanish (es_ES)   | [Luis Sieira](https://github.com/sieira)            |                  |
- 
+| Bulargarian (bg_BG)| Valentin Kirov                                     |                  |
+| Polish (pl_PL)     | [twkrol](https://github.com/twkrol)                |                  |
+| Turkish (tr_TR)    | [yasintoy](https://github.com/yasintoy)            |                  |¨
+
 # Misc
 * Leo
   * For making a logo and homepage design <3
