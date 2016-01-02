@@ -12,6 +12,7 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 * [Mike Pratt](https://github.com/staticextasy)
 * [Nguyễn Anh Khoa](https://github.com/khoaakt)
 * [John Unland](https://github.com/junland)
+* [twkrol](https://github.com/twkrol)
 
 # Translators
 
