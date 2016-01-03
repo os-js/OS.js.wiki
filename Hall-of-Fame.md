@@ -12,7 +12,7 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 * [Mike Pratt](https://github.com/staticextasy)
 * [Nguyễn Anh Khoa](https://github.com/khoaakt)
 * [John Unland](https://github.com/junland)
-* [twkrol](https://github.com/twkrol)
+* [Tomasz Król](https://github.com/twkrol)
 
 # Translators
 
@@ -29,7 +29,7 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | Vietnamese (vi_VN)| [Nguyễn Anh Khoa](https://github.com/khoaakt)      |                  |
 | Spanish (es_ES)   | [Luis Sieira](https://github.com/sieira)            |                  |
 | Bulgarian (bg_BG)  | Valentin Kirov                                     |                  |
-| Polish (pl_PL)     | [twkrol](https://github.com/twkrol)                |                  |
+| Polish (pl_PL)     | [Tomasz Król](https://github.com/twkrol)                |                  |
 | Turkish (tr_TR)    | [yasintoy](https://github.com/yasintoy)            |                  |¨
 
 # Misc
