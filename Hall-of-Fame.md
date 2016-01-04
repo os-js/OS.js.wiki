@@ -31,7 +31,7 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | Spanish (es_ES)   | [Luis Sieira](https://github.com/sieira)            |                  |
 | Bulgarian (bg_BG)  | Valentin Kirov                                     |                  |
 | Polish (pl_PL)     | [Tomasz Król](https://github.com/twkrol)                |                  |
-| Turkish (tr_TR)    | [yasintoy](https://github.com/yasintoy)            |                  |¨
+| Turkish (tr_TR)    | [Yasin Toy](https://github.com/yasintoy)            |                  |¨
 
 # Misc
 * Leo
