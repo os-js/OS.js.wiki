@@ -13,6 +13,7 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 * [Nguyễn Anh Khoa](https://github.com/khoaakt)
 * [John Unland](https://github.com/junland)
 * [Tomasz Król](https://github.com/twkrol)
+* [rontav](https://github.com/rontav)
 
 # Translators
 
