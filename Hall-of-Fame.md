@@ -14,6 +14,7 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 * [John Unland](https://github.com/junland)
 * [Tomasz Król](https://github.com/twkrol)
 * [Valentin Mocanu](https://github.com/rontav)
+* [John Unland](https://github.com/junland)
 
 # Translators
 
