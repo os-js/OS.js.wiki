@@ -2,19 +2,18 @@ This is a page dedicated to those who helped creating, testing and improving OS.
 
 Github provides a list of [code contributors](https://github.com/andersevenrud/OS.js-v2/graphs/contributors).
 
-# Developers
+# Supporters
 
-* [Ryan Riffle](https://github.com/RyanRiffle) :star:
-
-# Testers and helpers
-
-* [Daniel Lang](https://github.com/danielang)
-* [Mike Pratt](https://github.com/staticextasy)
-* [Nguyễn Anh Khoa](https://github.com/khoaakt)
-* [John Unland](https://github.com/junland)
-* [Tomasz Król](https://github.com/twkrol)
-* [Valentin Mocanu](https://github.com/rontav)
-* [John Unland](https://github.com/junland)
+| Name                                            | Role         | Description                      |
+| ----------------------------------------------- | ------------ | -------------------------------- |
+| [Ryan Riffle](https://github.com/RyanRiffle)    | Developer    | Worked on SettingsManager :star: |
+| [Daniel Lang](https://github.com/danielang)     | Tester       |                                  |
+| [Nguyễn Anh Khoa](https://github.com/khoaakt)   | Tester       |                                  |
+| [John Unland](https://github.com/junland)       | Tester       |                                  |
+| [Tomasz Król](https://github.com/twkrol)        | Contributor  | Bugfixes, Feature updates        |
+| [Valentin Mocanu](https://github.com/rontav)    | Contributor  | Bugfixes, Theme submission       |
+| [John Unland](https://github.com/junland)       | Contributor  | Docs, Docker config              |
+| Leo                                             | Contributor  | Made the official homepage design|
 
 # Translators
 
@@ -29,10 +28,10 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | Dutch (nl_NL)     | Imre Biacsics	                                 |                  |
 | Polish (pl_PL)    | [michal4132](https://github.com/michal4132)        |                  |
 | Vietnamese (vi_VN)| [Nguyễn Anh Khoa](https://github.com/khoaakt)      |                  |
-| Spanish (es_ES)   | [Luis Sieira](https://github.com/sieira)            |                  |
-| Bulgarian (bg_BG)  | Valentin Kirov                                     |                  |
-| Polish (pl_PL)     | [Tomasz Król](https://github.com/twkrol)                |                  |
-| Turkish (tr_TR)    | [Yasin Toy](https://github.com/yasintoy)            |                  |¨
+| Spanish (es_ES)   | [Luis Sieira](https://github.com/sieira)           |                  |
+| Bulgarian (bg_BG)  | Valentin Kirov                                    |                  |
+| Polish (pl_PL)     | [Tomasz Król](https://github.com/twkrol)          |                  |
+| Turkish (tr_TR)    | [Yasin Toy](https://github.com/yasintoy)          |                  |¨
 
 # Misc
 * Leo
