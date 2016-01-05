@@ -29,7 +29,7 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 **Make sure you have the latest sources**
 
 * Add new translation entries to `src/packages/<repo>/<app>/locales.js`
-* Add new translation entries to `src/pacakages/<repo>/<app>/package.json`
+* Add new translation entries to `src/packages/<repo>/<app>/package.json`
 * Run `grunt packages` (dist-dev users, ignore this)
 * Test changes and Commit :)
 
