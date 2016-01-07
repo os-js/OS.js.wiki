@@ -14,6 +14,7 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | [Valentin Mocanu](https://github.com/rontav)    | Contributor  | Bugfixes, Theme submission       |
 | [John Unland](https://github.com/junland)       | Contributor  | Docs, Docker config              |
 | Leo                                             | Contributor  | Made the official homepage design|
+| [Brian Vaughn](https://github.com/bvaughn)      | Contributor  | Made the awesome logo            |
 
 # Translators
 
