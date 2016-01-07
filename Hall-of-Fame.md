@@ -32,7 +32,7 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | Bulgarian (bg_BG)  | Valentin Kirov                                    |                  |
 | Polish (pl_PL)     | [Tomasz Król](https://github.com/twkrol)          |                  |
 | Turkish (tr_TR)    | [Yasin Toy](https://github.com/yasintoy)          |                  |
-| Slovakian (sk_SK)  | [Vladimir Gozora)(https://github.com/gozora)      |                  |
+| Slovakian (sk_SK)  | [Vladimir Gozora](https://github.com/gozora)      |                  |
 
 # Misc
 * Leo
