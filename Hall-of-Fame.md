@@ -44,3 +44,5 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
   * Provider of default Sound theme
 * *Gnome/GTK*
   * Provider of default Icon theme
+* William Warby - 'Desert Road' Wallpaper
+  * https://www.flickr.com/photos/wwarby/9638435181
