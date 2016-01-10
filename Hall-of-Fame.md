@@ -8,6 +8,7 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | [Daniel Lang](https://github.com/danielang)         | Tester       |                                  |        |
 | [Nguyễn Anh Khoa](https://github.com/khoaakt)       | Tester       |                                  |        |
 | [John Unland](https://github.com/junland)           | Tester       |                                  |        |
+| [Tomasz Król](https://github.com/twkrol)            | Tester       |                                  |        |
 | [Tomasz Król](https://github.com/twkrol)            | Contributor  | Bugfixes, Feature updates        |        |
 | [Valentin Mocanu](https://github.com/rontav)        | Contributor  | Bugfixes, Theme submission       |        |
 | [John Unland](https://github.com/junland)           | Contributor  | Docs, Docker config              |        |
