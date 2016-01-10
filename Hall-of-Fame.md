@@ -22,12 +22,14 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | ----------------- | -------------------------------------------------- | ---------------- |
 | German (de_DE)    | [Daniel Lang](https://github.com/danielang)        |                  |
 | French (fr_FR)    | [Emersion](https://github.com/emersion)            |                  |
+|                   | [Alexandre](https://github.com/Bouhnosaure)        |                  |
 | Russian (ru_RU)   | [Fedor Tarasov](https://github.com/Fabel)          |                  |
 |                   | [vlad008](https://github.com/vlad008)              |                  |
 | Norwegian (no_NO) | [Anders Evenrud](https://github.com/andersevenrud) |                  |
 | Chinese (zh_CN)   | [zqqq](https://github.com/zqqq)                    |                  |
 | Dutch (nl_NL)     | Imre Biacsics	                                 |                  |
 | Polish (pl_PL)    | [michal4132](https://github.com/michal4132)        |                  |
+|                   | [Tomasz Król](https://github.com/twkrol)           |                  |
 | Vietnamese (vi_VN)| [Nguyễn Anh Khoa](https://github.com/khoaakt)      |                  |
 | Spanish (es_ES)   | [Luis Sieira](https://github.com/sieira)           |                  |
 | Bulgarian (bg_BG)  | Valentin Kirov                                    |                  |
