@@ -28,15 +28,7 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | [Tomasz Król](https://github.com/twkrol)            | Translator   | Polish (pl_PL)                   |        |
 | [Yasin Toy](https://github.com/yasintoy)            | Translator   | Turkish (tr_TR)                  |        |
 | [Vladimir Gozora](https://github.com/gozora)        | Translator   | Slovakian (sk_SK)                |        |
-
-# Misc
-* Leo
-  * For making a logo and homepage design <3
-* *Patrick James Quinn*
-  * Thank you for the support
-* *Freedesktop*
-  * Provider of default Sound theme
-* *Gnome/GTK*
-  * Provider of default Icon theme
-* William Warby - 'Desert Road' Wallpaper
-  * https://www.flickr.com/photos/wwarby/9638435181
+| Patrick James Quinn                                 | Misc         | Thanks for all the support       |        |
+| Freedesktop                                         | Misc         | Sound theme                      |        |
+| Gnome/GTK                                           | Misc         | Icon theme                       |        |
+| William Warby                                       | Misc         | 'Desert Road' [Wallpaper](https://www.flickr.com/photos/wwarby/9638435181) |        |
