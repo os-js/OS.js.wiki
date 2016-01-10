@@ -1,41 +1,33 @@
 This is a page dedicated to those who helped creating, testing and improving OS.js.
 
 Github provides a list of [code contributors](https://github.com/andersevenrud/OS.js-v2/graphs/contributors) that lists everyone that has made a pull-request.
-
-# Supporters
-
-| Name                                            | Role         | Description                      |
-| ----------------------------------------------- | ------------ | -------------------------------- |
-| [Ryan Riffle](https://github.com/RyanRiffle)    | Developer    | Worked on SettingsManager :star: |
-| [Daniel Lang](https://github.com/danielang)     | Tester       |                                  |
-| [Nguyễn Anh Khoa](https://github.com/khoaakt)   | Tester       |                                  |
-| [John Unland](https://github.com/junland)       | Tester       |                                  |
-| [Tomasz Król](https://github.com/twkrol)        | Contributor  | Bugfixes, Feature updates        |
-| [Valentin Mocanu](https://github.com/rontav)    | Contributor  | Bugfixes, Theme submission       |
-| [John Unland](https://github.com/junland)       | Contributor  | Docs, Docker config              |
-| Leo                                             | Contributor  | Made the official homepage design|
-| [Brian Vaughn](https://github.com/bvaughn)      | Contributor  | Made the awesome logo            |
-
-# Translators
-
-| Language          | Translator                                         |
-| ----------------- | -------------------------------------------------- |
-| German (de_DE)    | [Daniel Lang](https://github.com/danielang)        |
-| French (fr_FR)    | [Emersion](https://github.com/emersion)            |
-|                   | [Alexandre](https://github.com/Bouhnosaure)        |
-| Russian (ru_RU)   | [Fedor Tarasov](https://github.com/Fabel)          |
-|                   | [Prishchepov Vladislav](https://github.com/vlad008)              |
-| Norwegian (no_NO) | [Anders Evenrud](https://github.com/andersevenrud) |
-| Chinese (zh_CN)   | [zqqq](https://github.com/zqqq)                    |
-| Dutch (nl_NL)     | Imre Biacsics	                                 |
-| Polish (pl_PL)    | [michal4132](https://github.com/michal4132)        |
-|                   | [Tomasz Król](https://github.com/twkrol)           |
-| Vietnamese (vi_VN)| [Nguyễn Anh Khoa](https://github.com/khoaakt)      |
-| Spanish (es_ES)   | [Luis Sieira](https://github.com/sieira)           |
-| Bulgarian (bg_BG)  | Valentin Kirov                                    |
-| Polish (pl_PL)     | [Tomasz Król](https://github.com/twkrol)          |
-| Turkish (tr_TR)    | [Yasin Toy](https://github.com/yasintoy)          |
-| Slovakian (sk_SK)  | [Vladimir Gozora](https://github.com/gozora)      |
+| Name                                                | Role         | Description                      |
+| --------------------------------------------------- | ------------ | -------------------------------- |
+| [Ryan Riffle](https://github.com/RyanRiffle)        | Developer    | Worked on SettingsManager :star: |
+| [Daniel Lang](https://github.com/danielang)         | Tester       |                                  |
+| [Nguyễn Anh Khoa](https://github.com/khoaakt)       | Tester       |                                  |
+| [John Unland](https://github.com/junland)           | Tester       |                                  |
+| [Tomasz Król](https://github.com/twkrol)            | Contributor  | Bugfixes, Feature updates        |
+| [Valentin Mocanu](https://github.com/rontav)        | Contributor  | Bugfixes, Theme submission       |
+| [John Unland](https://github.com/junland)           | Contributor  | Docs, Docker config              |
+| Leo                                                 | Contributor  | Made the official homepage design|
+| [Brian Vaughn](https://github.com/bvaughn)          | Contributor  | Made the awesome logo            |
+| [Daniel Lang](https://github.com/danielang)         | Translator   | German (de_DE)                   |
+| [Emersion](https://github.com/emersion)             | Translator   | French (fr_FR)                   |
+| [Alexandre](https://github.com/Bouhnosaure)         | Translator   | French (fr_FR)                   |
+| [Fedor Tarasov](https://github.com/Fabel)           | Translator   | Russian (ru_RU)                  |
+| [Prishchepov Vladislav](https://github.com/vlad008) | Translator   | Russian (ru_RU)                  |
+| [Anders Evenrud](https://github.com/andersevenrud)  | Translator   | Norwegian (no_NO)                |
+| [zqqq](https://github.com/zqqq)                     | Translator   | Chinese (zh_CN)                  |
+| Imre Biacsics                                       | Translator   | Dutch (nl_NL)                    |
+| [michal4132](https://github.com/michal4132)         | Translator   | Polish (pl_PL)                   |
+| [Tomasz Król](https://github.com/twkrol)            | Translator   | Polish (pl_PL)                   |
+| [Nguyễn Anh Khoa](https://github.com/khoaakt)       | Translator   | Vietnamese (vi_VN)               |
+| [Luis Sieira](https://github.com/sieira)            | Translator   | Spanish (es_ES)                  |
+| Valentin Kirov                                      | Translator   | Bulgarian (bg_BG)                |
+| [Tomasz Król](https://github.com/twkrol)            | Translator   | Polish (pl_PL)                   |
+| [Yasin Toy](https://github.com/yasintoy)            | Translator   | Turkish (tr_TR)                  |
+| [Vladimir Gozora](https://github.com/gozora)        | Translator   | Slovakian (sk_SK)                |
 
 # Misc
 * Leo
