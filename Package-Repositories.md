@@ -6,8 +6,7 @@ Manual: http://os.js.org/doc/manuals/man-package-manager.html
 
 * PDF.js (PDF Reader)
 * Chat (XMPP)
-* CodeMirror IDE
-* RTC Group Video Conference
+* Ace Editor
 * Archiver
 * Google Mail
 * Google Contacts
@@ -18,6 +17,7 @@ https://github.com/andersevenrud/OS.js-v2-extras
 
 # Official Experimental
 
+* RTC Group Video Conference
 * DrumSampler - Create your own beats
 * Tetris (Game)
 * ThreeJS (Example)
