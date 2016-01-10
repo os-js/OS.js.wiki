@@ -18,7 +18,6 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | [Alexandre](https://github.com/Bouhnosaure)         | Translator   | French (fr_FR)                   |
 | [Fedor Tarasov](https://github.com/Fabel)           | Translator   | Russian (ru_RU)                  |
 | [Prishchepov Vladislav](https://github.com/vlad008) | Translator   | Russian (ru_RU)                  |
-| [Anders Evenrud](https://github.com/andersevenrud)  | Translator   | Norwegian (no_NO)                |
 | [zqqq](https://github.com/zqqq)                     | Translator   | Chinese (zh_CN)                  |
 | Imre Biacsics                                       | Translator   | Dutch (nl_NL)                    |
 | [michal4132](https://github.com/michal4132)         | Translator   | Polish (pl_PL)                   |
