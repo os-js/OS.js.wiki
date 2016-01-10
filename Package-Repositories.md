@@ -1,5 +1,7 @@
 Contact me if you have any applications or repositories you would like to share and I will add it to the list
 
+Manual: http://os.js.org/doc/manuals/man-package-manager.html
+
 # Official Extras
 
 * PDF.js (PDF Reader)
