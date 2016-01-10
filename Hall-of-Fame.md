@@ -24,7 +24,7 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | French (fr_FR)    | [Emersion](https://github.com/emersion)            |
 |                   | [Alexandre](https://github.com/Bouhnosaure)        |
 | Russian (ru_RU)   | [Fedor Tarasov](https://github.com/Fabel)          |
-|                   | [vlad008](https://github.com/vlad008)              |
+|                   | [Prishchepov Vladislav](https://github.com/vlad008)              |
 | Norwegian (no_NO) | [Anders Evenrud](https://github.com/andersevenrud) |
 | Chinese (zh_CN)   | [zqqq](https://github.com/zqqq)                    |
 | Dutch (nl_NL)     | Imre Biacsics	                                 |
