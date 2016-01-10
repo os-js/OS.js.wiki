@@ -11,6 +11,7 @@ Manual: http://os.js.org/doc/manuals/man-package-manager.html
 * Archiver
 * Google Mail
 * Google Contacts
+* noVNC Client
 
 https://github.com/andersevenrud/OS.js-v2-extras
 
