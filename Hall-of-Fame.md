@@ -2,33 +2,35 @@ This is a page dedicated to those who helped creating, testing and improving OS.
 
 Github provides a list of [code contributors](https://github.com/andersevenrud/OS.js-v2/graphs/contributors) that lists everyone that has made a pull-request.
 
-| Name                                                | Role         | Description                      |        |
-| --------------------------------------------------- | ------------ | -------------------------------- | ------ |
-| [Ryan Riffle](https://github.com/RyanRiffle)        | Developer    | Worked on SettingsManager        | :star: |
-| [Daniel Lang](https://github.com/danielang)         | Tester       |                                  |        |
-| [Nguyễn Anh Khoa](https://github.com/khoaakt)       | Tester       |                                  |        |
-| [John Unland](https://github.com/junland)           | Tester       |                                  |        |
-| [Tomasz Król](https://github.com/twkrol)            | Contributor  | Bugfixes, Tester, CoreWM updates |        |
-| [Valentin Mocanu](https://github.com/rontav)        | Contributor  | Bugfixes, Theme submission       |        |
-| [John Unland](https://github.com/junland)           | Contributor  | Docs, Docker config              |        |
-| Leo                                                 | Contributor  | Made the official homepage design|        |
-| [Brian Vaughn](https://github.com/bvaughn)          | Contributor  | Made the awesome logo            |        |
-| [Daniel Lang](https://github.com/danielang)         | Translator   | German (de_DE)                   |        |
-| [Emersion](https://github.com/emersion)             | Translator   | French (fr_FR)                   |        |
-| [Alexandre](https://github.com/Bouhnosaure)         | Translator   | French (fr_FR)                   |        |
-| [Fedor Tarasov](https://github.com/Fabel)           | Translator   | Russian (ru_RU)                  |        |
-| [Prishchepov Vladislav](https://github.com/vlad008) | Translator   | Russian (ru_RU)                  |        |
-| [zqqq](https://github.com/zqqq)                     | Translator   | Chinese (zh_CN)                  |        |
-| Imre Biacsics                                       | Translator   | Dutch (nl_NL)                    |        |
-| [michal4132](https://github.com/michal4132)         | Translator   | Polish (pl_PL)                   |        |
-| [Tomasz Król](https://github.com/twkrol)            | Translator   | Polish (pl_PL)                   |        |
-| [Nguyễn Anh Khoa](https://github.com/khoaakt)       | Translator   | Vietnamese (vi_VN)               |        |
-| [Luis Sieira](https://github.com/sieira)            | Translator   | Spanish (es_ES)                  |        |
-| Valentin Kirov                                      | Translator   | Bulgarian (bg_BG)                |        |
-| [Tomasz Król](https://github.com/twkrol)            | Translator   | Polish (pl_PL)                   |        |
-| [Yasin Toy](https://github.com/yasintoy)            | Translator   | Turkish (tr_TR)                  |        |
-| [Vladimir Gozora](https://github.com/gozora)        | Translator   | Slovakian (sk_SK)                |        |
-| Patrick James Quinn                                 | Misc         | Thanks for all the support       |        |
-| Freedesktop                                         | Misc         | Sound theme                      |        |
-| Gnome/GTK                                           | Misc         | Icon theme                       |        |
+| Name                                                        | Role         | Description                      |        |
+| ----------------------------------------------------------- | ------------ | -------------------------------- | ------ |
+| [Ryan Riffle](https://github.com/RyanRiffle)                | Developer    | Worked on SettingsManager        | :star: |
+| [Sergio Tomasello](https://github.com/sergiotomasello)      | Developer    | Arduino build, ballbreaker ;)    | :star: |
+| [Arturo Rinaldi](https://github.com/artynet)                | Developer    | Arduino build                    | :star: |
+| [Daniel Lang](https://github.com/danielang)                 | Tester       |                                  |        |
+| [Nguyễn Anh Khoa](https://github.com/khoaakt)               | Tester       |                                  |        |
+| [John Unland](https://github.com/junland)                   | Tester       |                                  |        |
+| [Tomasz Król](https://github.com/twkrol)                    | Contributor  | Bugfixes, Tester, CoreWM updates |        |
+| [Valentin Mocanu](https://github.com/rontav)                | Contributor  | Bugfixes, Theme submission       |        |
+| [John Unland](https://github.com/junland)                   | Contributor  | Docs, Docker config              |        |
+| Leo                                                         | Contributor  | Made the official homepage design|        |
+| [Brian Vaughn](https://github.com/bvaughn)                  | Contributor  | Made the awesome logo            |        |
+| [Daniel Lang](https://github.com/danielang)                 | Translator   | German (de_DE)                   |        |
+| [Emersion](https://github.com/emersion)                     | Translator   | French (fr_FR)                   |        |
+| [Alexandre](https://github.com/Bouhnosaure)                 | Translator   | French (fr_FR)                   |        |
+| [Fedor Tarasov](https://github.com/Fabel)                   | Translator   | Russian (ru_RU)                  |        |
+| [Prishchepov Vladislav](https://github.com/vlad008)         | Translator   | Russian (ru_RU)                  |        |
+| [zqqq](https://github.com/zqqq)                             | Translator   | Chinese (zh_CN)                  |        |
+| Imre Biacsics                                               | Translator   | Dutch (nl_NL)                    |        |
+| [michal4132](https://github.com/michal4132)                 | Translator   | Polish (pl_PL)                   |        |
+| [Tomasz Król](https://github.com/twkrol)                    | Translator   | Polish (pl_PL)                   |        |
+| [Nguyễn Anh Khoa](https://github.com/khoaakt)               | Translator   | Vietnamese (vi_VN)               |        |
+| [Luis Sieira](https://github.com/sieira)                    | Translator   | Spanish (es_ES)                  |        |
+| Valentin Kirov                                              | Translator   | Bulgarian (bg_BG)                |        |
+| [Tomasz Król](https://github.com/twkrol)                    | Translator   | Polish (pl_PL)                   |        |
+| [Yasin Toy](https://github.com/yasintoy)                    | Translator   | Turkish (tr_TR)                  |        |
+| [Vladimir Gozora](https://github.com/gozora)                | Translator   | Slovakian (sk_SK)                |        |
+| Patrick James Quinn                                         | Misc         | Thanks for all the support       |        |
+| Freedesktop                                                 | Misc         | Sound theme                      |        |
+| Gnome/GTK                                                   | Misc         | Icon theme                       |        |
 | William Warby                                       | Misc         | 'Desert Road' [Wallpaper](https://www.flickr.com/photos/wwarby/9638435181) |        |
