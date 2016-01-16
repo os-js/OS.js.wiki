@@ -38,7 +38,7 @@ scp .arduino/osjs_2.0.0-buildXXXX_ar71xx.ipk root@device:/root
 # Move our old luci installation
 mkdir -p /opt/backup
 mv /www /opt/backup/
-ln -sf /opt/osjs/dist /www
+ln -sf /osjs/dist /www
 
 # Install
 opkg install lua-base64_1.0.0_ar71xx.ipk
