@@ -12,7 +12,7 @@ Manual: http://os.js.org/doc/manuals/man-package-manager.html
 * Google Contacts
 * noVNC Client
 
-https://github.com/andersevenrud/OS.js-v2-extras
+https://github.com/os-js/OS.js-extras
 
 
 # Official Experimental
@@ -23,11 +23,11 @@ https://github.com/andersevenrud/OS.js-v2-extras
 * ThreeJS (Example)
 * Wolfenstein3D (Game)
 
-https://github.com/andersevenrud/OS.js-v2-expermiments
+https://github.com/os-js/OS.js-expermimental
 
 # Submissions
 
 * Google Maps
 * Calendar
 
-https://github.com/andersevenrud/OS.js-v2-Submissions
+https://github.com/os-js/OS.js-submissions
