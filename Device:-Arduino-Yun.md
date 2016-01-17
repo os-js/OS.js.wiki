@@ -41,8 +41,7 @@ mv /www /opt/backup/
 ln -sf /osjs/dist /www
 
 # Install
-opkg install lua-base64_1.0.0_ar71xx.ipk
-opkg install wsapi_1.6.1_ar71xx.ipk
+# REMEMBER TO INSTALL DEPENDENCIES FIST!
 opkg install osjs_2.0.0-buildXXXX_ar71xx.ipk
 
 # Set up ArduinoLuci support (iframe application) -- OPTIONAL
