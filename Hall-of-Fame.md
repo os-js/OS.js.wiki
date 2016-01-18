@@ -30,6 +30,8 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | [Tomasz Król](https://github.com/twkrol)                    | Translator   | Polish (pl_PL)                   |        |
 | [Yasin Toy](https://github.com/yasintoy)                    | Translator   | Turkish (tr_TR)                  |        |
 | [Vladimir Gozora](https://github.com/gozora)                | Translator   | Slovakian (sk_SK)                |        |
+| [DrZix](https://github.com/drzix)                           | Translator   | Korean (ko_KR)                   |        |
+| [Han Manjong](https://github.com/iBluemind)                 | Translator   | Korean (ko_KR)                   |        |
 | Patrick James Quinn                                         | Misc         | Thanks for all the support       |        |
 | Freedesktop                                                 | Misc         | Sound theme                      |        |
 | Gnome/GTK                                                   | Misc         | Icon theme                       |        |
