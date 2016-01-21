@@ -19,8 +19,6 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | [Emersion](https://github.com/emersion)                     | Translator   | French (fr_FR)                   |        |
 | [Alexandre](https://github.com/Bouhnosaure)                 | Translator   | French (fr_FR)                   |        |
 | [Emilien Raffaëlli](https://github.com/eraffaelli)          | Translator   | French (fr_FR)                   |        |
-
-
 | [Fedor Tarasov](https://github.com/Fabel)                   | Translator   | Russian (ru_RU)                  |        |
 | [Prishchepov Vladislav](https://github.com/vlad008)         | Translator   | Russian (ru_RU)                  |        |
 | [zqqq](https://github.com/zqqq)                             | Translator   | Chinese (zh_CN)                  |        |
