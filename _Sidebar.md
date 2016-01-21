@@ -1,2 +1,0 @@
-- Homepage: http://os.js.org/
-- Documentation: http://os.js.org/doc/
