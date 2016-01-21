@@ -29,7 +29,6 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | [Nguyễn Anh Khoa](https://github.com/khoaakt)               | Translator   | Vietnamese (vi_VN)               |        |
 | [Luis Sieira](https://github.com/sieira)                    | Translator   | Spanish (es_ES)                  |        |
 | Valentin Kirov                                              | Translator   | Bulgarian (bg_BG)                |        |
-| [Tomasz Król](https://github.com/twkrol)                    | Translator   | Polish (pl_PL)                   |        |
 | [Yasin Toy](https://github.com/yasintoy)                    | Translator   | Turkish (tr_TR)                  |        |
 | [Vladimir Gozora](https://github.com/gozora)                | Translator   | Slovakian (sk_SK)                |        |
 | [DrZix](https://github.com/drzix)                           | Translator   | Korean (ko_KR)                   |        |
