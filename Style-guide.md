@@ -2,7 +2,7 @@ Look at the source code to get a better understanding of the code style.
 
 OS.js comes with utilities to ensure you follow the style guides correctly.
 
-Run `grunt jscs` to check your style for errors, and `grunt jshint` for general errors.
+Run `grunt jscs` to check your style for errors, and `grunt jshint` for general errors. `grunt csslint` for CSS.
 
 ## General
 
