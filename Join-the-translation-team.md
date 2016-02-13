@@ -29,7 +29,7 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 **Make sure you have the latest sources**
 
 * Add new translation entries to `src/packages/<repo>/<app>/locales.js`
-* Add new translation entries to `src/packages/<repo>/<app>/package.json`
+* Add new translation entries to `src/packages/<repo>/<app>/metadata.json`
 * Run `grunt packages` (dist-dev users, ignore this)
 * Test changes and Commit :)
 
@@ -45,18 +45,18 @@ src/packages/default/MusicPlayer/locales.js
 src/packages/default/Writer/locales.js
 src/packages/default/Settings/locales.js
 
-# Simply add new entries (see 'About/package.json' for example)
-src/packages/default/About/package.json
-src/packages/default/BugReport/package.json
-src/packages/default/Calculator/package.json
-src/packages/default/CoreWM/package.json
-src/packages/default/Draw/package.json
-src/packages/default/FileManager/package.json
-src/packages/default/FirefoxMarketplace/package.json
-src/packages/default/MusicPlayer/package.json
-src/packages/default/Preview/package.json
-src/packages/default/ProcessViewer/package.json
-src/packages/default/Textpad/package.json
-src/packages/default/Writer/package.json
-src/packages/default/Settings/package.json
+# Simply add new entries (see 'About/metadata.json' for example)
+src/packages/default/About/metadata.json
+src/packages/default/BugReport/metadata.json
+src/packages/default/Calculator/metadata.json
+src/packages/default/CoreWM/metadata.json
+src/packages/default/Draw/metadata.json
+src/packages/default/FileManager/metadata.json
+src/packages/default/FirefoxMarketplace/metadata.json
+src/packages/default/MusicPlayer/metadata.json
+src/packages/default/Preview/metadata.json
+src/packages/default/ProcessViewer/metadata.json
+src/packages/default/Textpad/metadata.json
+src/packages/default/Writer/metadata.json
+src/packages/default/Settings/metadata.json
 ```
