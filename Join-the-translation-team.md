@@ -19,7 +19,8 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 * In the copied file make sure to replace `en_EN` with your locale
 * Add to `src/conf/111-languages.json`
 * Add to `src/conf/200-compile.json`
-* Run `grunt` (dist-dev users, you can use `grunt dist-dev-index` only if you want to save time)
+* Run `grunt jshint jscs` to check your code
+* Run `grunt config core dist-files`
 * Test changes and Commit :)
 
 ## Application Instructions
@@ -30,7 +31,8 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 
 * Add new translation entries to `src/packages/<repo>/<app>/locales.js`
 * Add new translation entries to `src/packages/<repo>/<app>/metadata.json`
-* Run `grunt packages` (dist-dev users, ignore this)
+* Run `grunt jshint jscs` to check your code
+* Run `grunt manifest packages`
 * Test changes and Commit :)
 
 
