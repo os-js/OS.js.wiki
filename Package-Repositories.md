@@ -17,8 +17,6 @@ https://github.com/os-js/OS.js-extras
 
 # Official Experimental
 
-* RTC Group Video Conference
-* DrumSampler - Create your own beats
 * Tetris (Game)
 * ThreeJS (Example)
 * Wolfenstein3D (Game)
