@@ -2,7 +2,7 @@ Contact me if you have any applications or repositories you would like to share 
 
 Manual: http://os.js.org/doc/manuals/man-package-manager.html
 
-# Official Extras
+# Extras
 
 * PDF.js (PDF Reader)
 * Chat (XMPP)
@@ -15,7 +15,7 @@ Manual: http://os.js.org/doc/manuals/man-package-manager.html
 https://github.com/os-js/OS.js-extras
 
 
-# Official Experimental
+# Experimental
 
 * Tetris (Game)
 * ThreeJS (Example)
@@ -29,3 +29,9 @@ https://github.com/os-js/OS.js-expermimental
 * Calendar
 
 https://github.com/os-js/OS.js-submissions
+
+
+# Other
+
+* https://github.com/os-js/OS.js-incompatible
+* https://github.com/os-js/OS.js-development
