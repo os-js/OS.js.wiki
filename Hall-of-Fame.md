@@ -37,3 +37,5 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | Freedesktop                                                 | Misc         | Sound theme                      |        |
 | Gnome/GTK                                                   | Misc         | Icon theme                       |        |
 | William Warby                                       | Misc         | 'Desert Road' [Wallpaper](https://www.flickr.com/photos/wwarby/9638435181) |        |
+| [Stefan Keim](https://github.com/indus)                     | Misc         | Excellent domain support         | :star: |
+| [js.org](https://github.com/js-org)                         | Misc         | Domain provider                  |        |
