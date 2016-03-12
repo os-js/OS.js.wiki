@@ -15,11 +15,16 @@ Manual: http://os.js.org/doc/manuals/man-package-manager.html
 https://github.com/os-js/OS.js-extras
 
 
+# Games
+
+* Tetris
+* Wolfenstein3D
+
+https://github.com/os-js/OS.js-games
+
 # Experimental
 
-* Tetris (Game)
 * ThreeJS (Example)
-* Wolfenstein3D (Game)
 
 https://github.com/os-js/OS.js-expermimental
 
