@@ -19,11 +19,14 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | [Emersion](https://github.com/emersion)                     | Translator   | French (fr_FR)                   |        |
 | [Alexandre](https://github.com/Bouhnosaure)                 | Translator   | French (fr_FR)                   |        |
 | [Emilien Raffaëlli](https://github.com/eraffaelli)          | Translator   | French (fr_FR)                   |        |
-| [Simone Corsi](https://github.com/Kirkhammetz)              | Translator   | Italian (it_IT)                    |        |
+| [pringles49](https://github.com/pringles49)                 | Translator   | French (fr_FR)                   |        |
+| [pringles49](https://github.com/pringles49)                 | Translator
+| [Simone Corsi](https://github.com/Kirkhammetz)              | Translator   | Italian (it_IT)                    |        
 | [Fedor Tarasov](https://github.com/Fabel)                   | Translator   | Russian (ru_RU)                  |        |
 | [Prishchepov Vladislav](https://github.com/vlad008)         | Translator   | Russian (ru_RU)                  |        |
 | [zqqq](https://github.com/zqqq)                             | Translator   | Chinese (zh_CN)                  |        |
 | Imre Biacsics                                               | Translator   | Dutch (nl_NL)                    |        |
+| [Dennis Koot](https://github.com/koter84)                   | Translator   | Dutch (nl_NL)                    |        |
 | [michal4132](https://github.com/michal4132)                 | Translator   | Polish (pl_PL)                   |        |
 | [Tomasz Król](https://github.com/twkrol)                    | Translator   | Polish (pl_PL)                   |        |
 | [Nguyễn Anh Khoa](https://github.com/khoaakt)               | Translator   | Vietnamese (vi_VN)               |        |
