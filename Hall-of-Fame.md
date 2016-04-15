@@ -20,7 +20,6 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | [Alexandre](https://github.com/Bouhnosaure)                 | Translator   | French (fr_FR)                   |        |
 | [Emilien Raffaëlli](https://github.com/eraffaelli)          | Translator   | French (fr_FR)                   |        |
 | [pringles49](https://github.com/pringles49)                 | Translator   | French (fr_FR)                   |        |
-| [pringles49](https://github.com/pringles49)                 | Translator
 | [Simone Corsi](https://github.com/Kirkhammetz)              | Translator   | Italian (it_IT)                    |        
 | [Fedor Tarasov](https://github.com/Fabel)                   | Translator   | Russian (ru_RU)                  |        |
 | [Prishchepov Vladislav](https://github.com/vlad008)         | Translator   | Russian (ru_RU)                  |        |
