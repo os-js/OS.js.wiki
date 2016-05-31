@@ -15,6 +15,7 @@ Github provides a list of [code contributors](https://github.com/andersevenrud/O
 | [John Unland](https://github.com/junland)                   | Contributor  | Docs, Docker config              |        |
 | Leo                                                         | Contributor  | Made the official homepage design|        |
 | [Brian Vaughn](https://github.com/bvaughn)                  | Contributor  | Made the awesome logo            |        |
+| [VRspace4](https://github.com/VRspace4)                     | Contributor  | Feedback master                  | :star: |
 | [Daniel Lang](https://github.com/danielang)                 | Translator   | German (de_DE)                   |        |
 | [Emersion](https://github.com/emersion)                     | Translator   | French (fr_FR)                   |        |
 | [Alexandre](https://github.com/Bouhnosaure)                 | Translator   | French (fr_FR)                   |        |
