@@ -2,6 +2,8 @@ Contact me if you have any applications or repositories you would like to share 
 
 Manual: http://os.js.org/doc/manuals/man-package-manager.html
 
+**See https://github.com/os-js for all repositories.**
+
 # Extras
 
 * PDF.js (PDF Reader)
