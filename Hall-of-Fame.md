@@ -1,3 +1,5 @@
+**MAINTAINED AT** https://os.js.org/hall-of-fame/
+
 This is a page dedicated to those who helped creating, testing and improving OS.js.
 
 Github provides a list of [code contributors](https://github.com/andersevenrud/OS.js-v2/graphs/contributors) that lists everyone that has made a pull-request.
