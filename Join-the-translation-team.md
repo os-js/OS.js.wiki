@@ -8,11 +8,6 @@ You can reach me at: andersevenrud@gmail.com
 
 Issue - Translations [#18](https://github.com/andersevenrud/OS.js-v2/issues/18)
 
-The list of people who has joined the team and maintain locales
-
-See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fame) to see the full list of contributors
-## Core Instructions
-
 **Make sure you have the latest sources**
 
 * Copy `src/client/javascript/locales/en_EN.js` to `src/client/javascript/locales/my_LOCALE.js`
