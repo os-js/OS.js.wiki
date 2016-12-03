@@ -32,7 +32,7 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 * Add new translation entries to `src/packages/<repo>/<app>/locales.js`
 * Add new translation entries to `src/packages/<repo>/<app>/metadata.json`
 * Run `grunt eslint` to check your code
-* Run `mode osjs build`
+* Run `node osjs build`
 * Test changes and Commit :)
 
 
