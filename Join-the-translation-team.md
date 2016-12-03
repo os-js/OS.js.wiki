@@ -20,7 +20,7 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 * Add to `src/conf/110-languages.json`
 * Add to `src/conf/500-build.json`
 * Run `grunt eslint` to check your code
-* Run `grunt config core dist-files`
+* Run `node osjs build`
 * Test changes and Commit :)
 
 ## Application Instructions
@@ -32,7 +32,7 @@ See the [Hall of Fame](https://github.com/andersevenrud/OS.js-v2/wiki/Hall-of-Fa
 * Add new translation entries to `src/packages/<repo>/<app>/locales.js`
 * Add new translation entries to `src/packages/<repo>/<app>/metadata.json`
 * Run `grunt eslint` to check your code
-* Run `grunt manifest packages`
+* Run `mode osjs build`
 * Test changes and Commit :)
 
 
