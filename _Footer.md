@@ -1,1 +1,1 @@
-If you are looking for documentation, look no further: http://os.js.org/doc/
+If you are looking for documentation, look no further: http://os.js.org/manual/ http://os.js.org/doc/
