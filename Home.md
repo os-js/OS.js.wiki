@@ -5,4 +5,4 @@ OS.js is a desktop implementation for your browser with a fully-fledged window m
 - [Join the translation team](https://github.com/os-js/OS.js/wiki/Join-the-translation-team)
 - [Join the testing team](https://github.com/os-js/OS.js/wiki/Join-the-testing-team)
 
-http://os.js.org
+https://www.os-js.org
