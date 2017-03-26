@@ -1,3 +1,0 @@
-- [Homepage](https://os.js.org)
-- [Manual](https://os.js.org/manual/)
-- [API Documentation](https://os.js.org/doc/)
