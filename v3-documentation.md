@@ -53,7 +53,10 @@ Use the built in task `npm run watch:dist` to watch the entire source-tree for c
 
 All configurations are located in `src/conf/`. They are separated into `webpack`, `client` and `server`.
 
-*A separate page documenting the options are coming.*
+*A separate page documenting the options are coming. For now see: *
+
+* https://github.com/os-js/osjs-core/blob/master/src/core.js#L65
+* https://github.com/os-js/osjs-server/blob/master/src/server.js#L41
 
 ## Running
 
