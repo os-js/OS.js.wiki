@@ -29,7 +29,7 @@ Packages:
 
 ## Installation
 
-Since v3 has been split up into separate modules, the repository now only contains a boilerplate to make an OS.js distribution. You can safely remove the `.git` directory after cloning and follow upgrade instructions as releases are published.
+Since v3 has been split up into separate modules, the repository now only contains a boilerplate to make an OS.js distribution. ~~You can safely remove the `.git` directory after cloning and follow upgrade instructions as releases are published.~~ (because it's under heavy development, you should track your stuff in git as of now)
 
 ```
 git clone -b v3 --single-branch https://github.com/os-js/OS.js.git
