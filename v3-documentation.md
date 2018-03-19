@@ -1,0 +1,72 @@
+**This is just an initial draft of some documentation I'm putting together for v3**
+
+
+## Installation
+
+Since v3 has been split up into separate modules, the repository now only contains a boilerplate to make an OS.js distribution. You can safely remove the `.git` directory after cloning and follow upgrade instructions as releases are published.
+
+```
+git clone -b v3 --single-branch https://github.com/os-js/OS.js.git
+cd OS.js
+npm install
+```
+
+## Building
+
+You can build the entire codebase with `npm run build:dist`. Use the `NODE_ENV=` environmental variable to control the behavior of the compiler (where `production` will minimize and perform other optimizations).
+
+## Development
+
+Use the built in task `npm run watch:dist` to watch the entire source-tree for changes and automatically rebuild.
+
+*The server currently does not have an option to reload upon change, so you have to do this manually. *This is a feature coming.*
+
+*The client currently does not automatically reload applications upon changes, but this is a feature in development. By default the package dependency loader does not cache the files, so re-opening the application inside the client should load your changes (Make sure to disable cache in developer tools in your browser).*
+
+## Upgrade
+
+Run `npm update` (see outdated packages with `npm outdated`), then rebuild with `npm run build:dist`.
+
+## Installing Packages
+
+*A npm script for automatically perform these operations are in development, also arguments for compiling a spesific package instead of everything.*
+
+Note that the actual directory name inside `src/packages` does not matter. All applications are resolved by their `name` attribute which is defined in the sources.
+
+### Alternative 1: git
+
+```
+# Install the package
+cd src/packages
+git clone http://github.com/username/osjs-something-package
+cd osjs-something-package
+npm install
+cd ../../
+
+# Build manifest
+npm run build:manifest
+
+# Rebuild
+npm run build:dist
+```
+
+### Alternative 2: npm
+
+```
+# Install the package
+npm install @username/something
+cd src/packages
+ln -sf ../../node_modules/osjs-something-package osjs-something-package
+cd ../../
+
+# Build manifest
+npm run build:manifest
+
+# Rebuild
+npm run build:dist
+```
+
+## Installing Service Providers
+
+Install with `npm install some-provider` and then in your `src/client/index.js` file, `import` and `.register()` it. Documentation should be provided in the service provider documentation (or readme file).
+
