@@ -63,6 +63,8 @@ To start the server, run `npm run serve`.
 
 Run `npm update` (see outdated packages with `npm outdated`), then rebuild with `npm run build:dist`.
 
+If you have packages installed via git, you'll have to run `git pull` and `npm update` inside their directories before rebuilding.
+
 ## Installing Packages
 
 *A npm script for automatically perform these operations are in development, also arguments for compiling a spesific package instead of everything.*
