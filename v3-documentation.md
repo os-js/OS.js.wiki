@@ -107,6 +107,8 @@ npm run build:manifest
 npm run build:dist
 ```
 
+*I'm thinking about making npm packages auto-discoverable*
+
 ## Creating a Package
 
 To create a package you just have to register a callback method that creates an instance of an `Application` (usually combined with `Window`s). It is mostly un-opinionated and you can use whatever libraries and UI frameworks etc. fits you best. By default OS.js provides UIs via Hyperapp.
