@@ -1,5 +1,31 @@
 **This is just an initial draft of some documentation I'm putting together for v3**
 
+## Sources
+
+Modules:
+
+* https://github.com/os-js/osjs-core
+* https://github.com/os-js/osjs-gui
+* https://github.com/os-js/osjs-dialogs
+* https://github.com/os-js/osjs-server
+* https://github.com/os-js/osjs-cli
+* https://github.com/os-js/osjs-panels
+* https://github.com/os-js/osjs-standard-theme
+
+Providers:
+
+* https://github.com/os-js/osjs-example-provider
+
+Packages:
+
+* https://github.com/os-js/osjs-example-package
+* https://github.com/os-js/osjs-xterm-package
+* https://github.com/os-js/osjs-textpad-package
+* https://github.com/os-js/osjs-filemanager-package
+* https://github.com/os-js/osjs-preview-package
+* https://github.com/os-js/osjs-musicplayer-package
+* https://github.com/os-js/osjs-htmlviewer-package
+* https://github.com/os-js/osjs-pdfreader-package
 
 ## Installation
 
