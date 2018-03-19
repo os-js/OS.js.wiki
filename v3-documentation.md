@@ -45,7 +45,7 @@ You can build the entire codebase with `npm run build:dist`. Use the `NODE_ENV=`
 
 Use the built in task `npm run watch:dist` to watch the entire source-tree for changes and automatically rebuild.
 
-*The server currently does not have an option to reload upon change, so you have to do this manually. *This is a feature coming.*
+*The server currently does not have an option to reload upon change, so you have to do this manually. This is a feature coming.*
 
 *The client currently does not automatically reload applications upon changes, but this is a feature in development. By default the package dependency loader does not cache the files, so re-opening the application inside the client should load your changes (Make sure to disable cache in developer tools in your browser).*
 
