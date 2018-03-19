@@ -49,6 +49,16 @@ Use the built in task `npm run watch:dist` to watch the entire source-tree for c
 
 *The client currently does not automatically reload applications upon changes, but this is a feature in development. By default the package dependency loader does not cache the files, so re-opening the application inside the client should load your changes (Make sure to disable cache in developer tools in your browser).*
 
+## Configuring
+
+All configurations are located in `src/conf/`. They are separated into `webpack`, `client` and `server`.
+
+*A separate page documenting the options are coming.*
+
+## Running
+
+To start the server, run `npm run serve`.
+
 ## Upgrade
 
 Run `npm update` (see outdated packages with `npm outdated`), then rebuild with `npm run build:dist`.
