@@ -41,6 +41,8 @@ npm install
 
 You can build the entire codebase with `npm run build:dist`. Use the `NODE_ENV=` environmental variable to control the behavior of the compiler (where `production` will minimize and perform other optimizations).
 
+OS.js uses Webpack with Babel and Sass for its entire build process (and some loaders, including `file-loader`). It's prety much all vanilla, so you can make your own distributions easily.
+
 ## Development
 
 Use the built in task `npm run watch:dist` to watch the entire source-tree for changes and automatically rebuild.
