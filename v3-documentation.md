@@ -102,7 +102,25 @@ npm run build:manifest
 npm run build:dist
 ```
 
+## Creating a Package
+
+To create a package you just have to register a callback method that creates an instance of an `Application` (usually combined with `Window`s). It is mostly un-opinionated and you can use whatever libraries and UI frameworks etc. fits you best. By default OS.js provides UIs via Hyperapp.
+
+For a bare-bones example, see: https://github.com/os-js/osjs-example-package
+
+*More documentation on this coming.*
+
 ## Installing Service Providers
 
 Install with `npm install some-provider` and then in your `src/client/index.js` file, `import` and `.register()` it. Documentation should be provided in the service provider documentation (or readme file).
 
+## Creating a Service Provider
+
+To create a service provider you have to use a very simple interface with three methods: `async init()`, `start()` and `destroy()`. Via a provider you can register a `.singleton()` or `.instance()` global instances and references.
+
+Service providers have the same interface on both the Server and Client.
+
+For a bare-bones example, see: https://github.com/os-js/osjs-example-provider
+
+
+*More documentation on this coming.*
