@@ -95,7 +95,7 @@ npm run build:dist
 
 ```
 # Install the package
-npm install @username/something
+npm install osjs-something-package
 cd src/packages
 ln -sf ../../node_modules/osjs-something-package osjs-something-package
 cd ../../
