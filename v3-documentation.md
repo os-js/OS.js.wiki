@@ -59,7 +59,7 @@ Run `npm update` (see outdated packages with `npm outdated`), then rebuild with 
 
 Note that the actual directory name inside `src/packages` does not matter. All applications are resolved by their `name` attribute which is defined in the sources.
 
-### Alternative 1: git
+### Using git
 
 ```
 # Install the package
@@ -76,7 +76,7 @@ npm run build:manifest
 npm run build:dist
 ```
 
-### Alternative 2: npm
+### Using npm
 
 ```
 # Install the package
