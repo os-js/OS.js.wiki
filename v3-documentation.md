@@ -72,11 +72,13 @@ If you have packages installed via git, you'll have to run `git pull` and `npm u
 
 ## Installing Packages
 
-*A npm script for automatically perform these operations are in development, also arguments for compiling a spesific package instead of everything.*
-
 Note that the actual directory name inside `src/packages` does not matter. All applications are resolved by their `name` attribute which is defined in the sources.
 
 ### Using git
+
+You can simply run `node node_modules/.bin/osjs-install-package http://github.com/username/osjs-something-package.git` to automatically install and build a package (NOTE: `.git` suffix is required. I'll make a `npm run` script for this later).
+
+If you want to manually install a package, follow these steps:
 
 ```
 # Install the package
