@@ -4,6 +4,17 @@ This is a draft of some of the beginner tutorials I'll put in the coming manual.
 
 To create a service, use `core.make('service-name', ...args)`.
 
+This is the service provider interface:
+
+```
+class ServiceProvider {
+  constructor(core) { this.core = core; }
+  async init() {}
+  start() {}
+  destroy() {}
+}
+```
+
 ### Register: Factory
 
 To register a factory:
