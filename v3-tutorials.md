@@ -88,6 +88,22 @@ win.render($content => $content.appendChild(
 * `raise => (win)` - On "un-minimize"
 * `restore => (win)` On "un-maximize"
 
+### Media Queries
+
+You can assign local media queries to a window using attributes. By default OS.js provides `small:<=640px, medium:<=1024px, large:>=1024px`.
+
+```
+.createWindow({
+  attributes: {
+    mediaQueries: {
+      custom: 'screen and (min-width: 1280px)'
+    }
+  }
+})
+```
+
+The `mediaQueries` key will be assigned to a `data-media=""` attribute on your Window root DOM element so you can create responsive interfaces via CSS. You can also get the media state via `win.state.media`.
+
 ## GUI
 
 OS.js uses Hyperapp for its GUI components by default.
