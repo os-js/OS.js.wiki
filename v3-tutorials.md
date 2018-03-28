@@ -1,0 +1,116 @@
+This is a draft of some of the beginner tutorials I'll put in the coming manual.
+
+## Providers
+
+To create a service, use `core.make('service-name', ...args)`.
+
+### Register: Factory
+
+To register a factory:
+
+```
+core.instance('service-name', (...args) => new SomeClass(...args));
+```
+
+### Register: Singletons
+
+To register a singleton:
+
+```
+core.singleton('service-name', () => new SomeClass({foo: 'bar'}));
+```
+
+## Applications
+
+You can use the official example package as a bolilerplate for your project.
+
+To create a new `Application` instance:
+
+```
+const proc = core.make('osjs/application', {
+  args: {}, // Launch arguments (argv)
+  options: {}, // Launch options
+  metadata: {} // A JSON that describes what package this application belongs to
+});
+```
+
+### Events
+
+* `destroy => ()`
+* `create-window => (win, proc)`
+* `destroy-window => (win, proc)`
+
+## Windows
+
+To create a new `Window` instance:
+
+```
+// Attach to the application
+const win = proc.createWindow()
+
+// Outside your application
+const win = core.make('osjs/window')
+```
+
+### Render window
+
+Use the provided render method to put content into your Window:
+
+```
+win.render($content => $content.appendChild(
+  document.createTextNode('Hello World!')
+));
+```
+
+### Events
+
+* `moved => (position, win)` - After movement completes
+* `resized => (dimension, win)` - After resize completes
+* `destroy => ()` - Destroyed
+* `init => (win)` - On init
+* `render => (win)` - On render
+* `close => (win)` - On close
+* `focus => (win)` - On focus
+* `blur => (win)` - On blur
+* `minimize => (win)` - On minimize
+* `maximize => (win)` - On maximize
+* `raise => (win)` - On "un-minimize"
+* `restore => (win)` On "un-maximize"
+
+## GUI
+
+OS.js uses Hyperapp for its GUI components by default.
+
+A basic example on usage:
+
+```
+import {h, app} from 'hyperapp';
+
+const createView = (state, actions) => h('div', {}, [
+  h('div', {}, String(state.counter)),
+  h('button', {type: 'button', onclick: () => actions.increment()}, 'Increment counter'})
+]);
+
+const createApp = (proc, win, $content) => {
+  app({
+    counter: 0
+  }, {
+    increment: () => state => {counter: state.counter + 1}
+  }, createView, $content);
+};
+
+// ...
+win.render(($content, win) => createApp(proc, win, $content));
+// ...
+```
+
+And to use OS.js components, simply import and apply:
+
+```
+import {Button} from '@osjs/gui';
+
+const createView = (state, actions) => h('div', {}, [
+  h('div', {}, String(state.counter)),
+  h(Button, {onclick: () => actions.increment(), label: 'Increment counter'})
+]);
+```
