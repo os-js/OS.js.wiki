@@ -9,8 +9,8 @@ This is the service provider interface:
 ```
 class ServiceProvider {
   constructor(core) { this.core = core; }
-  async init() {}
-  start() {}
+  async init() {} // Register your services here
+  start() {} // Anything you want to do after successfully booting
   destroy() {}
 }
 ```
