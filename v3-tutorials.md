@@ -31,6 +31,21 @@ To register a singleton:
 core.singleton('service-name', () => new SomeClass({foo: 'bar'}));
 ```
 
+### Usage
+
+To add a service provider, add this to your main entry point (by default `src/client/index.js`):
+
+```
+import {SomeServiceProvider} from 'somewhere';
+// ...
+const init = () => {
+  // ...
+  osjs.register(SomeServiceProvider);
+  // ...
+};
+// ...
+```
+
 ## Applications
 
 You can use the official example package as a bolilerplate for your project.
