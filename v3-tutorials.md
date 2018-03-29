@@ -172,3 +172,30 @@ const createView = (state, actions) => h('div', {}, [
   h(Button, {onclick: () => actions.increment(), label: 'Increment counter'})
 ]);
 ```
+
+## Notifications
+
+You can spawn a notification using `core.make('osjs/notification', {message: 'Hello World'})`
+
+## Dialogs
+
+To create a dialog use the provided service `core.make('osjs/dialog', name, {}, (btn, value) => {})`.
+
+**TODO**
+
+## Panel Items
+
+The default Panel Service provider allows you to pre-defined a set of panel items:
+
+```
+import {PanelItem} from '@osjs/panels';
+class MyPanelItem extends PanelItem {}
+
+osjs.register(PanelServiceProvider, {
+  args: {
+    registry: {
+      'my-panel-item': MyPanelItem
+    }
+  }
+});
+```
