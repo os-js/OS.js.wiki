@@ -66,6 +66,22 @@ const proc = core.make('osjs/application', {
 * `create-window => (win, proc)`
 * `destroy-window => (win, proc)`
 
+### HTTP Requests
+
+You can make HTTP requests to the server using `proc.request(path)`. By default the endpoints are `/packages/{name}/{path}` and the routes are defined in your applications server script.
+
+```
+app.post(route, cb); // or get(), any(), etc. (Express)
+```
+
+### WebSockets
+
+You can also create WebSocket connections with the `socket()` method. By default the endpoint is `/packages/{name}/{path}` and the bindings are defined in your applications server script:
+
+```
+app.ws(route, cb) // (Express+WS)
+```
+
 ## Windows
 
 To create a new `Window` instance:
