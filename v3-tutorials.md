@@ -127,7 +127,11 @@ win.render($content => $content.appendChild(
 
 ### Media Queries
 
-You can assign local media queries to a window using attributes. By default OS.js provides `small:<=640px, medium:<=1024px, large:>=1024px`.
+You can assign local media queries to a window using attributes. By default OS.js provides:
+
+* `small:<=640px`
+* `medium:<=1024px`
+* `large:>=1024px`
 
 ```javascript
 .createWindow({
