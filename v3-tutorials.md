@@ -48,7 +48,7 @@ const init = () => {
 
 ## Applications
 
-You can use the official example package as a bolilerplate for your project.
+You can use the [official example package](https://github.com/os-js/osjs-example-package) as a bolilerplate for your project.
 
 To create a new `Application` instance:
 
