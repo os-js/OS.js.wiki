@@ -94,6 +94,12 @@ const win = proc.createWindow()
 const win = core.make('osjs/window')
 ```
 
+If you want to close your application when the window is destructed simply handle the event:
+
+```javascript
+win.on('destroy', () => proc.destroy());
+```
+
 ### Render window
 
 Use the provided render method to put content into your Window:
@@ -134,6 +140,16 @@ You can assign local media queries to a window using attributes. By default OS.j
 ```
 
 The `mediaQueries` key will be assigned to a `data-media=""` attribute on your Window root DOM element so you can create responsive interfaces via CSS. You can also get the media state via `win.state.media`.
+
+## Bus-es
+
+To create your own bus (event handler/event dispatcher) use the provided service:
+
+```javascript
+const bus = core.make('osjs/event-handler');
+bus.on('greet', (who) => console.log(`Hello ${who}!`));
+bus.emit('greeet', 'world');
+```
 
 ## GUI
 
