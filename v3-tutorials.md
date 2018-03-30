@@ -6,7 +6,7 @@ To create a service, use `core.make('service-name', ...args)`.
 
 This is the service provider interface:
 
-```
+```javascript
 class ServiceProvider {
   constructor(core) { this.core = core; }
   async init() {} // Register your services here
@@ -19,7 +19,7 @@ class ServiceProvider {
 
 To register a factory:
 
-```
+```javascript
 core.instance('service-name', (...args) => new SomeClass(...args));
 ```
 
@@ -27,7 +27,7 @@ core.instance('service-name', (...args) => new SomeClass(...args));
 
 To register a singleton:
 
-```
+```javascript
 core.singleton('service-name', () => new SomeClass({foo: 'bar'}));
 ```
 
@@ -35,7 +35,7 @@ core.singleton('service-name', () => new SomeClass({foo: 'bar'}));
 
 To add a service provider, add this to your main entry point (by default `src/client/index.js`):
 
-```
+```javascript
 import {SomeServiceProvider} from 'somewhere';
 // ...
 const init = () => {
@@ -52,7 +52,7 @@ You can use the official example package as a bolilerplate for your project.
 
 To create a new `Application` instance:
 
-```
+```javascript
 const proc = core.make('osjs/application', {
   args: {}, // Launch arguments (argv)
   options: {}, // Launch options
@@ -70,15 +70,15 @@ const proc = core.make('osjs/application', {
 
 You can make HTTP requests to the server using `proc.request(path)`. By default the endpoints are `/packages/{name}/{path}` and the routes are defined in your applications server script.
 
-```
+```javascript
 app.post(route, cb); // or get(), any(), etc. (Express)
 ```
 
 ### WebSockets
 
-You can also create WebSocket connections with the `socket()` method. By default the endpoint is `/packages/{name}/{path}` and the bindings are defined in your applications server script:
+You can also create WebSocket connections with the `proc.socket()` method. By default the endpoint is `/packages/{name}/{path}` and the bindings are defined in your applications server script:
 
-```
+```javascript
 app.ws(route, cb) // (Express+WS)
 ```
 
@@ -86,7 +86,7 @@ app.ws(route, cb) // (Express+WS)
 
 To create a new `Window` instance:
 
-```
+```javascript
 // Attach to the application
 const win = proc.createWindow()
 
@@ -98,7 +98,7 @@ const win = core.make('osjs/window')
 
 Use the provided render method to put content into your Window:
 
-```
+```javascript
 win.render($content => $content.appendChild(
   document.createTextNode('Hello World!')
 ));
@@ -123,7 +123,7 @@ win.render($content => $content.appendChild(
 
 You can assign local media queries to a window using attributes. By default OS.js provides `small:<=640px, medium:<=1024px, large:>=1024px`.
 
-```
+```javascript
 .createWindow({
   attributes: {
     mediaQueries: {
@@ -141,7 +141,7 @@ OS.js uses Hyperapp for its GUI components by default.
 
 A basic example on usage:
 
-```
+```javascript
 import {h, app} from 'hyperapp';
 
 const createView = (state, actions) => h('div', {}, [
@@ -164,7 +164,7 @@ win.render(($content, win) => createApp(proc, win, $content));
 
 And to use OS.js components, simply import and apply:
 
-```
+```javascript
 import {Button} from '@osjs/gui';
 
 const createView = (state, actions) => h('div', {}, [
@@ -175,7 +175,11 @@ const createView = (state, actions) => h('div', {}, [
 
 ## Notifications
 
-You can spawn a notification using `core.make('osjs/notification', {message: 'Hello World'})`
+You can spawn a notification using:
+
+```javascript
+core.make('osjs/notification', {message: 'Hello World'})
+```
 
 ## Dialogs
 
@@ -183,7 +187,7 @@ To create a dialog use the provided service `core.make('osjs/dialog', name, {}, 
 
 The default Dialog Service provider allows you to add (or override) dialogs:
 
-```
+```javascript
 import {Dialog} from '@osjs/dialogs';
 class MyDialog extends Dialog {}
 
@@ -200,7 +204,7 @@ osjs.register(DialogServiceProvider, {
 
 The default Panel Service provider allows you to add (or override) panel items:
 
-```
+```javascript
 import {PanelItem} from '@osjs/panels';
 class MyPanelItem extends PanelItem {}
 
