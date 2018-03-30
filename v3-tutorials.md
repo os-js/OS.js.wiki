@@ -203,7 +203,16 @@ core.make('osjs/notification', {message: 'Hello World'})
 
 ## Dialogs
 
-To create a dialog use the provided service `core.make('osjs/dialog', name, {}, (btn, value) => {})`.
+To create a dialog use the provided service:
+
+```javascript
+// name: dialog name (alert, confirm, prompt, color, font, file, progress)
+// args: an object with arguments for given dialog
+core.make('osjs/dialog', name, args, (btn, value) => {
+  // btn: which button was pressed (ex: ok, yes, no, cancel)
+  // value: the value of the dialog
+});
+```
 
 The default Dialog Service provider allows you to add (or override) dialogs:
 
