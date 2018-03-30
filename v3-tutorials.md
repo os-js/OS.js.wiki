@@ -181,11 +181,24 @@ You can spawn a notification using `core.make('osjs/notification', {message: 'He
 
 To create a dialog use the provided service `core.make('osjs/dialog', name, {}, (btn, value) => {})`.
 
-**TODO**
+The default Dialog Service provider allows you to add (or override) dialogs:
+
+```
+import {Dialog} from '@osjs/dialogs';
+class MyDialog extends Dialog {}
+
+osjs.register(DialogServiceProvider, {
+  args: {
+    registry: {
+      'my-dialog': MyDialog
+    }
+  }
+});
+```
 
 ## Panel Items
 
-The default Panel Service provider allows you to pre-defined a set of panel items:
+The default Panel Service provider allows you to add (or override) panel items:
 
 ```
 import {PanelItem} from '@osjs/panels';
