@@ -178,7 +178,7 @@ const createApp = (proc, win, $content) => {
 };
 
 // ...
-win.render(($content, win) => createApp(proc, win, $content));
+win.render($content => createApp(proc, win, $content));
 // ...
 ```
 
