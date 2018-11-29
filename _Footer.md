@@ -1,1 +1,1 @@
-See https://manual.os-js.org/v3/ for manuals, tutorials, guides, etc.
+See https://manual.os-js.org/ for manuals, tutorials, guides, etc.
