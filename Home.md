@@ -10,3 +10,5 @@
 
 
 For more information, see https://github.com/os-js/OS.js/tree/v3
+
+Manual: https://manual.os-js.org/
